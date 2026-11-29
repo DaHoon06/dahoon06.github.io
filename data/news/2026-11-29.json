@@ -1,0 +1,382 @@
+{
+  "date": "2026-11-29",
+  "collectedAt": "2026-11-29T02:45:29.926Z",
+  "items": [
+    {
+      "slug": "show-hn-i-made-a-tiny-live-replica-of-sfo",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": "Hacker News 토론 106개 · 316 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "contentType": "discussion",
+      "engagement": 316,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "silently-degrading-the-models-capabilities-is-sabotage",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "Hacker News 토론 275개 · 666 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T15:55:54.000Z",
+      "contentType": "discussion",
+      "engagement": 666,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "audible-removes-download-option-for-purchased-audiobooks",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "Hacker News 토론 442개 · 1143 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T11:51:27.000Z",
+      "contentType": "discussion",
+      "engagement": 1143,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "does-task-framing-change-how-claude-code-works-a-preliminary-study",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "Hacker News 토론 359개 · 922 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "contentType": "discussion",
+      "engagement": 922,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "obrasuperpowers-shell",
+      "title": "obra/superpowers (Shell)",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-29T02:45:27.971Z",
+      "contentType": "repo",
+      "engagement": 329205,
+      "tags": [
+        "github",
+        "Shell"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "npkill-node-modules와-빌드-캐시를-찾아-지우는-터미널-도구",
+      "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+      "url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "npx npkill을 실행하면 현재 폴더 아래에서 node_modules, .next, .nuxt 등 디스크를 차지하는 개발 폴더를 찾음 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점을 보고, 지울 항목만 골라 한꺼번에 삭제 1.0부터 Python, Rust, Java, Unity 등 20개 프로필을 제공. Python의 .venv, Rust의 target, Unity의 Library까",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T00:30:02.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "pocketbase가-github를-떠남",
+      "title": "PocketBase가 GitHub를 떠남",
+      "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "PocketBase 저장소가 별도의 새 사이트로 이전함 앞으로 신규 개발은 새 사이트에서만 진행됨 GitHub 미러는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예정임 기존 저장소에서 새 릴리스 알림을 받던 사용자는 새 사이트에서 다시 구독해야 함 보안 업데이트 알림을 받던 사용자도 새 사이트에서 다시 구독해야 함 저장소 이전과 개발 위치 PocketBase 저장",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T01:31:37.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "모든-코드가-엉망이다-내-코드만-빼고-영상",
+      "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+      "url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음 에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영함. 예를 들어 Dune에서는 React의 useEffect를 제품 코드에서 막아 같은 오용을 반복해서 잡는 일",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T00:40:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "내-게임을-c3로-다시-작성했다",
+      "title": "내 게임을 C3로 다시 작성했다",
+      "url": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Traction Point의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음 10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 24초, 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초에 컴파일함 C3는 GC와 RAII가 없는 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T00:08:40.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "atari-homebrew-awards-cancelled",
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T15:50:53.000Z",
+      "contentType": "article",
+      "tags": [
+        "games",
+        "retrocomputing"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "knuth-moratorium-on-bug-reports",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T21:55:08.000Z",
+      "contentType": "article",
+      "tags": [
+        "art",
+        "ai"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "native-regions-a-borrow-checked-sublanguage-inside-clojure",
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T20:50:35.000Z",
+      "contentType": "article",
+      "tags": [
+        "programming",
+        "clojure"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "memory-tagging-extension-mte-exploit-mitigation-for-mastodon",
+      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-28T19:57:07.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "this-week-in-react-307",
+      "title": "This Week In React 307",
+      "url": "https://substack.thisweekinreact.com/p/this-week-in-react-307",
+      "summary": "Security, React Router, Next.js, TanStack Query, RTL, RTK, Styled Components, Talata, Pierre | Reanimated, Worklets, Expo, Skia, WebGPU, Unistyles, Legend List | TC39, Node.js, Parcel, Firefox, webpac",
+      "sourceId": "this-week-in-react",
+      "sourceName": "This Week In React",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-27T16:00:45.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "marketplace-media-3-presigned-url-controls-for-frontend-direct-file",
+      "title": "Marketplace Media — 3 Presigned URL Controls for Frontend Direct File Upload",
+      "url": "https://dev.to/eliasfischer8351/marketplace-media-3-presigned-url-controls-for-frontend-direct-file-upload-3k02",
+      "summary": "Short answer: let the browser upload marketplace media directly to private object storage with a short-lived presigned URL, but make the backend's upload record—not a successful progress bar—the authority for retention, ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-29T02:41:43.000Z",
+      "contentType": "article",
+      "tags": [
+        "storage",
+        "backend",
+        "security"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "edtech-identity-photo-retention-gdpr-liability-through-moderation",
+      "title": "Edtech Identity Photo Retention: GDPR Liability Through Moderation, Expiry, and Discard",
+      "url": "https://dev.to/liamfoster1844/edtech-identity-photo-retention-gdpr-liability-through-moderation-expiry-and-discard-2a9g",
+      "summary": "Store identity verification photos only when a defined re-verification or dispute process requires them, and assign each photo's deletion deadline when it is stored. For an edtech platform compressing images before servi",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-29T02:45:24.000Z",
+      "contentType": "article",
+      "tags": [
+        "identityverification",
+        "dataretention",
+        "sitereliabilityengineering"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "you-cant-go-for-a-beer-with-it",
+      "title": "You can't go for a beer with it",
+      "url": "https://dev.to/phpboyscout/you-cant-go-for-a-beer-with-it-4bfj",
+      "summary": "One evening back in May I asked an AI agent to help me hide the fact that I was using an AI agent. The folder this blog lives in had a file of instructions in it, the usual CLAUDE.md (the file a coding agent reads before",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-29T02:43:37.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "career",
+        "agents"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "read-stock-units-and-stock-value-together",
+      "title": "Read stock units and stock value together",
+      "url": "https://dev.to/thienkrik/read-stock-units-and-stock-value-together-1gji",
+      "summary": "A stock count alone can mislead. Many units of a cheap item and a few units of an expensive one tell very different stories, yet a single unit total treats them the same. In my November 2026 inventory sample, the overvie",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-29T02:43:14.000Z",
+      "contentType": "article",
+      "tags": [
+        "excel",
+        "smallbusiness",
+        "productivity"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "scoring-rare-answers-in-a-daily-trivia-game-with-a-softmax-over",
+      "title": "Scoring \"rare\" answers in a daily trivia game with a softmax over Wikipedia signals",
+      "url": "https://velog.io/@gameguidenotes/Scoring-rare-answers-in-a-daily-trivia-game-with-a-softmax-over-Wikipedia-signals",
+      "summary": "I run a daily football trivia game where the goal is not just a right answer but a rare one. \"Name a Chelsea player\": the first names everyone thinks of are right but worth 10 points. A name hardly anyone else would thin",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T02:33:47.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "헤드퍼스트-디자인패턴-chapter-11",
+      "title": "헤드퍼스트 디자인패턴 Chapter 11",
+      "url": "https://velog.io/@sjyoon1101/%ED%97%A4%EB%93%9C%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4-Chapter-11",
+      "summary": "모니터링 코드 만들기 / 모니터링 기능 테스트 10장의 뽑기 기계에 위치, 재고, 상태를 보고하는 기능을 붙인다. public class GumballMonitor { GumballMachine machine; public GumballMonitor(GumballMachine machine) { this.machine = machine; } public void report() { Syste",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T02:19:41.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "3273번-두-수의-합",
+      "title": "3273번: 두 수의 합",
+      "url": "https://velog.io/@kjm2149/3273%EB%B2%88-%EB%91%90-%EC%88%98%EC%9D%98-%ED%95%A9",
+      "summary": "문제 링크: 3273 두 수의 합 서로 다른 양의 정수 $n$개로 이루어진 수열 $a_1, a_2, \\ldots, a_n$과 자연수 $x$가 주어진다. $a_i + a_j = x$ $(1 \\le i x: 합이 너무 크다. a[e]는 남은 어떤 값(모두 a[s] 이상)과 더해도 $x$보다 크므로 버린다 → e-- a[s] + a[e] x) { e--; // 합이 크면 큰 쪽을 줄인다 } els",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T02:08:49.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "자리잡다-프로젝트-소개와-현재-개발-현황",
+      "title": "자리잡다 - 프로젝트 소개와 현재 개발 현황",
+      "url": "https://velog.io/@kimshin/%EC%9E%90%EB%A6%AC%EC%9E%A1%EB%8B%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C%EC%99%80-%ED%98%84%EC%9E%AC-%EA%B0%9C%EB%B0%9C-%ED%98%84%ED%99%A9",
+      "summary": "안녕하세요. 3개월 만에 블로그 글을 쓰게 되었습니다. 0. GitHub 링크 https://github.com/kimshin0329/restaurant-reservation 1. 블로그를 다시 시작한 이유 마지막으로 글을 작성한 지 3개월 정도가 지났습니다. 개발을 쉬고 있었던 것은 아니고, 개발 공부와 프로젝트에 집중하다 보니 블로그를 소홀히 하게 되었습니다. 개발을 진행하면서 프로젝트의",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-11-29T02:01:29.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "nvidias-china-crackdown-openai-cost-control-multiagent-coding",
+      "title": "Nvidia's China crackdown ⚡, OpenAI cost control 💰, multiagent coding 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-11-27",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 26
+    },
+    {
+      "slug": "미국-패서디나점-오픈런-고객의-첫-결제부터-막힘없도록-글로벌-오프라인-시스템-개발자의-과제와-설계-결정",
+      "title": "미국 패서디나점 오픈런 고객의 첫 결제부터 막힘없도록, 글로벌 오프라인 시스템 개발자의 과제와 설계 결정",
+      "url": "https://oliveyoung.tech/2026-11-27/global-offline-system-open/",
+      "summary": "글로벌 첫 매장에서 국내 방식이 통하지 않았던 네 가지 문제를 6개월간 설계로 해결한 과정을 소개합니다.",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "Global",
+        "Offline"
+      ],
+      "score": 23
+    }
+  ]
+}
