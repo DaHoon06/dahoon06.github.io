@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-01",
+  "collectedAt": "2026-12-01T10:19:16.841Z",
+  "items": [
+    {
+      "slug": "initial-assessment-of-anthropics-findings-on-lattice-cryptography",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "summary": "Hacker News 토론 324개 · 650 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "contentType": "discussion",
+      "engagement": 650,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "summary": "Hacker News 토론 285개 · 426 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "contentType": "discussion",
+      "engagement": 426,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "red-heads-are-linked-to-a-mutation-that-makes-them-resistant-to",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "summary": "Hacker News 토론 98개 · 169 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T00:50:51.000Z",
+      "contentType": "discussion",
+      "engagement": 169,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "crowdgpt-a-collaboratively-trained-ai",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "summary": "Hacker News 토론 176개 · 462 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T19:48:01.000Z",
+      "contentType": "discussion",
+      "engagement": 462,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "show-gn-kotag-guard-위인명과-고객명을-구분해-마스킹하는-로컬-한국어-llm-프록시",
+      "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+      "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대로 넣자니 지원자의 이름, 연락처, 주소 같은 개인정보가 외부로 유출될 수 있고, 그렇다고 매번 수작업으로 가명 처리를 하거나 아예 LLM 사용을 막아버리면 오히려 업무 효율을 크게 저해하는 문제가",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T08:37:11.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "advent-of-puzzles-논리-퍼즐-25개로-구성된-어드벤트-캘린더",
+      "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+      "url": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Advent of Puzzles는 12월 1일부터 25일까지 매일 하나씩 즐기는 인터랙티브 논리 퍼즐 캘린더임 전체 일정은 25일간 25개 퍼즐로 구성됨 첫날 퍼즐은 Connect Dots이며, 제공된 페이지에서 바로 플레이할 수 있음 둘째 날 퍼즐은 12월 2일에 열리며, 공개까지 남은 시간을 카운트다운으로 표시함 제공된 페이지에서 3일차부터 25일차까지의 퍼즐은 잠겨 있음 퍼즐 구성과 공",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T08:31:15.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "논문-작성은-더-이상-능력의-신호가-아니다",
+      "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+      "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI 에이전트로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함 Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖춘 PDF 논문을 AI 에이전트에 작성시키며, 이틀에 한 편 이상도 쉽게 만들 수 있다고 봄 과거에는 생산성이 높은 교수도 직접 작성하는 탄탄한 원고가 연간 5편 정도일 만큼 논문 작성에 큰 노력이 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T06:32:50.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-국내-스타벅스-와이파이-인증창-스킵하고-바로-연결시켜주는-macos-도구-만들었습니다",
+      "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
+      "url": "https://news.hada.io/topic?id=38182&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "안녕하세요 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다 brew install kecan0406/freepass-wifi/freepass-wifi freepass-wifi on 이렇게 켜두면 스타벅스 와이파이에 연결하면 동의 창 안띄우고 바로 와이파이 잡힙니다 스벅에서 가끔 연결이 자주끊길때가 있는데, 그때마다 동의 계속 물어보고 광고 뜨는거때문에 만",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T06:09:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "nodejs-24230-lts",
+      "title": "Node.js 24.23.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v24.23.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-11-30T23:08:34.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "nodejs-26140-lts",
+      "title": "Node.js 26.14.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.14.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-11-30T23:08:18.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "carnegie-mellons-school-of-computer-science-is-putting-full-classroom",
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T16:40:55.000Z",
+      "contentType": "article",
+      "tags": [
+        "compsci",
+        "education"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "is-rsa-in-jeopardy",
+      "title": "Is RSA in Jeopardy?",
+      "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
+      "summary": "I see some reports that at least 2 of the AI labs have figured out factoring large prime numbers. Has anyone else heard this? / Is it true? Given most of the Internet relies on RSA, now what?",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T09:07:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "ask",
+        "cryptography"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "transferring-retell-voice-calls-to-a-human-cold-warm-and-agentic",
+      "title": "Transferring Retell Voice Calls to a Human: Cold, Warm and Agentic Handoffs, Fallbacks and Transfer Webhooks",
+      "url": "https://dev.to/voicedash/transferring-retell-voice-calls-to-a-human-cold-warm-and-agentic-handoffs-fallbacks-and-transfer-2cec",
+      "summary": "Disclosure: I'm Nabeel, founder of VoiceDash, a client portal for Retell agencies. This is an adapted version of a guide first published on the VoiceDash blog. TL;DR: A voice agent that cannot hand a call to a person is ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T10:14:57.000Z",
+      "contentType": "article",
+      "tags": [
+        "voiceai",
+        "webdev",
+        "api"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "css-timeline-scope-one-scroll-multiple-carousels",
+      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "summary": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many eleme",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-30T14:51:09.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "animation",
+        "carousel"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "roc-version-010-eight-years-in-the-making",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T12:52:37.000Z",
+      "contentType": "article",
+      "tags": [
+        "release"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "now-it-can-be-told",
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-11-30T20:51:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "cryptography"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "your-resale-profit-is-not-sale-price-minus-cost",
+      "title": "Your Resale Profit Is Not Sale Price Minus Cost",
+      "url": "https://dev.to/devjin/your-resale-profit-is-not-sale-price-minus-cost-2nnl",
+      "summary": "Your Resale Profit Is Not Sale Price Minus Cost A resale item can look profitable until the payout arrives. The missing lines are usually platform fees, shipping you paid, extra item costs and the time your cash sat in i",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T10:17:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "ecommerce",
+        "spreadsheets",
+        "productivity"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "running-prism-agents-in-slack-with-qwen-on-your-own-hardware",
+      "title": "Running Prism agents in Slack with Qwen on your own hardware",
+      "url": "https://dev.to/panuhorsmalahti/running-prism-agents-in-slack-with-qwen-on-your-own-hardware-3kfl",
+      "summary": "TL;DR: Prism is an open-source (Apache 2.0) agent runtime that lives in Slack, has memory and works on a schedule. You use Prism with a Qwen model on your own GPU and get an always-on Slack agent. Setup takes five minute",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T10:17:51.000Z",
+      "contentType": "article",
+      "tags": [
+        "prism",
+        "ai",
+        "agents"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "two-75-checks-one-bank-debit-which-check-cleared",
+      "title": "Two $75 checks, one bank debit. Which check cleared?",
+      "url": "https://dev.to/bulldo_gs/two-75-checks-one-bank-debit-which-check-cleared-325n",
+      "summary": "The bank shows one $75 debit to Town Market on November 11. The shop register already has two $75 checks to the same payee. Check 501 is dated November 3. Check 502 is dated November 10. Which entry should clear? In a fr",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-01T10:17:49.000Z",
+      "contentType": "article",
+      "tags": [
+        "accounting",
+        "gnucash"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "눈팅-15-원글이-숨겨졌는데-대댓글은-보인다면",
+      "title": "[눈팅] 15. 원글이 숨겨졌는데 대댓글은 보인다면",
+      "url": "https://velog.io/@tinwo/%EB%88%88%ED%8C%85-15.-%EC%9B%90%EA%B8%80%EC%9D%B4-%EC%88%A8%EA%B2%A8%EC%A1%8C%EB%8A%94%EB%8D%B0-%EB%8C%80%EB%8C%93%EA%B8%80%EC%9D%80-%EB%B3%B4%EC%9D%B8%EB%8B%A4%EB%A9%B4",
+      "summary": "Sprint 03에서 댓글 도메인 PR을 올렸더니 리뷰가 하나 달렸다. 대댓글 직접 조회가 게시글 상태를 안 본다는 내용이었다. 숨김·차단된 게시글이라도 루트 댓글 ID만 알면 대댓글을 볼 수 있다는 거다. 어디서 샜나 게시글 상세랑 댓글 목록 API는 게시글이 차단되거나 삭제되면 POST_NOT_FOUND(404)로 막힌다. 그런데 답글 더보기 API(GET /api/v1/comments/",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T10:18:37.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "celebrate-every-precious-moment-with-newborn-baby-gift-hampers-kids",
+      "title": "Celebrate Every Precious Moment with Newborn Baby Gift Hampers, Kids Gift Hampers, Wedding Gift Hampers & Newborn Gift Baskets",
+      "url": "https://velog.io/@oyegiftsonline/Celebrate-Every-Precious-Moment-with-Newborn-Baby-Gift-Hampers-Kids-Gift-Hampers-Wedding-Gift-Hampers-Newborn-Gift-Baskets",
+      "summary": "Life is full of beautiful moments that deserve to be celebrated with love, happiness, and thoughtful gifts. From welcoming a newborn baby into the family to celebrating a child's special day or wishing a newly married co",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T10:18:36.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "pm-도전기단디톤-회고-1-아이디어-결정까지",
+      "title": "PM 도전기(단디톤 회고) - 1. 아이디어 결정까지",
+      "url": "https://velog.io/@cr__xx/PM-%EB%8F%84%EC%A0%84%EA%B8%B0%EB%8B%A8%EB%94%94%ED%86%A4-%ED%9A%8C%EA%B3%A0-1.-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B2%B0%EC%A0%95%EA%B9%8C%EC%A7%80",
+      "summary": "멋쟁이사자처럼 단디톤에 팀장 및 PM&디자이너으로 참여했다. 기획자로서 어떤 생각을 했는지 기억하고 싶어 기록으로 남겨본다. 일단 나는 경북대학교 멋사 14기 아기사자이며, 이 글을 쓰는 지금 UXUI 공부를 시작한 지 약 1년 반이 넘었다. 1. 참가 신청 참가 신청은 구글폼에 정보를 입력하는 방식으로 진행됐다. 처음 구글폼에 제출하려고 보니 포트폴리오도 필요하고 적어야 할 사항이 많아서 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T10:18:24.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "how-rwa-tokenization-is-creating-new-opportunities-for-digital-asset",
+      "title": "How RWA Tokenization Is Creating New Opportunities for Digital Asset Businesses This Christmas!",
+      "url": "https://velog.io/@zyra/How-RWA-Tokenization-Is-Creating-New-Opportunities-for-Digital-Asset-Businesses-This-Christmas",
+      "summary": "Real-world asset Tokenization is opening new possibilities for businesses to digitise physical assets through blockchain technology. From real estate to commodities, customized platforms support digital ownership and tra",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-01T10:17:23.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "수동-모니터링을-줄이는-유사-텍스트-필터-minhash-기반-검색부터-k-nn-분류까지",
+      "title": "수동 모니터링을 줄이는 유사 텍스트 필터: MinHash 기반 검색부터 k-NN 분류까지",
+      "url": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+      "summary": "들어가며안녕하세요. LINE Plus에서 ML 엔지니어로 일하는 박희웅입니다. 저희 팀은 콘텐츠의 유해성을 판단하기 위해 다양한 AI/ML 모델을 개발하고 콘텐츠 모더레이션 시스템...",
+      "sourceId": "line-engineering",
+      "sourceName": "LINE Engineering",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-11-30T02:00:00.000Z",
+      "contentType": "article",
+      "score": 31
+    },
+    {
+      "slug": "slipper-에이전트로-모바일-앱을-디버깅하고-테스트하기",
+      "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+      "url": "https://medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-11-30T07:26:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "engineering"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "collecting-web-behavior-logs-at-karrot-building-the-karrotanalytics-web",
+      "title": "Collecting Web Behavior Logs at Karrot: Building the KarrotAnalytics Web SDK",
+      "url": "https://medium.com/daangn/collecting-web-behavior-logs-at-karrot-building-the-karrotanalytics-web-sdk-16b483ca404b?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-11-30T02:37:30.000Z",
+      "contentType": "article",
+      "tags": [
+        "english"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "당근의-웹-사용자-행동-로그-수집-karrotanalytics-web-sdk-개발기",
+      "title": "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+      "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-%EC%9B%B9-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-karrotanalytics-web-sdk-%EA%B0%9C%EB%B0%9C%EA%B8%B0-6cac42009e9a?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-11-30T01:55:43.000Z",
+      "contentType": "article",
+      "tags": [
+        "data"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "a-little-magic-in-decembers-hustle-2026-wallpapers-edition",
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "contentType": "article",
+      "score": 31
+    },
+    {
+      "slug": "openai-sues-apple-anthropic-cryptography-rumors-ai-code-illustrations",
+      "title": "OpenAI sues Apple ⚖️, Anthropic cryptography rumors 🔒, AI code illustrations 🖼️",
+      "url": "https://tldr.tech/tech/2026-11-30",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "using-light-dark-without-getting-caught-out",
+      "title": "Using light-dark() without getting caught out",
+      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "summary": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choi",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-11-27T16:01:31.000Z",
+      "contentType": "article",
+      "tags": [
+        "Links",
+        "light-dark()",
+        "performance"
+      ],
+      "score": 23
+    }
+  ]
+}
