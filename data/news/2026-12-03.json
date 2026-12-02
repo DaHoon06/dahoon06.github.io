@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-03",
+  "collectedAt": "2026-12-02T17:09:25.872Z",
+  "items": [
+    {
+      "slug": "nsa-advises-immediate-transition-to-post-quantum-cryptography",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Hacker News 토론 247개 · 383 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T15:52:27.000Z",
+      "contentType": "discussion",
+      "engagement": 383,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "summary": "Hacker News 토론 100개 · 466 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T08:41:23.000Z",
+      "contentType": "discussion",
+      "engagement": 466,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "dont-trust-people-who-talk-like-this",
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "summary": "Hacker News 토론 257개 · 582 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T12:37:23.000Z",
+      "contentType": "discussion",
+      "engagement": 582,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "objections-to-ai",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "summary": "Hacker News 토론 497개 · 361 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T14:34:39.000Z",
+      "contentType": "discussion",
+      "engagement": 361,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "native-languages-in-nextjs",
+      "title": "Native Languages in Next.js",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "summary": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.",
+      "sourceId": "nextjs-blog",
+      "sourceName": "Next.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-02T18:00:01.000Z",
+      "contentType": "article",
+      "score": 54
+    },
+    {
+      "slug": "nextjs-165",
+      "title": "Next.js 16.5",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "summary": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.",
+      "sourceId": "nextjs-blog",
+      "sourceName": "Next.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "contentType": "article",
+      "score": 54
+    },
+    {
+      "slug": "upcoming-nextjs-december-security-release",
+      "title": "Upcoming Next.js December Security Release",
+      "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+      "summary": "Next.js is preparing a scheduled December security release for December 15, 2026.",
+      "sourceId": "nextjs-blog",
+      "sourceName": "Next.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "contentType": "article",
+      "score": 50
+    },
+    {
+      "slug": "tecolot-macos-네이티브-터미널",
+      "title": "Tecolot - macOS 네이티브 터미널",
+      "url": "https://news.hada.io/topic?id=38250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Tecolot은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 CoreText로 텍스트를 배치하고 선택적으로 Metal로 그리며, 전용 렌더링 루프가 터미널 업데이트를 모아서 처리함 네이티브 탭과 분할 창을 지원하며, 가로/세로로 창을 나누고 키보드만으로 포커스를",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T14:01:39.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "openmono-오픈-소스-고정폭-글꼴",
+      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
+      "url": "https://news.hada.io/topic?id=38249&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "OpenMono는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드이며, 기존 글자 형태 중 92가지 선택을 고정하고 글자 폭과 간격 등을 조정한 구성임 9가지 굵기와 5가지 너비, 정자체와 이탤릭체로 총 90개 스타일을 제공하며, 각 스타일을 개별 TTF와 WOFF2 파일로 배포함 입력 문",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T13:38:07.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "코드-기반-ai-일러스트레이션은-이미지-모델이-만든-이미지보다-더-유용함",
+      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+      "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으로 카카포 보호 포스터를 만든 사례에서는 여러 차례 수정이 필요했지만, 결과물이 SVG여서 Inkscape나 Illustrator에서도 직접 편집할 수 있었음 코딩 에이전트와 연결하면 SVG뿐 아니",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T11:33:57.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-blyck-ai가-열려-있는-터미널sshdb-화면을-직접-보고-명령을-실행하는-데스크톱-작업대",
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T09:07:33.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "wednesday-december-9-2026-security-releases",
+      "title": "Wednesday, December 9, 2026 Security Releases",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "fe-news-26년-12월-소식을-전해드립니다",
+      "title": "FE News 26년 12월 소식을 전해드립니다.",
+      "url": "https://d2.naver.com/news/4996935",
+      "summary": "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 ",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-02T05:47:55.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "take-care-redacting-webp-images",
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T07:16:08.000Z",
+      "contentType": "article",
+      "tags": [
+        "privacy",
+        "graphics"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "continuwuity-v26110",
+      "title": "Continuwuity v26.11.0",
+      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T13:26:41.000Z",
+      "contentType": "article",
+      "tags": [
+        "release",
+        "distributed"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-cabinet-of-keyboard-curiosities",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T09:04:44.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "implementing-128-bit-atomics-in-cranelift",
+      "title": "Implementing 128-bit atomics in Cranelift",
+      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "compilers"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "a-month-with-javascript-off-by-default",
+      "title": "A month with JavaScript off by default",
+      "url": "https://javascriptweekly.com/issues/813",
+      "summary": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain and",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "expanded-font-fallbacks",
+      "title": "Expanded Font Fallbacks",
+      "url": "https://css-tricks.com/expanded-font-fallbacks/",
+      "summary": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"wo",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-02T15:03:43.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "font-face",
+        "typography"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "amazons-open-model-nvidia-space-gpus-reviews-without-code",
+      "title": "Amazon's open model 🤖, Nvidia space GPUs 🛰️, reviews without code 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-02",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "how-to-count-new-ai-mentions-without-fooling-yourself",
+      "title": "How to count new AI mentions without fooling yourself",
+      "url": "https://dev.to/saraswati_stitch/how-to-count-new-ai-mentions-without-fooling-yourself-162f",
+      "summary": "If you publish pages hoping AI assistants will start naming your product, one screenshot of a good answer tells you very little. Ahrefs ran this kind of test on its own brands, and the way it counted is worth copying. It",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:05:57.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "seo",
+        "python"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-ai-training-market-in-bangladesh-is-booming-most-of-it-will-not-get",
+      "title": "The AI Training Market in Bangladesh Is Booming. Most of It Will Not Get You Hired",
+      "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-ai-training-market-in-bangladesh-is-booming-most-of-it-will-not-get-you-hired-5c88",
+      "summary": "In October I created a DEIED Training Market Relevance Assessment Report, then enhanced it with ecommerce and AI trainings, and worked on enhancing a BRAC training technical and financial proposal. Three pieces of work, ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:05:32.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "bangladesh",
+        "education"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "types-of-databases-explained-relational-nosql-key-value-and-more",
+      "title": "Types of Databases Explained: Relational, NoSQL, Key-Value and More",
+      "url": "https://dev.to/rozhnev/types-of-databases-explained-relational-nosql-key-value-and-more-5fa2",
+      "summary": "Lesson 1.2 of the free SQL course on SQLtest.online There are many types of databases, each optimized for a specific kind of data, query pattern, or scalability requirement. In this lesson you'll learn the main database ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:05:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "sql",
+        "database",
+        "beginners"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "you-cannot-measure-a-prompt-engineer-with-lines-of-code-i-built-a",
+      "title": "You Cannot Measure a Prompt Engineer With Lines of Code. I Built a Rubric Instead",
+      "url": "https://dev.to/faraz_farhan_83ed23a154a2/you-cannot-measure-a-prompt-engineer-with-lines-of-code-i-built-a-rubric-instead-598n",
+      "summary": "In October I did something every team lead eventually has to do and almost nobody enjoys: I assessed my prompt team, analysed the work, and built a forecast for increments. That meant writing assessment documentation for",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:04:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "management",
+        "promptengineering"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "루아흐-성경-11-업데이트",
+      "title": "루아흐 성경 1.1 업데이트",
+      "url": "https://velog.io/@yt8735/%EB%A3%A8%EC%95%84%ED%9D%90-%EC%84%B1%EA%B2%BD-1.1-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8",
+      "summary": "출시: 2026-11-20 1.0을 심사에 넣어 놓고 쉴 틈이 없었다. 1.0 제출 전에 못 끝낸 게 둘 있었다. 태블릿·접이식 화면에서 책이 화면을 제대로 채우지 못하는 것, 그리고 스토어 스크린샷 중 하나가 마음에 안 드는 것. 거기에 가로로 눕혔을 때 쪽이 잘 안 넘어간다는 불편까지 겹쳐서 1.1로 묶었다. iOS 빌드 번호 5로 올린 11월 20일에 제출했다. 1. 태블릿·듀오에서 책",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T17:07:09.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "대출금리-조회-api-고정기준금리유통수익률-일자별-조회-에이픽-대출금리조회api-고정기준금리",
+      "title": "대출금리 조회 API, 고정기준금리·유통수익률 일자별 조회 #에이픽 #대출금리조회API #고정기준금리",
+      "url": "https://velog.io/@codeline788/%EB%8C%80%EC%B6%9C%EA%B8%88%EB%A6%AC-%EC%A1%B0%ED%9A%8C-API-%EA%B3%A0%EC%A0%95%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%EC%9C%A0%ED%86%B5%EC%88%98%EC%9D%B5%EB%A5%A0-%EC%9D%BC%EC%9E%90%EB%B3%84-%EC%A1%B0%ED%9A%8C-%EC%97%90%EC%9D%B4%ED%94%BD-%EB%8C%80%EC%B6%9C%EA%B8%88%EB%A6%AC%EC%A1%B0%ED%9A%8CAPI-%EA%B3%A0%EC%A0%95%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC",
+      "summary": "대출 상담 화면이나 금리 비교 서비스를 만드는 팀은 \"오늘 기준 1년, 3년, 5년 금리가 얼마인가\"라는 질문에 답할 숫자를 안정적으로 가져와야 합니다. 이 글은 에이픽의 대출금리 조회 API가 날짜를 받아 대출기간별 고정기준금리와 유통수익률을 어떤 모양으로 돌려주는지, 호출과 응답 해석은 어떻게 하는지를 개발가이드 기준으로 설명합니다. 이 글은 운영사 (주)코드라인이 2026-11-30 공",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T17:07:09.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "루아흐-성경-10-출시",
+      "title": "루아흐 성경 1.0 출시",
+      "url": "https://velog.io/@yt8735/%EB%A3%A8%EC%95%84%ED%9D%90-%EC%84%B1%EA%B2%BD-1.0-%EC%B6%9C%EC%8B%9C",
+      "summary": "출시: 2026-11-19 화면 속인데도 진짜 성경책을 손에 들고 읽는 느낌이 나는 성경 앱을 만들기로 했다. 책 한 권이 탁자 위에 놓여 있고 그걸 열고 넘기고 읽는 앱이다. 처음부터 정한 건 두 가지였다. 최우선은 \"정말 실물처럼 보이는 성경책\"이고, 글자만은 실물보다 읽기 좋게 한다. 그리고 iOS·Android를 따로 만들지 않고 웹 앱 하나(Vite + Three.js + TypeS",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T17:06:22.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "how-field-service-software-helps-manage-emergency-jobs",
+      "title": "How Field Service Software Helps Manage Emergency Jobs",
+      "url": "https://velog.io/@125487/How-Field-Service-Software-Helps-Manage-Emergency-Jobs",
+      "summary": "Emergency service requests are an important part of many HVAC, plumbing, and electrical businesses. Customers may need assistance with unexpected equipment problems, plumbing issues, or electrical faults that require pro",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-02T17:05:38.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "alpha",
+      "title": "alpha()",
+      "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+      "summary": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-01T17:39:54.000Z",
+      "contentType": "article",
+      "score": 34
+    },
+    {
+      "slug": "building-a-personal-cross-browser-testing-checklist-from-hard-won",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "contentType": "article",
+      "score": 31
+    },
+    {
+      "slug": "anthropic-delays-models-google-search-will-be-agent-revisiting",
+      "title": "Anthropic delays models 🤖, Google Search will be agent 🔎, revisiting tokenmaxxing 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-01",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
