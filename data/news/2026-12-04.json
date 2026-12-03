@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-03T21:16:47.813Z",
+  "items": [
+    {
+      "slug": "prelude-9b-open-european-model",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "summary": "Hacker News 토론 118개 · 505 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T17:32:51.000Z",
+      "contentType": "discussion",
+      "engagement": 505,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "how-far-behind-are-open-weight-models",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "Hacker News 토론 297개 · 362 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T16:22:57.000Z",
+      "contentType": "discussion",
+      "engagement": 362,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "rex-is-now-available-to-everyone",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "Hacker News 토론 166개 · 407 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T17:20:53.000Z",
+      "contentType": "discussion",
+      "engagement": 407,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "laravel-for-cobol",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "summary": "Hacker News 토론 104개 · 306 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T16:37:44.000Z",
+      "contentType": "discussion",
+      "engagement": 306,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "bayer의-feed-a-bee-캠페인-벌-보호-규제를-막는-데-활용됨",
+      "title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 규제를 막는 데 활용됨",
+      "url": "https://news.hada.io/topic?id=38315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Bayer는 벌 건강을 내세운 수백만 달러 규모 홍보 캠페인으로 농약에 대한 대중의 우려를 누그러뜨리고 미국의 규제 저지를 지원함 확보된 홍보상 출품 문서에서 컨설턴트들은 6개 주의 “농업 반대 법안”에 대응했다고 자평했으며, 네오니코티노이드의 유해성 근거를 “엉터리 과학”으로 취급함 캠페인은 꽃 심기 약속, 연구자와 양봉가 시상, 어린이 행사 등을 통해 Bayer를 벌 건강 분야의 신뢰받는",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T16:38:55.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "경제에서-노동자에게-돌아가는-몫-50-아래로-하락",
+      "title": "경제에서 노동자에게 돌아가는 몫, 50% 아래로 하락",
+      "url": "https://news.hada.io/topic?id=38314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "미국 경제 규모는 계속 커지고 있지만, 노동자에게 돌아가는 소득 비중은 거의 100년 만에 가장 낮은 수준임 미국 상무부에 따르면 3분기 노동자 소득은 국내총소득의 49.6% 로 하락함 이 통계의 노동자 소득은 급여와 복리후생을 합친 금액임 올해는 연간 기준으로도 미국 경제가 창출한 소득의 절반 미만이 노동자에게 돌아가는 해가 될 것으로 예상됨 연간 비중이 50%를 밑돌면 1929년 이후 처",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T16:35:55.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-코너킵-qr로-건네고-찍어서-모으는-무료-디지털-명함",
+      "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
+      "url": "https://news.hada.io/topic?id=38313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "명함을 QR이나 링크로 건네고, 받은 종이 명함은 사진으로 찍어 명함첩에 모으는 무료 앱입니다. 이번 주 App Store·Google Play에 출시했고, 웹(cornerkeep.kr)에서도 앱 없이 똑같이 쓸 수 있습니다. 받는 사람은 앱 설치 없이 링크만 열면 명함을 보고 연락처에 저장할 수 있음 종이 명함 사진에서 이름·회사·전화번호를 자동으로 채움 받은 명함 검색·즐겨찾기 가로·세로",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T15:45:55.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "ai-도입은-조직-설계의-문제다",
+      "title": "AI 도입은 조직 설계의 문제다",
+      "url": "https://news.hada.io/topic?id=38312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI 사용 강제보다 조직 구조의 변화가 중요함. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 도입하면, 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 수 있음 토큰 사용량이 아니라 실제 성과에 보상을 연결해야 함. 명목상 도입률보다 납품 속도, 품질, 사업 가치가 개선됐는지가 의미 있는 도입의 기준임 클라우드 전환은 참고할 만한 선례임. 개발팀의 책임 확대와 플랫폼, DevEx",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T15:35:16.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "1111-is-a-palindrome",
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://cachebag.sh/journal/palindrome/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T13:56:27.000Z",
+      "contentType": "article",
+      "tags": [
+        "linux",
+        "networking",
+        "rust"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "i-realized-that-mitos-looks-like-an-appealing-successor-to-helix",
+      "title": "I realized that Mitos looks like an appealing successor to Helix",
+      "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T13:05:37.000Z",
+      "contentType": "article",
+      "tags": [
+        "editors"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-demise-of-deno",
+      "title": "The Demise of Deno",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T15:23:49.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "an-interactive-reading-of-the-leaked-windows-xp-source-code",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T19:04:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "windows",
+        "historical"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "why-nodes-event-loop-monitor-can-miss-a-3-second-stall",
+      "title": "Why Node's event loop monitor can miss a 3-second stall",
+      "url": "https://nodeweekly.com/issues/650",
+      "summary": "#​650 — December 3, 2026 Read on the Web NestJS Can Now Run Directly on node:http — The modular Nest backend framework has long sat on top of Express by default, but a new adapter lets it run directly on node:http, with ",
+      "sourceId": "node-weekly",
+      "sourceName": "Node Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "translate3d",
+      "title": "translate3d()",
+      "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
+      "summary": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newslet",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-03T16:26:16.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "juicefs-p2p-워밍업-gpu-노드들이-캐시를-서로-나눠-채우게-하기",
+      "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "url": "https://d2.naver.com/helloworld/9583491",
+      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI ",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-03T07:45:58.000Z",
+      "contentType": "article",
+      "score": 37
+    },
+    {
+      "slug": "from-deployment-time-503s-to-faster-istio-xds-updates",
+      "title": "From Deployment-Time 503s to Faster Istio xDS Updates",
+      "url": "https://medium.com/daangn/from-deployment-time-503s-to-faster-istio-xds-updates-6270d4afe060?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-03T07:18:31.000Z",
+      "contentType": "article",
+      "tags": [
+        "english",
+        "istio"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "배포-중-503에서-시작한-istio-xds-전파-지연-개선기",
+      "title": "배포 중 503에서 시작한 Istio xDS 전파 지연 개선기",
+      "url": "https://medium.com/daangn/%EB%B0%B0%ED%8F%AC-%EC%A4%91-503%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-istio-xds-%EC%A0%84%ED%8C%8C-%EC%A7%80%EC%97%B0-%EA%B0%9C%EC%84%A0%EA%B8%B0-b134d4a80b01?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-03T07:16:35.000Z",
+      "contentType": "article",
+      "tags": [
+        "engineering",
+        "istio"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "xbox-dev-platform-nsa-post-quantum-advisory-techs-franchise-players",
+      "title": "Xbox dev platform 👨‍💻, NSA post-quantum advisory ⚛️, tech's franchise players 🏃",
+      "url": "https://tldr.tech/tech/2026-12-03",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "i-installed-10-popular-free-shopify-apps-on-one-store-the-mobile-score",
+      "title": "I installed 10 popular free Shopify apps on one store. The mobile score fell from 76 to 54.",
+      "url": "https://dev.to/sitecraftplaybook/i-installed-10-popular-free-shopify-apps-on-one-store-the-mobile-score-fell-from-76-to-54-3jk0",
+      "summary": "\"Too many apps\" is the usual answer when a Shopify store is slow, and nobody puts numbers on it. So I did. I took one development store (Horizon theme, 16 products) and ran Lighthouse's default mobile test 5 times on eac",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T21:07:59.000Z",
+      "contentType": "article",
+      "tags": [
+        "shopify",
+        "webperf",
+        "lighthouse"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "quick-cookie-quiz-which-of-these-does-the-browser-actually-keep",
+      "title": "quick cookie quiz: which of these does the browser actually keep?",
+      "url": "https://dev.to/theomnikit/quick-cookie-quiz-which-of-these-does-the-browser-actually-keep-gnb",
+      "summary": "okay small quiz, no googling. your page is on https://shop.example.com and the server sends these Set-Cookie lines. which ones does the browser keep? 1. sid=abc; Path=/; Secure; HttpOnly; SameSite=Lax 2. pref=1; SameSite",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T21:07:10.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "security",
+        "http"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "why-you-shouldnt-paste-corporate-vpc-cidr-plans-into-server-side-subnet",
+      "title": "Why You Shouldn't Paste Corporate VPC CIDR Plans into Server-Side Subnet Calculators (and How Bitwise JS Solves It)",
+      "url": "https://dev.to/kitwharf/why-you-shouldnt-paste-corporate-vpc-cidr-plans-into-server-side-subnet-calculators-and-how-420b",
+      "summary": "Every time a network engineer or cloud architect pastes a production VPC CIDR block (10.42.16.0/22) or internal DMZ range into a legacy server-side subnet calculator, that topology travels over the wire in HTTP query str",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T21:06:50.000Z",
+      "contentType": "article",
+      "tags": [
+        "networking",
+        "devops",
+        "security"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "블록체인-위의-검증-가능한-추론-온체인-ai를-정말-믿을-수-있는가",
+      "title": "블록체인 위의 검증 가능한 추론: 온체인 AI를 정말 믿을 수 있는가?",
+      "url": "https://dev.to/record0x/beulrogcein-wiyi-geomjeung-ganeunghan-curon-oncein-aireul-jeongmal-mideul-su-issneunga-1gae",
+      "summary": "시장이 스스로를 속이는 온갖 기발한 방식을 30년 동안 지켜봤다. 그리고 지금, 크립토와 인공지능 커뮤니티는 그 역사상 가장 정교한 거짓말 장부를 만들고 있거나 혹은 진정한 패러다임의 전환을 이뤄내고 있다. 실제로 테이블 위에 놓인 기술적 메커니즘을 냉정하게 뜯어봐야 한다. 2023년 5월 24일, Alameda Research가 주도하고 카이로 기반의 Starknet이 파트너로 참여한 가운",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-03T21:05:46.000Z",
+      "contentType": "article",
+      "tags": [
+        "korean",
+        "blockchain",
+        "bitcoin"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "where-to-buy-old-twitter-accounts-in-2830",
+      "title": "Where to Buy Old Twitter Accounts in 2830",
+      "url": "https://velog.io/@jmantunezzr/Where-to-Buy-Old-Twitter-Accounts-in-2830",
+      "summary": "Buy Old Twitter Accounts: Operational Guide for Marketers, Agencies, and Growth Teams 👉 Official Contact Channels: ✔️ Telegram: @TOPPVAHUB (Fastest Response) ✔️ WhatsApp: +1 (236) 871-3501 ✔️ Discord: Top pva hub ✔️ Web",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T21:16:45.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "26d04a",
+      "title": "26D04a",
+      "url": "https://velog.io/@youngkyoo_kim/26D04a",
+      "summary": "인프라 인수검사 및 운영 변경 검증 체계 전체 내용을 다음 세 가지 관리 영역으로 구분했습니다. 관리 영역 목적 구성 실제 발생 Case 관리 기존 장애 및 구성 오류의 재발 방지 기존 13건 + Hyper-Threading 누락 1건 Baseline & Drift 관리 요청 사양과 실제 구성의 차이 및 작업 이후 변경 탐지 이전 제안 19건 + 신규 보완 항목 9건 Validation & ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T20:54:31.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "paper-llava-visual-instruction-tuning",
+      "title": "[Paper] LLaVA: Visual Instruction Tuning",
+      "url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
+      "summary": "(Background) Instruction Tuning Instruction Tuning: Pre-trained LLM을 다양한 자연어 Instruction에 맞게 적절한 Response를 생성하도록 Fine-tuning 하는 것. 기존 Language Model의 Next-token prediction 방식은 그대로 사용하되, Instruction-Response 형태의 data를 이용하",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T20:22:50.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "앱-등록부터-첫-비공개-테스트까지-play-console-화면-순서대로",
+      "title": "앱 등록부터 첫 비공개 테스트까지, Play Console 화면 순서대로",
+      "url": "https://velog.io/@act605/%EC%95%B1-%EB%93%B1%EB%A1%9D%EB%B6%80%ED%84%B0-%EC%B2%AB-%EB%B9%84%EA%B3%B5%EA%B0%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EA%B9%8C%EC%A7%80-Play-Console-%ED%99%94%EB%A9%B4-%EC%88%9C%EC%84%9C%EB%8C%80%EB%A1%9C",
+      "summary": "개인 개발자 계정이 앱을 출시하려면 먼저 비공개 테스트를 거쳐야 합니다. 조건은 테스터 12명이 14일 연속으로 옵트인한 상태입니다. 대부분의 글은 규칙을 설명합니다. 이 글은 아무것도 없는 계정에서 시작해 출시 버전이 검토에 들어가기까지 콘솔 화면을 순서대로 따라갑니다. 스크린샷은 모두 2026년 9월에 이 가이드를 쓰려고 등록한 앱 하나에서 찍었습니다. 중간에 실패한 것도, 실패한 그 단",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-03T19:54:10.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "why-do-sites-all-look-the-same-and-is-ai-making-it-worse",
+      "title": "Why do sites all look the same, and is AI making it worse?",
+      "url": "https://frontendfoc.us/issues/769",
+      "summary": "🚀 Frontend Focus #​769 — December 2, 2026 | Read on the web Creating Bevelled Corners with corner-shape — An informative look at the corner-shape property, already supported in Chromium browsers (and in Firefox 162 Nigh",
+      "sourceId": "frontend-focus",
+      "sourceName": "Frontend Focus",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "contentType": "article",
+      "score": 31
+    },
+    {
+      "slug": "ai가-나를-대체하기도-전에-내가-스스로-도태될까-봐-두렵습니다",
+      "title": "AI가 나를 대체하기도 전에 내가 스스로 도태될까 봐 두렵습니다",
+      "url": "https://daleseo.com/comprehension-debt/",
+      "summary": "코딩 에이전트로 생산성은 크게 올랐지만 정작 내가 맡은 시스템은 점점 모르게 된다는 개발자가 늘고 있습니다. 이해를 뒤로 미루며 쌓이는 이해 부채가 개인과 조직에 미치는 영향을 이야기합니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    },
+    {
+      "slug": "issue-641",
+      "title": "Issue #641",
+      "url": "https://feedpress.me/link/24028/17555261/issue-641",
+      "summary": "Learn how to use Style Queries as Conditional Modifiers, how to create stretchy selection indicators, how the CSS random() function works, and more.",
+      "sourceId": "css-weekly",
+      "sourceName": "CSS Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Newsletter"
+      ],
+      "score": 28
+    },
+    {
+      "slug": "소프트웨어-팩토리software-factory",
+      "title": "소프트웨어 팩토리(Software Factory)",
+      "url": "https://daleseo.com/software-factory/",
+      "summary": "AI 에이전트가 코드를 쓰고 사람은 의도와 검증을 맡는 소프트웨어 팩토리를 살펴봅니다. 1960년대 원조 개념부터 자율성 5단계, 다크 팩토리 사례, 그리고 진짜 병목인 검증까지 다룹니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "contentType": "article",
+      "score": 23
+    }
+  ]
+}
