@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-05",
+  "collectedAt": "2026-12-05T03:15:18.410Z",
+  "items": [
+    {
+      "slug": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "Hacker News 토론 562개 · 796 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "contentType": "discussion",
+      "engagement": 796,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "claude-still-falls-for-old-jailbreak-exploits",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "summary": "Hacker News 토론 180개 · 320 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "contentType": "discussion",
+      "engagement": 320,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cleanyourtv-remove-ads-and-bloat-from-android-tv-and-google-tv",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "summary": "Hacker News 토론 158개 · 433 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T15:44:29.000Z",
+      "contentType": "discussion",
+      "engagement": 433,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "into-which-trinitarian-heresy-hath-ye-fallen",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "summary": "Hacker News 토론 294개 · 390 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T17:48:54.000Z",
+      "contentType": "discussion",
+      "engagement": 390,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "infisicalinfisical-typescript",
+      "title": "Infisical/infisical (TypeScript)",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:15:16.406Z",
+      "contentType": "repo",
+      "engagement": 31420,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "tauricresearchtradingagents-typescript",
+      "title": "TauricResearch/TradingAgents (TypeScript)",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "summary": "TradingAgents: Towards Agentic Finance Research",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:15:16.407Z",
+      "contentType": "repo",
+      "engagement": 125186,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "mattpocockskills-shell",
+      "title": "mattpocock/skills (Shell)",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:15:16.402Z",
+      "contentType": "repo",
+      "engagement": 339629,
+      "tags": [
+        "github",
+        "Shell"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "bitcoinbitcoin-c",
+      "title": "bitcoin/bitcoin (C++)",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "Bitcoin Core integration/staging tree",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:15:16.403Z",
+      "contentType": "repo",
+      "engagement": 91065,
+      "tags": [
+        "github",
+        "C++"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "announcing-typescript-71-rc",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "summary": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScript 7.1 Beta, we’ve sh",
+      "sourceId": "typescript-blog",
+      "sourceName": "TypeScript Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-04T18:47:44.000Z",
+      "contentType": "article",
+      "tags": [
+        "TypeScript"
+      ],
+      "score": 51
+    },
+    {
+      "slug": "secp256k1bitcoin의-타원곡선을-펜-플로터로-그려봤다",
+      "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+      "url": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱을 만듦 Claude Opus 4.6으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 Claude Fable이 버그를 수정함 Bitcoin에 쓰이는 secp256k1에는 출처가 설명되지 않은 상수가 없지만, Satoshi Naka",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T01:31:51.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-aeon-crypto-claude의-구조화-격자-공격까지-막는-양자내성-2-adic-암호-스위트-rust",
+      "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
+      "url": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다. AEON-256: S-box 없는 10라운드 블록/스트림 암호 AEON-Lacunary Seal: AEAD AEON-ZK Si",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T01:04:22.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "신뢰할-만한-소식통에게-ecc-p-256이-깨졌다는-소식을-들었다",
+      "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+      "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님 NSA가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC) 로의 즉각적인 전환을 촉구함 NSA의 점검 우선순위는 256비트 타원곡선 암호의 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T00:32:50.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "libkrun-프로그램에-microvm-기반-프로세스-격리를-추가하는-라이브러리",
+      "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+      "url": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행할 수 있게 하는 동적 라이브러리 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행할 수 있게 함 Linux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework로 하드웨어 가상화를 사용. ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T00:30:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "this-week-in-react-308",
+      "title": "This Week In React 308",
+      "url": "https://substack.thisweekinreact.com/p/this-week-in-react-308",
+      "summary": "Next.js, Storybook, Security, RSC, INP, Hyper Elements, GTKX, RTK, Immer, Jotai | NitroUI, Expo Router, Fabric, RTL, DevTools, Zalando, Safe Areas, Metro, Agents | Effect, Vite, CSS, Node.js, tidy, Ro",
+      "sourceId": "this-week-in-react",
+      "sourceName": "This Week In React",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-04T13:31:51.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "post-quantum-github-ssh",
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T20:34:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "package-conflict-management-and-build-system-documentation",
+      "title": "Package Conflict Management and Build System Documentation",
+      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T21:50:51.000Z",
+      "contentType": "article",
+      "tags": [
+        "zig"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "ascii-validation-from-25-to-114-gbs-with-simd",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T02:27:35.000Z",
+      "contentType": "article",
+      "tags": [
+        "performance"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-future-of-lume",
+      "title": "The future of Lume",
+      "url": "https://lume.land/blog/posts/lume-4/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-04T18:05:06.000Z",
+      "contentType": "article",
+      "tags": [
+        "web",
+        "nodejs"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "designing-fault-tolerant-webhook-delivery-signature-verification",
+      "title": "Designing Fault-Tolerant Webhook Delivery: Signature Verification, Jittered Backoff, Idempotency, and Dead-Letter Queues",
+      "url": "https://dev.to/instawebhook/designing-fault-tolerant-webhook-delivery-signature-verification-jittered-backoff-idempotency-32la",
+      "summary": "Webhooks look simple on paper: an event happens in System A, and an HTTP POST lands at a URL in System B. Under production traffic, though, the public internet adds packet loss, connection resets, DNS stalls, gateway tim",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:02:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "depin의-진짜-수익성-문제-토큰-인센티브와-실제-수요-사이의-거대한-간극",
+      "title": "DePIN의 진짜 수익성 문제: 토큰 인센티브와 실제 수요 사이의 거대한 간극",
+      "url": "https://dev.to/record0x/depinyi-jinjja-suigseong-munje-tokeun-insentibeuwa-silje-suyo-saiyi-geodaehan-gangeug-1dm2",
+      "summary": "하드웨어 기반 토큰 경제의 흥망성쇠를 삼십 년 동안 지켜봐 온 나로서는, 요즘의 탈중앙화 물리적 인프라 네트워크(DePIN) 내러티브가 낯설지 않다. 숫자를 한번 들여다보자. 2024년 6월 5일, 메사리(Messari)는 DePIN의 전체 활성 노드가 65만 5천 개에 달했다는 데이터를 발표했다. 정말 어마어마한 하드웨어 규모다. 하지만 토큰 보상을 걷어내고 실제 유틸리티와 외부 수수료 창",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:05:48.000Z",
+      "contentType": "article",
+      "tags": [
+        "korean",
+        "blockchain",
+        "bitcoin"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-real-revenue-problem-in-depin-the-chasm-between-token-incentives",
+      "title": "The Real Revenue Problem in DePIN: The Chasm Between Token Incentives and True Demand",
+      "url": "https://dev.to/record0x/the-real-revenue-problem-in-depin-the-chasm-between-token-incentives-and-true-demand-3mk5",
+      "summary": "I have watched hardware-based token economies cycle through boom and bust for three decades, and the current Decentralized Physical Infrastructure Network narrative smells awfully familiar. Let's look at the numbers. On ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:05:45.000Z",
+      "contentType": "article",
+      "tags": [
+        "cryptocurrency",
+        "blockchain",
+        "bitcoin"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "supplement-cost-per-serving-the-formula-and-the-label-edge-cases",
+      "title": "Supplement cost per serving: the formula and the label edge cases",
+      "url": "https://dev.to/healthworldwebeditorial/supplement-cost-per-serving-the-formula-and-the-label-edge-cases-5f83",
+      "summary": "Disclosure: written by the Health World Web editorial team, who publish healthworldweb.com and the sister site healthysupplements.us. No affiliate links. A supplement label has two numbers that people mix up: the serving",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-05T03:05:42.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "health",
+        "tutorial"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "h-bi-tn-bnh-hc-bi-bn-kiu-v-nng-cao-k-thut",
+      "title": "Hồ bơi Tân Bình: Học bơi bốn kiểu và nâng cao kỹ thuật",
+      "url": "https://velog.io/@saigonswimming/H-bi-Tn-Bnh-Hc-bi-bn-kiu-v-nng-cao-k-thut",
+      "summary": "Khi đã nắm vững những kỹ năng bơi cơ bản, nhiều người muốn học thêm các kiểu bơi khác để đa dạng hóa hoạt động vận động và cải thiện khả năng kiểm soát cơ thể dưới nước. Tuy nhiên, mỗi kiểu bơi đều có đặc điểm chuyển độn",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T03:13:05.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "2024-바이오ai-경진대회-대상-회고",
+      "title": "2024 바이오AI 경진대회 대상 회고",
+      "url": "https://velog.io/@juheon-jeong/bio-ai-competition-2024",
+      "summary": "한 줄 요약 대학원 1학년 때 5명 팀의 공동 리더로 참가, 2개월 준비 끝에 대상 대회 정보 항목 내용 대회 바이오AI융합경진대회 시기 2024.11 수상 주관 충남대학교 바이오AI융합연구센터·(주)신테카바이오 기간 약 2개월, 학기 중 과제 주어진 바이오 데이터를 분석하고 AI 모델을 설계해 최고 성능 달성 범위 기획, 데이터 분석, 모델 개발, 결과 발표 결과 대상 팀 구성과 내 역할 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T03:12:34.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "판정-근거를-보여-주는-grad-cam",
+      "title": "판정 근거를 보여 주는 Grad-CAM",
+      "url": "https://velog.io/@juheon-jeong/grad-cam-explained",
+      "summary": "한 줄 요약 분류 결과와 함께 모델이 이미지의 어디를 보고 판정했는지 색 지도로 표시 왜 필요한가 \"불량 0.93\"만 보이면 사용자는 판정을 믿을지 정하기 어려움 주목 영역이 결함 위치와 맞으면 판정을 받아들이기 쉬움 엉뚱한 곳(배경·글자·조명)을 보면 데이터 편향을 의심할 단서 원리 마지막 합성곱 층 특징맵 사용: 공간 정보와 고수준 의미를 함께 가짐 클래스 점수를 특징맵으로 미분, 채널별",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T03:12:33.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "탐지-후-추적-bytetrack과-oc-sort-원리",
+      "title": "탐지 후 추적: ByteTrack과 OC-SORT 원리",
+      "url": "https://velog.io/@juheon-jeong/bytetrack-ocsort",
+      "summary": "한 줄 요약 ByteTrack은 낮은 점수 상자도 두 번째 연결에 쓰고, OC-SORT는 가림 뒤 관측으로 칼만 필터를 고쳐 잡음 탐지 후 추적이란 단계 하는 일 탐지·예측 탐지기로 상자·점수 얻기, 기존 궤적은 칼만 필터로 이번 위치 예측 연결 예측·탐지 상자 IoU를 비용으로 헝가리안 매칭, 남은 탐지는 새 궤적 ByteTrack 핵심 기존 방식은 점수 낮은 상자를 버려 가려진 대상까지 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-05T03:12:33.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "strings-in-text-overflow-a-win-for-truncated-text",
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "summary": "What does text-overflow: do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! orig",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-04T14:58:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "text-overflow",
+        "typography"
+      ],
+      "score": 34
+    },
+    {
+      "slug": "meta-considers-phone-openai-revenue-flatlines-systems-research",
+      "title": "Meta considers phone 📱, OpenAI revenue flatlines 📉, systems research 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-04",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "alchemy로-cloudflare-인프라를-타입스크립트로-관리하기",
+      "title": "Alchemy로 Cloudflare 인프라를 타입스크립트로 관리하기",
+      "url": "https://daleseo.com/alchemy/",
+      "summary": "Alchemy는 Effect 위에 만들어진 타입스크립트 IaC 프레임워크입니다. R2 버킷과 Worker를 코드로 선언해 계정 없이 로컬에서 실행하고, 스테이지별로 배포하는 흐름을 정리합니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    }
+  ]
+}
