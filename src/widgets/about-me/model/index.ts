@@ -1,7 +1,18 @@
+export { profileData, skillsData, careerData } from "./portfolio-data";
+export type { CareerItem, CareerType, SkillCategory } from "./portfolio-data";
 export {
-    profileData,
-    skillsData,
-    careerData,
-    projectsData,
-} from "./portfolio-data";
-export type { CareerItem, CareerType, Project, SkillCategory, TechGroup } from "./portfolio-data";
+    projectDetails,
+    getProjectDetail,
+    getNextProject,
+} from "./project-detail";
+export type {
+    CaseVisual,
+    CompareRow,
+    FlowEdge,
+    FlowNode,
+    ImpactStat,
+    ProjectCase,
+    ProjectDetail,
+    ProjectExtra,
+    ProjectScreen,
+} from "./project-detail";

@@ -1,4 +1,4 @@
-import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaBlog, FaEnvelope, FaGithub } from "react-icons/fa6";
 import Link from "next/link";
 import { ROUTES } from "@shared/routes";
 import { profileData } from "../model";
@@ -84,15 +84,13 @@ export const ContactSection = () => {
                             >
                                 <FaGithub size={16} />
                             </a>
-                            <a
-                                href={profileData.linkedin}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="LinkedIn"
+                            <Link
+                                href={ROUTES.POSTS}
+                                aria-label="Blog"
                                 className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-zinc-400 transition-colors hover:border-[#c9cbf8] hover:text-[#c9cbf8]"
                             >
-                                <FaLinkedinIn size={16} />
-                            </a>
+                                <FaBlog size={16} />
+                            </Link>
                         </div>
                     </Reveal>
                 </div>

@@ -1,62 +1,47 @@
-import { useEffect, useRef, useState } from "react";
+import { CSSProperties, useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
     motion,
     useScroll,
     useTransform,
     type MotionValue,
 } from "framer-motion";
-import { ExternalLink } from "lucide-react";
-import { type Project, projectsData } from "../model";
+import { FaArrowRight, FaArrowUpRightFromSquare } from "react-icons/fa6";
+import { ROUTES } from "@shared/routes";
+import { TECH } from "../config/tech-stack";
+import { type ProjectDetail, projectDetails } from "../model";
 import { SectionHeading } from "./motion";
+import { TechIcon } from "./TechIcon";
 
-/** 이미지가 여러 장이면 자동 순환하는 프리뷰 영역 */
-const ProjectPreview = ({ project }: { project: Project }) => {
-    const [current, setCurrent] = useState(0);
-    const images = project.images ?? [];
-
-    useEffect(() => {
-        if (images.length <= 1) return;
-        const timer = setInterval(
-            () => setCurrent((prev) => (prev + 1) % images.length),
-            2600
-        );
-        return () => clearInterval(timer);
-    }, [images.length]);
-
-    const currentImage = images[current];
-
-    if (!currentImage) {
-        // 이미지가 없는 프로젝트는 타이포 데코로 채운다
-        return (
-            <div className="relative flex h-full min-h-[220px] items-center justify-center overflow-hidden bg-[radial-gradient(circle_at_30%_30%,rgba(201,203,248,0.18),transparent_60%)]">
-                <span className="select-none text-[7rem] font-black leading-none text-white/[0.07] md:text-[11rem]">
-                    {project.title.slice(0, 2)}
-                </span>
-            </div>
-        );
-    }
+/** 실서비스 스크린 프리뷰 — 호버하면 긴 화면이 천천히 스크롤되고 폰 목업이 떠오른다 */
+const ProjectPreview = ({ project }: { project: ProjectDetail }) => {
+    const { desktop, mobile } = project.screens;
 
     return (
-        <div className="relative h-full min-h-[220px] overflow-hidden bg-black/40">
-            <Image
-                src={currentImage}
-                alt={project.title}
-                fill
-                className="object-cover"
+        <div className="relative h-full min-h-[260px] overflow-hidden bg-black/40 md:min-h-[420px]">
+            <div
+                aria-hidden
+                className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,var(--pj-accent),transparent_60%)] opacity-20"
             />
-            {images.length > 1 && (
-                <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5">
-                    {images.map((_, idx) => (
-                        <span
-                            key={idx}
-                            className={`h-1.5 w-1.5 rounded-full transition-colors ${
-                                idx === current ? "bg-white" : "bg-white/30"
-                            }`}
-                        />
-                    ))}
-                </div>
-            )}
+            <div className="absolute inset-x-6 top-8 bottom-0 overflow-hidden rounded-t-xl border border-b-0 border-white/10 shadow-[0_20px_60px_rgba(0,0,0,0.5)] md:inset-x-10 md:top-12">
+                <Image
+                    src={desktop.src}
+                    width={desktop.width}
+                    height={desktop.height}
+                    alt={`${project.name} 화면`}
+                    className="absolute inset-0 h-full w-full object-cover object-top transition-[object-position] duration-[4000ms] ease-in-out group-hover:object-bottom"
+                />
+            </div>
+            <div className="absolute bottom-4 right-4 w-[22%] max-w-[110px] translate-y-6 overflow-hidden rounded-[1rem] border-4 border-[#1d1d22] opacity-0 shadow-[0_20px_50px_rgba(0,0,0,0.7)] transition-all duration-700 group-hover:translate-y-0 group-hover:opacity-100">
+                <Image
+                    src={mobile.src}
+                    width={mobile.width}
+                    height={mobile.height}
+                    alt=""
+                    className="block h-auto w-full"
+                />
+            </div>
         </div>
     );
 };
@@ -72,93 +57,123 @@ const StackCard = ({
     total,
     progress,
 }: {
-    project: Project;
+    project: ProjectDetail;
     index: number;
     total: number;
     progress: MotionValue<number>;
 }) => {
     const targetScale = 1 - (total - 1 - index) * 0.05;
     const scale = useTransform(progress, [index / total, 1], [1, targetScale]);
+    const techs = Array.from(new Set(project.techs.flatMap((g) => g.keys)));
 
     return (
         <div
             className="sticky mb-16 md:mb-24"
-            style={{ top: `calc(10vh + ${index * 26}px)` }}
+            style={
+                {
+                    top: `calc(10vh + ${index * 26}px)`,
+                    "--pj-accent": project.accent,
+                } as CSSProperties
+            }
         >
             <motion.article
                 style={{ scale }}
-                className="origin-top overflow-hidden rounded-3xl border border-white/10 bg-[#141419] shadow-[0_24px_80px_rgba(0,0,0,0.55)]"
+                className="group origin-top overflow-hidden rounded-3xl border border-white/10 bg-[#141419] shadow-[0_24px_80px_rgba(0,0,0,0.55)]"
             >
                 <div className="grid grid-cols-1 md:grid-cols-[1.1fr_1fr]">
                     <div className="flex flex-col gap-5 p-7 md:p-12">
                         <div className="flex items-center justify-between">
-                            <span className="text-sm font-black tracking-widest text-[#c9cbf8]">
+                            <span className="text-sm font-black tracking-widest text-[var(--pj-accent)]">
                                 {String(index + 1).padStart(2, "0")}
                             </span>
-                            <span className="text-xs font-semibold uppercase tracking-[0.25em] text-zinc-500">
+                            <span className="text-xs font-semibold tracking-[0.2em] text-zinc-500">
                                 {project.company}
                             </span>
                         </div>
 
                         <div>
                             <h3 className="text-3xl font-black tracking-tight text-white md:text-5xl">
-                                {project.title}
+                                {project.name}
+                                <span className="ml-3 text-base font-bold tracking-normal text-zinc-500 md:text-xl">
+                                    {project.title}
+                                </span>
                             </h3>
                             <div className="mt-3 flex flex-wrap items-center gap-2">
-                                {project.role && (
-                                    <span className="rounded-full border border-[#c9cbf8]/40 px-3 py-1 text-xs font-semibold text-[#c9cbf8]">
-                                        {project.role}
-                                    </span>
-                                )}
-                                {project.period && (
-                                    <span className="text-xs tracking-wider text-zinc-500">
-                                        {project.period}
-                                    </span>
-                                )}
+                                <span className="rounded-full border border-[var(--pj-accent)]/40 px-3 py-1 text-xs font-semibold text-[var(--pj-accent)]">
+                                    {project.role}
+                                </span>
+                                <span className="text-xs tracking-wider text-zinc-500">
+                                    {project.period}
+                                </span>
                             </div>
                         </div>
 
-                        <p className="text-sm leading-relaxed text-zinc-400 md:text-base">
-                            {project.description}
+                        <p className="text-base font-bold leading-snug text-white md:text-lg">
+                            {project.tagline}
+                        </p>
+                        <p className="text-sm leading-relaxed text-zinc-400">
+                            {project.summary}
                         </p>
 
-                        <div className="mt-auto space-y-3 pt-2">
-                            {project.techs.map((group) => (
+                        {/* 핵심 지표 2개 */}
+                        <div className="grid grid-cols-2 gap-3">
+                            {project.impact.slice(0, 2).map((stat) => (
                                 <div
-                                    key={group.type}
-                                    className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5"
+                                    key={stat.label}
+                                    className="rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3"
                                 >
-                                    <span className="w-16 shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-600">
-                                        {group.type}
-                                    </span>
-                                    <div className="flex flex-wrap gap-1.5">
-                                        {group.stacks.map((stack) => (
-                                            <span
-                                                key={stack}
-                                                className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-0.5 text-xs text-zinc-300"
-                                            >
-                                                {stack}
-                                            </span>
-                                        ))}
-                                    </div>
+                                    <p className="text-2xl font-black text-[var(--pj-accent)]">
+                                        {stat.prefix}
+                                        {stat.value.toLocaleString()}
+                                        {stat.suffix}
+                                    </p>
+                                    <p className="mt-0.5 text-[11px] text-zinc-500">
+                                        {stat.label}
+                                    </p>
                                 </div>
                             ))}
                         </div>
 
-                        {project.link && (
+                        {/* 기술 로고 */}
+                        <ul className="flex flex-wrap gap-1.5">
+                            {techs.map((tech) => (
+                                <li
+                                    key={tech}
+                                    title={TECH[tech].label}
+                                    className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] transition-transform hover:-translate-y-0.5"
+                                >
+                                    <TechIcon tech={tech} size={16} />
+                                    <span className="sr-only">
+                                        {TECH[tech].label}
+                                    </span>
+                                </li>
+                            ))}
+                        </ul>
+
+                        <div className="mt-auto flex flex-wrap items-center gap-5 pt-2">
+                            <Link
+                                href={ROUTES.ABOUT_PROJECT(project.slug)}
+                                className="group/cta inline-flex items-center gap-3 rounded-full bg-[var(--pj-accent)] px-5 py-2.5 text-sm font-bold text-[#08080b] transition-transform hover:scale-[1.03]"
+                            >
+                                케이스 스터디 보기
+                                <FaArrowRight
+                                    size={12}
+                                    className="transition-transform group-hover/cta:translate-x-1"
+                                />
+                            </Link>
                             <a
-                                href={project.link}
+                                href={project.link.href}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group mt-2 inline-flex w-fit items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#c9cbf8]"
+                                className="group/link inline-flex items-center gap-2 text-sm font-semibold text-zinc-300 transition-colors hover:text-white"
                             >
-                                Visit site
-                                <ExternalLink
-                                    size={14}
-                                    className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                                {project.link.label}
+                                <FaArrowUpRightFromSquare
+                                    size={11}
+                                    className="transition-transform group-hover/link:-translate-y-0.5 group-hover/link:translate-x-0.5"
                                 />
                             </a>
-                        )}
+                        </div>
                     </div>
 
                     <ProjectPreview project={project} />
@@ -177,20 +192,23 @@ export const ProjectSection = () => {
     });
 
     return (
-        <section className="mx-auto w-full max-w-[1200px] px-6 py-28 md:px-10 md:py-40">
+        <section
+            id="projects"
+            className="mx-auto w-full max-w-[1200px] scroll-mt-16 px-6 py-28 md:px-10 md:py-40"
+        >
             <SectionHeading
                 index="04"
                 title="Projects"
-                sub="실서비스에서 부딪히며 만든 것들. 카드를 스크롤로 넘겨 보세요."
+                sub="운영 중인 서비스에서 부딪히며 만든 것들. 카드를 넘기고, 케이스 스터디로 들어가 보세요."
             />
 
             <div ref={containerRef}>
-                {projectsData.map((project, i) => (
+                {projectDetails.map((project, i) => (
                     <StackCard
-                        key={project.title}
+                        key={project.slug}
                         project={project}
                         index={i}
-                        total={projectsData.length}
+                        total={projectDetails.length}
                         progress={scrollYProgress}
                     />
                 ))}

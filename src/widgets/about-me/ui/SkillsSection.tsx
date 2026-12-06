@@ -1,6 +1,8 @@
 import cn from "@shared/lib/cn";
+import { TECH, type TechKey } from "../config/tech-stack";
 import { skillsData } from "../model";
 import { Reveal, SectionHeading } from "./motion";
+import { TechIcon } from "./TechIcon";
 
 /**
  * 무한 마퀴 한 줄. 트랙에 동일 콘텐츠 2벌을 두고 절반만큼 이동시켜 루프를 잇는다.
@@ -13,7 +15,7 @@ const MarqueeRow = ({
     duration,
 }: {
     label: string;
-    items: readonly string[];
+    items: readonly TechKey[];
     reverse?: boolean;
     duration: number;
 }) => {
@@ -21,15 +23,22 @@ const MarqueeRow = ({
         <div aria-hidden={reverse} className="flex items-center gap-10 pr-10">
             {items.map((item, i) => (
                 <span key={item} className="flex items-center gap-10">
-                    <span
-                        className={cn(
-                            "whitespace-nowrap text-4xl font-black tracking-tight md:text-6xl",
-                            i % 2 === 0
-                                ? "text-white"
-                                : "text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.45)]"
-                        )}
-                    >
-                        {item}
+                    <span className="flex items-center gap-4 md:gap-5">
+                        <TechIcon
+                            tech={item}
+                            size={44}
+                            className="h-9 w-9 md:h-12 md:w-12"
+                        />
+                        <span
+                            className={cn(
+                                "whitespace-nowrap text-4xl font-black tracking-tight md:text-6xl",
+                                i % 2 === 0
+                                    ? "text-white"
+                                    : "text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.45)]"
+                            )}
+                        >
+                            {TECH[item].label}
+                        </span>
                     </span>
                     <span className="text-xl text-[#c9cbf8]">✦</span>
                 </span>

@@ -1,18 +1,30 @@
 import { Reveal, ScrollFillText, CountUp, SectionHeading } from "./motion";
 
 const STATEMENT =
-    "안녕하세요, 프론트엔드 개발자 전다훈입니다. 2021년부터 B2B 설문 플랫폼과 커뮤니티 서비스를 만들며 사용자 경험을 최우선으로 고민해 왔습니다. 빠르고 직관적인 UI, 유지보수 가능한 코드, 그리고 팀과의 협업을 통해 더 나은 제품을 만드는 일을 좋아합니다.";
+    "서비스를 사용자 경험부터 운영 환경까지 하나의 흐름으로 바라봅니다. 프론트엔드·백엔드·인프라를 경험하며, 익숙한 방식에 머무르기보다 필요한 변화를 고민하고 실제 운영 환경에 안정적으로 적용해 왔습니다.";
 
 const VALUES = [
-    { label: "사용자 중심", desc: "UX를 최우선으로 개발합니다" },
-    { label: "지속 성장", desc: "끊임없이 배우고 도전합니다" },
-    { label: "팀 협업", desc: "소통과 협력을 중요시합니다" },
-    { label: "코드 품질", desc: "유지보수 가능한 코드를 씁니다" },
+    {
+        label: "무중단 전환",
+        desc: "Nginx 경로 분기와 세션 브리지로 재로그인 없이 화면 단위 전환, iChart 전면 이관",
+    },
+    {
+        label: "결제 정합성",
+        desc: "거래번호 UNIQUE·상태 조건부 갱신으로 지급 1회 보장, 결제 단위 락으로 중복 환불 차단",
+    },
+    {
+        label: "프론트엔드 성능",
+        desc: "실사용자 LCP 33%·INP 40% 개선, 공통 번들 43% 감소",
+    },
+    {
+        label: "데이터 · 인프라",
+        desc: "6,300만 건 집계 배치 43초 → 2초, EC2 6대 통합 모니터링 구축",
+    },
 ];
 
 const STATS = [
-    { value: 4, suffix: "+", label: "Years Experience" },
-    { value: 10, suffix: "+", label: "Projects" },
+    { value: 5, suffix: "+", label: "Years Experience" },
+    { value: 3, suffix: "", label: "Live Services" },
 ];
 
 /** 스크롤에 따라 단어가 밝아지는 자기소개 스테이트먼트 + 가치관/스탯 */

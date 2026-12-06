@@ -12,4 +12,5 @@ export const ROUTES = {
     TOOLS: "/tools/timestamp-converter",
     FOOD: "/food",
     ABOUT: "/about-me",
+    ABOUT_PROJECT: (slug: string) => `/about-me/projects/${slug}`,
 } as const;

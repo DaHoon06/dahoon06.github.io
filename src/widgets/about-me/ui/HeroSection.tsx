@@ -7,59 +7,10 @@ import {
     useScroll,
     useSpring,
     useTransform,
-    type Variants,
 } from "framer-motion";
 import { FaArrowDown, FaEnvelope, FaGithub } from "react-icons/fa6";
 import { profileData } from "../model";
-import { EASE_OUT, Magnetic } from "./motion";
-
-const lineVariants = (delay: number): Variants => ({
-    hidden: {},
-    show: {
-        transition: { staggerChildren: 0.04, delayChildren: delay },
-    },
-});
-
-const charVariants: Variants = {
-    hidden: { y: "115%", rotate: 5 },
-    show: {
-        y: "0%",
-        rotate: 0,
-        transition: { duration: 1, ease: [...EASE_OUT] },
-    },
-};
-
-/** 한 줄을 글자 단위로 쪼개 아래에서 차오르듯 등장시키는 키네틱 타이포 라인 */
-const KineticLine = ({
-    text,
-    delay,
-    className,
-}: {
-    text: string;
-    delay: number;
-    className?: string;
-}) => (
-    <motion.span
-        aria-label={text}
-        role="heading"
-        aria-level={1}
-        className="block overflow-hidden pb-[0.08em]"
-        variants={lineVariants(delay)}
-        initial="hidden"
-        animate="show"
-    >
-        {text.split("").map((char, i) => (
-            <motion.span
-                key={i}
-                aria-hidden
-                variants={charVariants}
-                className={`inline-block will-change-transform ${className ?? ""}`}
-            >
-                {char === " " ? " " : char}
-            </motion.span>
-        ))}
-    </motion.span>
-);
+import { EASE_OUT, KineticLine, Magnetic } from "./motion";
 
 /**
  * 고정(fixed) 인트로 히어로.
@@ -173,9 +124,9 @@ export const HeroSection = () => {
                         className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between"
                     >
                         <p className="max-w-md text-sm md:text-base leading-relaxed text-zinc-400">
-                            더 나은 UI와 더 빠른 웹을 위해 디테일에 집착하는
+                            {profileData.tagline},
                             <br />
-                            프론트엔드 개발자{" "}
+                            5년차 엔지니어{" "}
                             <strong className="font-semibold text-white">
                                 {profileData.name}
                             </strong>
@@ -218,9 +169,7 @@ export const HeroSection = () => {
                         SCROLL
                     </span>
                     <motion.span
-                        animate={
-                            reduceMotion ? undefined : { y: [0, 8, 0] }
-                        }
+                        animate={reduceMotion ? undefined : { y: [0, 8, 0] }}
                         transition={{
                             duration: 1.6,
                             repeat: Infinity,

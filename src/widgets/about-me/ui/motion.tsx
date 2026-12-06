@@ -14,6 +14,7 @@ import {
     useSpring,
     useTransform,
     type MotionValue,
+    type Variants,
 } from "framer-motion";
 import cn from "@shared/lib/cn";
 
@@ -149,33 +150,91 @@ export const ScrollFillText = ({ text, className }: ScrollFillTextProps) => {
 
 interface CountUpProps {
     value: number;
+    /** 시작값 — 43→2처럼 줄어드는 지표는 큰 값에서 내려온다 */
+    from?: number;
+    prefix?: string;
     suffix?: string;
     className?: string;
 }
 
-/** 뷰포트 진입 시 0부터 목표값까지 세는 카운터 */
-export const CountUp = ({ value, suffix = "", className }: CountUpProps) => {
+/** 뷰포트 진입 시 시작값(기본 0)에서 목표값까지 세는 카운터 */
+export const CountUp = ({
+    value,
+    from = 0,
+    prefix = "",
+    suffix = "",
+    className,
+}: CountUpProps) => {
     const ref = useRef<HTMLSpanElement>(null);
     const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-    const [display, setDisplay] = useState(0);
+    const [display, setDisplay] = useState(from);
 
     useEffect(() => {
         if (!inView) return;
-        const controls = animate(0, value, {
+        const controls = animate(from, value, {
             duration: 1.6,
             ease: EASE_OUT,
             onUpdate: (v) => setDisplay(Math.round(v)),
         });
         return () => controls.stop();
-    }, [inView, value]);
+    }, [inView, from, value]);
 
     return (
         <span ref={ref} className={className}>
-            {display}
+            {prefix}
+            {display.toLocaleString()}
             {suffix}
         </span>
     );
 };
+
+const lineVariants = (delay: number): Variants => ({
+    hidden: {},
+    show: {
+        transition: { staggerChildren: 0.04, delayChildren: delay },
+    },
+});
+
+const charVariants: Variants = {
+    hidden: { y: "115%", rotate: 5 },
+    show: {
+        y: "0%",
+        rotate: 0,
+        transition: { duration: 1, ease: [...EASE_OUT] },
+    },
+};
+
+/** 한 줄을 글자 단위로 쪼개 아래에서 차오르듯 등장시키는 키네틱 타이포 라인 */
+export const KineticLine = ({
+    text,
+    delay,
+    className,
+}: {
+    text: string;
+    delay: number;
+    className?: string;
+}) => (
+    <motion.span
+        aria-label={text}
+        role="heading"
+        aria-level={1}
+        className="block overflow-hidden pb-[0.08em]"
+        variants={lineVariants(delay)}
+        initial="hidden"
+        animate="show"
+    >
+        {text.split("").map((char, i) => (
+            <motion.span
+                key={i}
+                aria-hidden
+                variants={charVariants}
+                className={`inline-block will-change-transform ${className ?? ""}`}
+            >
+                {char === " " ? "\u00a0" : char}
+            </motion.span>
+        ))}
+    </motion.span>
+);
 
 interface SectionHeadingProps {
     index: string;
@@ -187,7 +246,7 @@ interface SectionHeadingProps {
 export const SectionHeading = ({ index, title, sub }: SectionHeadingProps) => (
     <Reveal className="mb-14 md:mb-20">
         <div className="flex items-baseline gap-3 md:gap-5">
-            <span className="text-sm md:text-base font-semibold tracking-widest text-[#c9cbf8]">
+            <span className="text-sm md:text-base font-semibold tracking-widest text-[var(--pj-accent,#c9cbf8)]">
                 ({index})
             </span>
             <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tight text-white">
