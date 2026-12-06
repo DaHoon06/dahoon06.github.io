@@ -38,7 +38,7 @@ export const ProjectPreview = ({
                     alt={`${project.title} 미리보기`}
                     fill
                     sizes="(max-width: 768px) 100vw, 520px"
-                    className="object-cover"
+                    className="object-cover object-top transition-[object-position] duration-[4000ms] ease-in-out group-hover:object-bottom"
                 />
             ) : (
                 // 이미지가 없는 프로젝트는 모노톤 타이포 플레이스홀더로 채운다

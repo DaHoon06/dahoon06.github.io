@@ -1,5 +1,7 @@
+import { TECH } from "../config/tech-stack";
 import { skillsData, stackRatioData } from "../model";
 import { Reveal } from "./motion";
+import { TechIcon } from "./TechIcon";
 
 const RATIO_TONES = ["bg-zinc-200", "bg-zinc-500", "bg-zinc-700"];
 const RATIO_TEXT = ["text-black", "text-white", "text-white"];
@@ -78,9 +80,10 @@ export const SkillsSection = () => (
                         {category.items.map((item) => (
                             <li
                                 key={item}
-                                className="rounded-lg bg-white/[0.06] px-3 py-1.5 text-[13px] text-zinc-200"
+                                className="inline-flex items-center gap-2 rounded-lg bg-white/[0.06] px-3 py-1.5 text-[13px] text-zinc-200 transition-colors hover:bg-white/[0.1]"
                             >
-                                {item}
+                                <TechIcon tech={item} size={14} />
+                                {TECH[item].label}
                             </li>
                         ))}
                     </ul>

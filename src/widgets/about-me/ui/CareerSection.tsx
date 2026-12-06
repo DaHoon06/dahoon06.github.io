@@ -5,6 +5,7 @@ import { Reveal } from "./motion";
 const GROUPS: { label: string; type: CareerItem["type"] }[] = [
     { label: "경력", type: "career" },
     { label: "교육", type: "education" },
+    { label: "활동", type: "activity" },
 ];
 
 /** 기간 | 회사·직무·설명 형태의 표 형식 경력 리스트 */
@@ -14,7 +15,7 @@ export const CareerSection = () => (
             <Reveal>
                 <SectionTitle
                     title="Career"
-                    lead="설문 플랫폼 스타트업에서 풀스택으로 서비스 전반을 경험했고, 지금은 대규모 커뮤니티 서비스의 프론트엔드를 맡고 있습니다."
+                    lead="설문 플랫폼에서 MVP부터 서비스 전반을 만들었고, 지금은 대규모 커뮤니티의 레거시 전환·결제·성능·인프라를 맡고 있습니다."
                 />
             </Reveal>
 

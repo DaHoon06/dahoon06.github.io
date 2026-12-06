@@ -1,11 +1,17 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
-import { ROUTES } from "@shared/routes";
+import Image from "next/image";
+import { displayName } from "../lib/project-labels";
 import { type Project, type ProjectDetail as Detail } from "../model";
 import { Container, Eyebrow, SplitLayout } from "./layout";
 import { Reveal } from "./motion";
-import { ProjectPreview } from "./ProjectPreview";
+import { CaseStudies, caseAnchor } from "./project-detail/CaseStudies";
+import { DetailHero } from "./project-detail/DetailHero";
+import { ExtraWorks } from "./project-detail/ExtraWorks";
+import { MetricGrid } from "./project-detail/MetricGrid";
+import { PageCurtain } from "./project-detail/PageCurtain";
+import { ProjectNav } from "./project-detail/ProjectNav";
+import { Showcase } from "./project-detail/Showcase";
+import { TechMarquee, TechStackGrid } from "./project-detail/TechStack";
 
 interface ProjectDetailProps {
     project: Project;
@@ -15,6 +21,8 @@ interface ProjectDetailProps {
     prev?: Project;
     next?: Project;
 }
+
+const pad = (n: number) => String(n).padStart(2, "0");
 
 /** 좌측 섹션 제목 + 우측 본문 */
 const DetailBlock = ({
@@ -44,7 +52,13 @@ const DetailBlock = ({
     </Reveal>
 );
 
-/** 프로젝트 상세 — 히어로 · 지표 · 개요 · 주요 기여 · 문제 해결 · 기술 · 회고 · 이전/다음 */
+/**
+ * 프로젝트 상세 — 커튼 · 히어로 · 쇼케이스 · 지표 · 개요 · 기술 · 문제 해결 · 그 외 작업 · 회고 · 이전/다음.
+ *
+ * 강조 색은 브랜드 연보라(primary-000) 하나만 `--pj-accent`로 내려 시각화가 공유한다.
+ * 다른 프로젝트로 넘어가면 key가 바뀌어 커튼·등장 애니메이션이 다시 재생된다.
+ * overflow-x-clip은 sticky를 깨지 않으면서 가로 넘침(궤도·마퀴)만 잘라 낸다.
+ */
 export const ProjectDetail = ({
     project,
     detail,
@@ -52,214 +66,114 @@ export const ProjectDetail = ({
     total,
     prev,
     next,
-}: ProjectDetailProps) => (
-    <main className="pt-28 md:pt-36">
-        <Container>
-            <Link
-                href={ROUTES.ABOUT_PROJECTS}
-                className="group inline-flex items-center gap-2 text-sm text-zinc-400 transition-colors hover:text-white"
-            >
-                <ArrowLeft
-                    size={14}
-                    className="transition-transform group-hover:-translate-x-0.5"
-                />
-                Projects
-            </Link>
+}: ProjectDetailProps) => {
+    const gifs = project.images?.filter((src) => src.endsWith(".gif")) ?? [];
+    const blocks = ["Overview", "Tech Stack", "Problem Solving"];
+    if (detail.extras) blocks.push("More Works");
+    if (detail.takeaway) blocks.push("Takeaway");
+    const eyebrow = (title: string) => pad(blocks.indexOf(title) + 1);
 
-            {/* 히어로 */}
-            <Reveal delay={0.1}>
-                <header className="mt-10 md:mt-14">
-                    <p className="text-sm text-zinc-500">
-                        <span className="text-white">
-                            {String(index + 1).padStart(2, "0")}
-                        </span>{" "}
-                        / {String(total).padStart(2, "0")} · {project.company}
-                    </p>
-                    <h1 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-white md:text-6xl">
-                        {project.title}
-                    </h1>
-                    <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300 md:text-xl">
-                        {detail.summary}
-                    </p>
+    return (
+        <main
+            key={project.slug}
+            className="overflow-x-clip [--pj-accent:#c9cbf8]"
+        >
+            <PageCurtain label={displayName(project)} />
+            <DetailHero
+                project={project}
+                detail={detail}
+                index={index}
+                total={total}
+            />
 
-                    <dl className="mt-10 grid grid-cols-2 gap-6 border-t border-white/10 pt-6 text-sm md:grid-cols-4">
-                        {[
-                            ["회사", project.company],
-                            ["역할", project.role],
-                            ["기간", project.period],
-                        ]
-                            .filter(([, v]) => v)
-                            .map(([k, v]) => (
-                                <div key={k}>
-                                    <dt className="text-zinc-500">{k}</dt>
-                                    <dd className="mt-1 text-zinc-200">{v}</dd>
+            {project.screens && (
+                <Showcase project={project} screens={project.screens} />
+            )}
+
+            <Container>
+                {gifs.length > 0 && (
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                        {gifs.map((src, i) => (
+                            <Reveal key={src} delay={i * 0.12}>
+                                <div className="group relative aspect-[600/319] overflow-hidden rounded-lg border border-white/10 bg-[#202020]">
+                                    <Image
+                                        src={src}
+                                        alt={`${project.title} 기능 미리보기 ${i + 1}`}
+                                        fill
+                                        unoptimized
+                                        sizes="(max-width: 768px) 100vw, 540px"
+                                        className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                                    />
                                 </div>
-                            ))}
-                        {project.link && (
-                            <div>
-                                <dt className="text-zinc-500">링크</dt>
-                                <dd className="mt-1">
-                                    <a
-                                        href={project.link}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="group inline-flex items-center gap-1 text-white hover:underline"
-                                    >
-                                        사이트 방문
-                                        <ArrowUpRight size={13} />
-                                    </a>
-                                </dd>
-                            </div>
-                        )}
-                    </dl>
-                </header>
-            </Reveal>
+                            </Reveal>
+                        ))}
+                    </div>
+                )}
 
-            <Reveal delay={0.2}>
-                <ProjectPreview
-                    project={project}
-                    className="mt-14 aspect-[16/9] md:mt-20"
+                <MetricGrid metrics={detail.metrics} />
+
+                <DetailBlock eyebrow={eyebrow("Overview")} title="Overview">
+                    <div className="space-y-5 text-[15px] leading-relaxed text-zinc-300 md:text-base">
+                        {detail.overview.map((p) => (
+                            <p key={p}>{p}</p>
+                        ))}
+                    </div>
+                    {/* 무엇을 했는지 한눈에 — 각 항목은 아래 케이스로 이어진다 */}
+                    <ol className="mt-10 border-t border-white/10">
+                        {detail.cases.map((item, i) => (
+                            <li key={item.title}>
+                                <a
+                                    href={`#${caseAnchor(i)}`}
+                                    className="group flex items-baseline gap-5 border-b border-white/10 py-4 transition-colors hover:bg-white/[0.02]"
+                                >
+                                    <span className="text-sm tabular-nums text-zinc-500">
+                                        {pad(i + 1)}
+                                    </span>
+                                    <span className="flex-1 text-[15px] font-semibold text-white">
+                                        {item.title}
+                                    </span>
+                                    <span className="text-zinc-600 transition-transform group-hover:translate-y-0.5 group-hover:text-white">
+                                        ↓
+                                    </span>
+                                </a>
+                            </li>
+                        ))}
+                    </ol>
+                </DetailBlock>
+
+                <DetailBlock eyebrow={eyebrow("Tech Stack")} title="Tech Stack">
+                    <TechStackGrid groups={project.techs} />
+                </DetailBlock>
+            </Container>
+
+            <TechMarquee groups={project.techs} />
+
+            <Container className="mt-16 md:mt-24">
+                <CaseStudies
+                    eyebrow={eyebrow("Problem Solving")}
+                    cases={detail.cases}
                 />
-            </Reveal>
+            </Container>
 
-            {/* 핵심 지표 */}
-            <Reveal>
-                <ul className="grid grid-cols-1 gap-px overflow-hidden bg-white/10 py-px my-16 sm:grid-cols-3 md:my-24">
-                    {detail.metrics.map((m) => (
-                        <li key={m.label} className="bg-[#161616] py-8 sm:px-6">
-                            <p className="text-4xl font-bold tracking-tight text-white md:text-5xl">
-                                {m.value}
-                            </p>
-                            <p className="mt-2 text-sm text-zinc-500">
-                                {m.label}
-                            </p>
-                        </li>
-                    ))}
-                </ul>
-            </Reveal>
+            {detail.extras && (
+                <ExtraWorks
+                    eyebrow={eyebrow("More Works")}
+                    extras={detail.extras}
+                />
+            )}
 
-            <DetailBlock eyebrow="01" title="Overview">
-                <div className="space-y-5 text-[15px] leading-relaxed text-zinc-300 md:text-base">
-                    {detail.overview.map((p) => (
-                        <p key={p}>{p}</p>
-                    ))}
-                </div>
-            </DetailBlock>
-
-            <DetailBlock eyebrow="02" title="What I did">
-                <ol className="space-y-10">
-                    {detail.highlights.map((h, i) => (
-                        <li key={h.title} className="flex gap-5">
-                            <span className="pt-1 text-sm text-zinc-500 tabular-nums">
-                                {String(i + 1).padStart(2, "0")}
-                            </span>
-                            <div>
-                                <h3 className="text-lg font-semibold text-white">
-                                    {h.title}
-                                </h3>
-                                <p className="mt-2 text-[15px] leading-relaxed text-zinc-400">
-                                    {h.description}
-                                </p>
-                            </div>
-                        </li>
-                    ))}
-                </ol>
-            </DetailBlock>
-
-            <DetailBlock eyebrow="03" title="Problem Solving">
-                <div className="space-y-8">
-                    {detail.challenges.map((c) => (
-                        <dl
-                            key={c.problem}
-                            className="space-y-5 border border-white/10 p-6 text-[15px] leading-relaxed md:p-8"
-                        >
-                            {[
-                                ["문제", c.problem],
-                                ["해결", c.solution],
-                            ].map(([k, v]) => (
-                                <div key={k} className="flex gap-5">
-                                    <dt className="w-10 shrink-0 text-zinc-500">
-                                        {k}
-                                    </dt>
-                                    <dd className="text-zinc-300">{v}</dd>
-                                </div>
-                            ))}
-                            <div className="flex gap-5 border-t border-white/10 pt-5">
-                                <dt className="w-10 shrink-0 text-zinc-500">
-                                    결과
-                                </dt>
-                                <dd className="font-semibold text-primary-000">
-                                    {c.result}
-                                </dd>
-                            </div>
-                        </dl>
-                    ))}
-                </div>
-            </DetailBlock>
-
-            <DetailBlock eyebrow="04" title="Tech Stack">
-                <div className="space-y-4">
-                    {project.techs.map((group) => (
-                        <div
-                            key={group.type}
-                            className="flex flex-col gap-3 sm:flex-row sm:gap-6"
-                        >
-                            <span className="w-20 shrink-0 pt-1 text-sm text-zinc-500">
-                                {group.type}
-                            </span>
-                            <ul className="flex flex-wrap gap-2">
-                                {group.stacks.map((s) => (
-                                    <li
-                                        key={s}
-                                        className="border border-white/15 px-3 py-1 text-sm text-zinc-200"
-                                    >
-                                        {s}
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    ))}
-                </div>
-            </DetailBlock>
-
-            <DetailBlock eyebrow="05" title="Retrospective">
-                <p className="text-lg leading-relaxed text-zinc-300 md:text-xl">
-                    {detail.retrospective}
-                </p>
-            </DetailBlock>
-
-            {/* 이전 / 다음 프로젝트 — 앞 장은 되돌려 넘기고, 뒷 장은 앞으로 넘긴다 */}
-            <nav className="grid grid-cols-1 gap-px border-y border-white/10 bg-white/10 sm:grid-cols-2">
-                {prev ? (
-                    <Link
-                        href={ROUTES.ABOUT_PROJECT(prev.slug)}
-                        className="group bg-[#161616] py-10 sm:pr-8"
-                    >
-                        <span className="inline-flex items-center gap-2 text-sm text-zinc-500">
-                            <ArrowLeft size={14} /> 이전 프로젝트
-                        </span>
-                        <p className="mt-3 text-xl font-bold text-white transition-opacity group-hover:opacity-70 md:text-2xl">
-                            {prev.title}
+            <Container>
+                {detail.takeaway && (
+                    <DetailBlock eyebrow={eyebrow("Takeaway")} title="Takeaway">
+                        <p className="text-lg leading-relaxed text-zinc-300 md:text-xl">
+                            {detail.takeaway}
                         </p>
-                    </Link>
-                ) : (
-                    <div className="hidden bg-[#161616] sm:block" />
+                    </DetailBlock>
                 )}
-                {next && (
-                    <Link
-                        href={ROUTES.ABOUT_PROJECT(next.slug)}
-                        className="group bg-[#161616] py-10 text-right sm:pl-8"
-                    >
-                        <span className="inline-flex items-center gap-2 text-sm text-zinc-500">
-                            다음 프로젝트 <ArrowRight size={14} />
-                        </span>
-                        <p className="mt-3 text-xl font-bold text-white transition-opacity group-hover:opacity-70 md:text-2xl">
-                            {next.title}
-                        </p>
-                    </Link>
-                )}
-            </nav>
-            <div className="h-24 md:h-40" />
-        </Container>
-    </main>
-);
+
+                <ProjectNav prev={prev} next={next} />
+                <div className="h-24 md:h-40" />
+            </Container>
+        </main>
+    );
+};

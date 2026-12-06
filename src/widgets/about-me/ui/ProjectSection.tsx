@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { ROUTES } from "@shared/routes";
+import { TECH } from "../config/tech-stack";
 import { type Project, projectsData } from "../model";
 import { ProjectPreview } from "./ProjectPreview";
 import { Container, SectionTitle } from "./layout";
 import { Reveal } from "./motion";
+import { TechIcon } from "./TechIcon";
 
 /** 한 프로젝트 — 좌측 프리뷰, 우측 개요·역할·기술 스택 */
 const ProjectRow = ({
@@ -74,9 +76,17 @@ const ProjectRow = ({
                             <span className="w-16 shrink-0 text-zinc-500">
                                 {group.type}
                             </span>
-                            <span className="leading-relaxed text-zinc-300">
-                                {group.stacks.join(" · ")}
-                            </span>
+                            <ul className="flex flex-wrap gap-x-3 gap-y-2 leading-relaxed text-zinc-300">
+                                {group.stacks.map((tech) => (
+                                    <li
+                                        key={tech}
+                                        className="inline-flex items-center gap-1.5"
+                                    >
+                                        <TechIcon tech={tech} size={13} />
+                                        {TECH[tech].label}
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
                     ))}
                 </div>

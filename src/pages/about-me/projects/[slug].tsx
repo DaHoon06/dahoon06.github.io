@@ -5,6 +5,7 @@ import {
     getProjectDetail,
     ProjectDetail,
     projectsData,
+    TECH,
 } from "@widgets/about-me";
 import { AboutLayout } from "@widgets/layouts";
 
@@ -24,9 +25,10 @@ export default function ProjectDetailPage({ slug }: ProjectDetailPageProps) {
                 title={`${project.title} — 프로젝트 상세`}
                 description={detail.summary}
                 path={ROUTES.ABOUT_PROJECT(slug)}
-                keywords={project.techs.flatMap((t) => t.stacks).slice(0, 6)}
-                // 목업 데이터 단계라 검색 노출을 막는다 — 실제 내용으로 교체하면 제거
-                noindex
+                keywords={project.techs
+                    .flatMap((t) => t.stacks)
+                    .slice(0, 6)
+                    .map((key) => TECH[key].label)}
             />
             <AboutLayout sectionNav={false}>
                 <ProjectDetail

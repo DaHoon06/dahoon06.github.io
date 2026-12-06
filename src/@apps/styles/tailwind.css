@@ -207,3 +207,50 @@
     }
 }
 
+
+/* 포트폴리오 무한 마퀴 — 트랙에 콘텐츠 2벌을 두고 절반만큼 밀어 루프를 잇는다 */
+@keyframes pf-marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes pf-marquee-reverse {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* 프로젝트 상세 진입 커튼 — JS 하이드레이션 전에도 걷히도록 CSS 애니메이션으로 둔다 */
+@keyframes pf-curtain {
+    0%,
+    40% {
+        clip-path: inset(0 0 0 0);
+    }
+    100% {
+        clip-path: inset(0 0 100% 0);
+    }
+}
+
+@keyframes pf-curtain-label {
+    0% {
+        opacity: 0;
+        transform: translateY(40%);
+    }
+    25%,
+    45% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    75%,
+    100% {
+        opacity: 0;
+        transform: translateY(-40%);
+    }
+}

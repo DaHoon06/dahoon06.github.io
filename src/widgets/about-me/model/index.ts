@@ -9,14 +9,19 @@ export type {
     CareerItem,
     CareerType,
     Project,
+    ProjectScreen,
     SkillCategory,
     StackRatio,
     TechGroup,
 } from "./portfolio-data";
-export { projectDetailMock, getProjectDetail } from "./project-detail.mock";
+export { projectDetails, getProjectDetail } from "./project-detail";
 export type {
+    CaseVisual,
+    CompareRow,
+    FlowEdge,
+    FlowNode,
+    ImpactStat,
+    ProjectCase,
     ProjectDetail,
-    ProjectMetric,
-    ProjectHighlight,
-    ProjectChallenge,
-} from "./project-detail.mock";
+    ProjectExtra,
+} from "./project-detail";
