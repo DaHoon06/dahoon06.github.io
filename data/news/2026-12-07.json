@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-07",
+  "collectedAt": "2026-12-07T02:57:37.848Z",
+  "items": [
+    {
+      "slug": "making-open-source-models-reliable-research-assistants-for",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "Hacker News 토론 295개 · 803 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "contentType": "discussion",
+      "engagement": 803,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cracking-the-cryptogram-in-a-zrich-law-firms-window",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "summary": "Hacker News 토론 74개 · 441 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T16:20:37.000Z",
+      "contentType": "discussion",
+      "engagement": 441,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "lutnick-meddled-in-nvidia-probes-so-much-that-his-deputies-went-to-fbi",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "summary": "Hacker News 토론 292개 · 482 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T20:21:36.000Z",
+      "contentType": "discussion",
+      "engagement": 482,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "llm-ui-smells-and-how-to-avoid-them",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "summary": "Hacker News 토론 284개 · 781 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "contentType": "discussion",
+      "engagement": 781,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "andrewyngopenworker-python",
+      "title": "andrewyng/openworker (Python)",
+      "url": "https://github.com/andrewyng/openworker",
+      "summary": "",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:57:35.518Z",
+      "contentType": "repo",
+      "engagement": 21448,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "thesysdevopenui-typescript",
+      "title": "thesysdev/openui (TypeScript)",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "The Open Standard for Generative UI",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:57:35.521Z",
+      "contentType": "repo",
+      "engagement": 19439,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "rindigicm-architect-python",
+      "title": "RinDig/icm-architect (Python)",
+      "url": "https://github.com/RinDig/icm-architect",
+      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:57:35.521Z",
+      "contentType": "repo",
+      "engagement": 7435,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "bittersecuritydecepticon-python",
+      "title": "BitterSecurity/Decepticon (Python)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:57:35.522Z",
+      "contentType": "repo",
+      "engagement": 7902,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "회사의-모든-구성원이-코드를-배포할-수-있게-되면-무슨-일이-일어날까",
+      "title": "회사의 모든 구성원이 코드를 배포할 수 있게 되면 무슨 일이 일어날까?",
+      "url": "https://news.hada.io/topic?id=38507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "디자이너와 제품 관리자가 프로덕션 코드를 배포하고, 마케팅팀이 웹사이트를 직접 수정하며, 재무팀 구성원이 재무 관리 앱을 만듦 문제를 이해하는 사람이 직접 코드를 바꾸면 업무 인계와 중간 해석이 줄어듦. 고객의 요구를 제품으로 옮기는 거리를 줄이는 것이 이 운영 방식의 중심임 엔지니어는 사라지는 대신, 다른 구성원이 안전하게 배포할 수 있도록 에이전트, 안전장치, 테스트를 구축하는 역할을 맡",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T01:30:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "ai에-전력투구하는-기업들은-어떻게-일하는가",
+      "title": "AI에 전력투구하는 기업들은 어떻게 일하는가",
+      "url": "https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Crazy Agent Scale 행사에서 에이전트를 대규모로 활용하는 다섯 팀이 개발 오케스트레이션, 전사 업무 처리, 내부 도구 제작, 조직 재설계, 운영 시스템의 자동 수정 사례를 공유함 Intent와 Junior는 에이전트가 반복적으로 상태를 확인하는 대신 조치가 필요한 이벤트가 생길 때 깨어나도록 설계하며, 핵심 작업 흐름은 프롬프트보다 코드로 통제함 소규모 팀의 자체 도구 개발은 기",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T01:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-hue-지난번-얘기를-기억하고-먼저-안부를-묻는-ai-친구-ios",
+      "title": "Show GN: Hue – 지난번 얘기를 기억하고 먼저 안부를 묻는 AI 친구 (iOS)",
+      "url": "https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "혼자 만든 iOS 앱 Hue를 소개합니다. ChatGPT나 Claude에 고민을 말할 때마다 \"저는 디자이너고요, 지금 회사는…\"부터 다시 설명하는 게 지쳤습니다. 친구라면 지난번 얘기를 기억하잖아요. 그래서 기억하는 쪽을 제품의 중심에 뒀습니다. 뭐가 다른가 대화에서 나에 대한 것(하는 일, 요즘 고민, 가까운 사람, 다가오는 일정)을 기억해 두고 다음 대화에서 이어 갑니다 먼저 말을 겁니",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T01:10:09.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "늘-일에서-벗어나지-못하는-삶-ai-시대에-20대-창업자로-산다는-것",
+      "title": "늘 일에서 벗어나지 못하는 삶: AI 시대에 20대 창업자로 산다는 것",
+      "url": "https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Gumloop, Applied Compute, Reducto의 20대 창업자들은 AI의 기회가 닫히기 전에 움직여야 한다는 압박 속에서 회사를 운영함. 기술이 개발 속도와 사업 범위를 넓혀주는 만큼 경쟁자도 빠르게 늘어남 기업 고객을 만날 때는 젊음과 AI에 대한 익숙함이 강점으로 작용함. 기존 기업의 임원들은 빠른 실행력과 새로운 아이디어를 기대하며, Gumloop는 고객이 오전에 요청한 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T01:05:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "the-last-human-release-of-sqlite",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T21:35:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "person",
+        "databases"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "what-are-the-filter-map-reduce-of-error-handling",
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T18:51:47.000Z",
+      "contentType": "article",
+      "tags": [
+        "plt"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "intel-hyper-threading-bug-in-multiple-core-cpu-generations",
+      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "summary": "Intel erratum documentation: https://edc.intel.com/output/DownloadPdfDocument?id=11862 Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T16:56:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "for-random-numbers-on-the-gpu-encrypt-a-counter",
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-06T15:03:52.000Z",
+      "contentType": "article",
+      "tags": [
+        "programming"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-agentic-commerce-community-on-zenodo-is-open-to-outside-papers",
+      "title": "The Agentic Commerce community on Zenodo is open to outside papers",
+      "url": "https://dev.to/salemevb/the-agentic-commerce-community-on-zenodo-is-open-to-outside-papers-ch4",
+      "summary": "When an AI agent buys something for you, the payment layer breaks in ways checkout was never built to handle. My paper names five of those breaks, and the Zenodo community around that work now holds 52 records. All of th",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:54:05.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "payments",
+        "productmanagement"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "school-domain-onboarding-dns-setup-and-mail-verification-cutovers",
+      "title": "School Domain Onboarding: DNS Setup and Mail Verification Cutovers Explained",
+      "url": "https://dev.to/corneliushayes8579/school-domain-onboarding-dns-setup-and-mail-verification-cutovers-explained-574b",
+      "summary": "Choose a bundled onboarding flow when your product can write the customer's DNS. Keep an instructions path when the school controls those writes. In either case, activate sending only after reading back the sending domai",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:53:56.000Z",
+      "contentType": "article",
+      "tags": [
+        "dns",
+        "email",
+        "edtech"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "budget-the-images-in-a-developer-quickstart",
+      "title": "Budget the Images in a Developer Quickstart",
+      "url": "https://dev.to/liorabennett/budget-the-images-in-a-developer-quickstart-5gmm",
+      "summary": "A quickstart image can make the first run easier, but every screenshot creates a small maintenance task. A new button label may affect a single crop. A redesigned setup screen may invalidate examples across the entire gu",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:53:53.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "ai"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "ssh-vulnerability-under-active-exploitation-what-to-check",
+      "title": "**SSH Vulnerability** Under Active Exploitation: What to Check",
+      "url": "https://dev.to/naveed_ahmed_datics/ssh-vulnerability-under-active-exploitation-what-to-check-jj1",
+      "summary": "SSH Vulnerability Under Active Exploitation: What to Check You run a VPS, a home lab box or a small Linux appliance with SSH reachable from the internet, and a headline says an SSH vulnerability affecting Linux devices i",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T02:53:34.000Z",
+      "contentType": "article",
+      "tags": [
+        "cybersecurity",
+        "infosec",
+        "linux"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "261207-boj-오늘-푼-문제",
+      "title": "261207 BOJ 오늘 푼 문제",
+      "url": "https://velog.io/@prid1306/261207-BOJ-%EC%98%A4%EB%8A%98-%ED%91%BC-%EB%AC%B8%EC%A0%9C",
+      "summary": "10799 - 쇠막대기 https://acmicpc.net/problem/10799 핵심 아이디어 여는 괄호: stack에 삽입 닫는 괄호: 막대의 끝인지 레이저인지 구분 #include #include #include using namespace std; #define FASTIO cin.tie(0); ios::sync_with_stdio(0); int main() { FASTIO int ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T02:56:47.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "top-5-sites-to-buy-verified-paypal-accounts-personal-and-business-with",
+      "title": "Top 5 Sites To Buy verified PayPal Accounts Personal And Business With Ease",
+      "url": "https://velog.io/@dssadssjjyyyyy/Top-5-Sites-To-Buy-verified-PayPal-Accounts-Personal-And-Business-With-Ease",
+      "summary": "Top 5 Sites To Buy verified PayPal Accounts Personal And Business With Ease Are you looking to buy verified PayPal accounts for personal or business use? Finding reliable and secure sources can be tricky, but it doesn’t ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T02:55:47.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "basic-mfc-04-windows-gdi-그래픽-기초-cdc-cpen-cbrush-cpointcrect",
+      "title": "[Basic MFC #04] Windows GDI 그래픽 기초 (`CDC`, `CPen`, `CBrush`, `CPoint`/`CRect`)",
+      "url": "https://velog.io/@soulsin2/Basic-MFC-04-Windows-GDI-%EA%B7%B8%EB%9E%98%ED%94%BD-%EA%B8%B0%EC%B4%88-CDC-CPen-CBrush-CPointCRect",
+      "summary": "[Basic MFC #04] Windows GDI 그래픽 기초 (CDC, CPen, CBrush, CPoint/CRect) 이 문서를 읽고 나면 이해할 수 있는 본편 TIL C++·MFC 심화 시리즈: TIL #03 (GDI 핸들 누수 방어와 RAII 래핑), TIL #07 (CDC와 StretchDIBits 고속 픽셀 출력), TIL #08 (더블 버퍼링과 깜빡임 없는 실시간 ROI 오버레",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T02:55:06.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "best-10-ways-to-buy-verified-paypal-accounts-that-work-seamlessly-today",
+      "title": "Best 10 Ways to Buy Verified PayPal Accounts That Work Seamlessly Today",
+      "url": "https://velog.io/@dssadssjjyyyyy/Best-10-Ways-to-Buy-Verified-PayPal-Accounts-That-Work-Seamlessly-Today",
+      "summary": "Best 10 Ways to Buy Verified PayPal Accounts That Work Seamlessly Today Are you looking to buy verified PayPal accounts that work seamlessly and save you time? Finding reliable accounts can be tricky, especially with so ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-07T02:54:51.000Z",
+      "contentType": "article",
+      "score": 35
+    }
+  ]
+}
