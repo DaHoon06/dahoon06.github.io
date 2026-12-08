@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T07:22:23.929Z",
+  "items": [
+    {
+      "slug": "unprivileged-users-can-hijack-tcp-ports-on-linux-kernels-since-411",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "Hacker News 토론 127개 · 555 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "contentType": "discussion",
+      "engagement": 555,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cohere-transcribe-2-open-weight-speech-recognition",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "summary": "Hacker News 토론 101개 · 337 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "contentType": "discussion",
+      "engagement": 337,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "jackweneropencli-javascript",
+      "title": "jackwener/OpenCLI (JavaScript)",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:22:21.679Z",
+      "contentType": "repo",
+      "engagement": 32414,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "they-are-vibecoding-in-the-field",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "summary": "Hacker News 토론 293개 · 526 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "contentType": "discussion",
+      "engagement": 526,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "small-acts-of-kindness-matter-more-than-you-think-2023",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "summary": "Hacker News 토론 204개 · 342 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T16:44:34.000Z",
+      "contentType": "discussion",
+      "engagement": 342,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "lukasz-madonawesome-remote-job",
+      "title": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:22:21.679Z",
+      "contentType": "repo",
+      "engagement": 54711,
+      "tags": [
+        "github"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "magnitudedevmagnitude-rust",
+      "title": "magnitudedev/magnitude (Rust)",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:22:21.678Z",
+      "contentType": "repo",
+      "engagement": 12158,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "jesdga95basalt-c",
+      "title": "jesdga95/basalt (C++)",
+      "url": "https://github.com/jesdga95/basalt",
+      "summary": "Local inference engine optimized for NVIDIA Blackwell",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:22:21.677Z",
+      "contentType": "repo",
+      "engagement": 4234,
+      "tags": [
+        "github",
+        "C++"
+      ],
+      "score": 55
+    },
+    {
+      "slug": "show-gn-zuz-ai가-잘-맞는-사람을-찾아-연결하는-앱",
+      "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다. 시간 되실 때 한번 봐 주신다면 더 바랄 것이 없겠습니다. App Store: https://apps.apple.com/app/id6832963317 소개: ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T05:55:39.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "alpge-abc와-vojta-등-주요-정수론-추측을-증명했다고-주장",
+      "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+      "url": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Alpöge가 현재 익명을 유지하는 동료와 Claude를 매우 많이 활용해 ABC, Vojta 등 여러 정수론 추측의 증명을 얻었다고 주장함 주장하는 결과에는 유효한 Roth 정리와 Mordell 추측, 모든 혼합 Shimura 다양체에 대한 유효한 Zilber-Pink 추측도 포함됨 핵심 돌파구는 적절한 정의를 찾은 것이며, 그 정의를 확보하자 나머지가 모두 준비된 상태였다고 함 ERH, ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T05:32:19.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "longitudinal-simulations-for-evaluating-ai-health-agents",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Longitudinal simulations for evaluating AI health agents",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T05:18:19.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-nfd2nfc-30-macos-파일명-자소분리nfd를-백그라운드에서-자동으로-nfc로-바꿔-주는-도구",
+      "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+      "url": "https://news.hada.io/topic?id=38587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "macOS에서 만든 한글 파일명이 윈도우·리눅스·웹에서 ㅎㅏㄴㄱㅡㄹ처럼 깨지는 문제를 해결하려고 만든 오픈소스 도구입니다. 지정한 폴더를 백그라운드에서 감시하다가 NFD 이름이 생기면 NFC로 바꿉니다. brew install nfd2nfc 후 nfd2nfc를 실행하면 감시 서비스가 등록되고, 터미널 UI(마우스 지원)에서 감시 폴더를 고르면 됩니다. 2.0 때 이곳에 소개했었는데(https",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T05:08:44.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "에이전트-개념부터-같이-정리해봐요-워크플로와-하네스-도구",
+      "title": "에이전트, 개념부터 같이 정리해봐요 - 워크플로와 하네스, 도구",
+      "url": "https://d2.naver.com/helloworld/3643442",
+      "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 ",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-08T07:18:05.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "modern-cryptography-is-fast-so-you-have-no-excuse-for-continuing-to-use",
+      "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+      "url": "https://kerkour.com/rust-fast-cryptography",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T20:22:45.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "cryptography"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "unprivileged-linux-tcp-port-hijack-cve-2026-143532",
+      "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+      "url": "https://agus.red/writeups/tcp-port-hijack/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T22:03:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "linux"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "how-to-stop-generic-type-explosion-in-rust",
+      "title": "How to Stop Generic Type Explosion in Rust",
+      "url": "https://edvong.com/stop-generic-type-explosion/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T20:28:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "compilers"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "if-you-use-tokio-you-should-override-the-default-allocator",
+      "title": "If you use Tokio, you should override the default allocator",
+      "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-07T22:33:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "performance"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated",
+      "title": "Lighthouse said 100. 60% of the shops had no skip link. What automated accessibility tests can't see",
+      "url": "https://dev.to/bfsgradar/lighthouse-said-100-60-of-the-shops-had-no-skip-link-what-automated-accessibility-tests-cant-see-133d",
+      "summary": "Disclosure: we run BFSG-Radar, an automated accessibility checker for German online shops. Everything below comes from our own measurements in November/December 2026. The raw data is public under CC BY 4.0 (link at the e",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:14:58.000Z",
+      "contentType": "article",
+      "tags": [
+        "a11y",
+        "webdev",
+        "testing"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "how-to-extract-podcast-host-sponsor-emails-from-apple-podcasts-rss",
+      "title": "How to Extract Podcast Host & Sponsor Emails from Apple Podcasts RSS Feeds in Node.js (Zero Paid APIs)",
+      "url": "https://dev.to/egg9372000/how-to-extract-podcast-host-sponsor-emails-from-apple-podcasts-rss-feeds-in-nodejs-zero-paid-1cef",
+      "summary": "If you work in podcast sponsorship outreach, B2B PR, guest booking, or creator partnerships, buying stale media contact databases gets expensive fast. Fortunately, Apple Podcasts runs on open standards: iTunes Search & L",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:14:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "node",
+        "webdev"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "how-to-scrape-2700-live-ai-tech-jobs-from-greenhouse-lever-and-ashby",
+      "title": "How to Scrape 2,700+ Live AI & Tech Jobs from Greenhouse, Lever, and Ashby Public JSON APIs in Node.js (Zero Proxies)",
+      "url": "https://dev.to/egg9372000/how-to-scrape-2700-live-ai-tech-jobs-from-greenhouse-lever-and-ashby-public-json-apis-in-1gj1",
+      "summary": "Most job board scrapers break constantly because they parse dynamic React DOMs on LinkedIn or Indeed behind heavy anti-bot walls. Yet almost every high-growth tech and AI company hosts its actual source-of-truth openings",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:12:55.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "node",
+        "api"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "precision-parts-market-growth-supported-by-rising-demand-for-high",
+      "title": "Precision Parts Market Growth Supported by Rising Demand for High-Accuracy Components Across Automotive, Aerospace, and Industrial Manufacturing",
+      "url": "https://velog.io/@nikitapawar/Precision-Parts-Market-Growth-Supported-by-Rising-Demand-for-High-Accuracy-Components-Across-Automotive-Aerospace-and-Industrial-Manufacturing",
+      "summary": "According to Kings Research, the global Precision Parts Market size was estimated at USD 373.61 billion in 2025 and is projected to reach USD 616.77 billion by 2033, exhibiting a CAGR of 6.47% during the forecast period ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T07:18:01.000Z",
+      "contentType": "article",
+      "score": 39
+    },
+    {
+      "slug": "lets-create-random-css-shapes",
+      "title": "Let’s Create random() CSS Shapes",
+      "url": "https://css-tricks.com/random-css-shapes/",
+      "summary": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You sho",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-07T15:08:32.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "CSS functions",
+        "shapes"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "role-based-route-guards-and-order-scoped-permissions-in-multi-actor-apps",
+      "title": "Role-Based Route Guards and Order-Scoped Permissions in Multi-Actor Apps",
+      "url": "https://dev.to/pytagotech/role-based-route-guards-and-order-scoped-permissions-in-multi-actor-apps-3oc0",
+      "summary": "Multi-role products—such as service marketplaces, B2B reseller portals, and tutoring or booking apps—often look deceptively clean on paper: an admin user, a service provider, and an end customer each get their own naviga",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:15:13.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "flutter",
+        "postgres"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "리눅스-cpu-장애-분석-기록-방법-4가지",
+      "title": "[리눅스] CPU 장애 분석 - 기록 방법 4가지",
+      "url": "https://velog.io/@chianddo223/%EB%A6%AC%EB%88%85%EC%8A%A4-CPU-%EC%9E%A5%EC%95%A0-%EB%B6%84%EC%84%9D-%EA%B8%B0%EB%A1%9D-%EB%B0%A9%EB%B2%95-4%EA%B0%80%EC%A7%80",
+      "summary": "",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T07:21:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "남이-쓴-코드를-내-서버에서-돌려도-될까-docker-샌드박스-격리",
+      "title": "남이 쓴 코드를 내 서버에서 돌려도 될까? ( Docker 샌드박스 격리 )",
+      "url": "https://velog.io/@velog_mh/%EB%82%A8%EC%9D%B4-%EC%93%B4-%EC%BD%94%EB%93%9C%EB%A5%BC-%EB%82%B4-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EB%8F%8C%EB%A0%A4%EB%8F%84-%EB%90%A0%EA%B9%8C-Docker-%EC%83%8C%EB%93%9C%EB%B0%95%EC%8A%A4-%EA%B2%A9%EB%A6%AC",
+      "summary": "pAIr는 응시자가 AI와 함께 실제 개발 과제를 풀고, 그 과정과 결과로 역량을 평가하는 서비스입니다. 응시자는 브라우저 편집기에서 Java·Python·C++ 코드를 고치고 빌드·실행 버튼을 눌러 결과를 확인합니다. 여기서 피할 수 없는 질문이 하나 생깁니다. \"처음 보는 사람이 쓴 코드를 우리 서버에서 그대로 실행해도 괜찮을까?\" 이번 글은 저처럼 샌드박스(Sandbox) 를 처음 구현",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T07:20:39.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "the-role-of-digital-therapeutics-in-strengthening-the-insulin-pump",
+      "title": "The Role of Digital Therapeutics in Strengthening the Insulin Pump Market",
+      "url": "https://velog.io/@scottbang2611/The-Role-of-Digital-Therapeutics-in-Strengthening-the-Insulin-Pump-Market-8qui7ggo",
+      "summary": "The global insulin pump market was valued at USD 7.2 billion in 2025 and is projected to grow from USD 7.8 billion in 2026 to USD 13.1 billion by 2033, registering a CAGR of 7.8% from 2026 to 2033. North America dominate",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-08T07:19:11.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "apple-agent-app-store-ai-cryptography-android-18",
+      "title": "Apple agent app store 📱, AI cryptography 🔒, Android 18 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-07",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
