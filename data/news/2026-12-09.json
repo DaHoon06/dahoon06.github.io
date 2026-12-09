@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-09T06:18:40.500Z",
+  "items": [
+    {
+      "slug": "nodejsnode-javascript",
+      "title": "nodejs/node (JavaScript)",
+      "url": "https://github.com/nodejs/node",
+      "summary": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:18:39.139Z",
+      "contentType": "repo",
+      "engagement": 123771,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 79
+    },
+    {
+      "slug": "vega",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "summary": "Hacker News 토론 87개 · 361 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T19:19:10.000Z",
+      "contentType": "discussion",
+      "engagement": 361,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "after-the-lead-detonation-in-iowa",
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "Hacker News 토론 209개 · 324 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T20:58:32.000Z",
+      "contentType": "discussion",
+      "engagement": 324,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "ruvnetruflo-typescript",
+      "title": "ruvnet/ruflo (TypeScript)",
+      "url": "https://github.com/ruvnet/ruflo",
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG in",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:18:39.137Z",
+      "contentType": "repo",
+      "engagement": 83510,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "prettierprettier-javascript",
+      "title": "prettier/prettier (JavaScript)",
+      "url": "https://github.com/prettier/prettier",
+      "summary": "Prettier is an opinionated code formatter.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:18:39.137Z",
+      "contentType": "repo",
+      "engagement": 52754,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "nano-banana-3",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "Hacker News 토론 476개 · 966 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "contentType": "discussion",
+      "engagement": 966,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "on-donald-knuths-lecture-claude-and-the-art-of-computer-programming",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Hacker News 토론 541개 · 788 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "contentType": "discussion",
+      "engagement": 788,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "helmhelm-go",
+      "title": "helm/helm (Go)",
+      "url": "https://github.com/helm/helm",
+      "summary": "The Kubernetes Package Manager",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:18:39.135Z",
+      "contentType": "repo",
+      "engagement": 30778,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "nodejs-2026년-12월-9일-이후-보안업데이트-예정",
+      "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+      "url": "https://news.hada.io/topic?id=38640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "가장 심각한 문제는 HIGH 라고 하고 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요. 내용은 아직없습니다. …",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T01:08:20.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "show-gn-하루치-claude-code-세션-커밋-브라우저-기록을-모아-일일-보고로-정리하는-로컬-도구",
+      "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
+      "url": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "하루치는 내 컴퓨터에 남은 Claude Code 대화 기록, git 커밋, 크롬 방문 기록을 날짜별로 모아 캘린더에 쌓고, 그날 한 일을 프로젝트별 일일 보고로 정리해 주는 오픈소스 도구예요. 제가 직접 만들어서 매일 쓰고 있어요. Node 22.13 이상이 있으면 아래 명령어 한 줄로 설치 가능해요 npx -y github:Mode1221/haruchi install Node가 없거나 터미",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T05:58:12.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-hometty-안드로이드-홈-화면을-터미널로-바꿔주는-런처",
+      "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
+      "url": "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "안드로이드 홈 런쳐를 GUI가 아니라 터미널로 바꿔주는 CLI 런쳐입니다. T-UI Console Launcher를 2016년부터 10년째 사용하고 있는데, 7년 가까이 유지보수가 끊겨서 플레이스토어에서도 사라진 지 오래라 LLM으로 새로 작성했습니다. 실제로 BusyBox ash 쉘을 런쳐 안에서 실행하여 앱 이름과 명령을 입력해 실행하는 방식입니다. 자주 쓰는 명령은 alias를 걸어두면",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T05:50:13.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "australia-post-해킹-고객-500만-명-데이터에-무단-접근-발생",
+      "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
+      "url": "https://news.hada.io/topic?id=38655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Australia Post에서 고객 약 500만 명과 전현직 직원 33만 5,000명의 데이터에 무단 접근이 발생함 고객의 이름, 주소, 이메일 주소가 접근 대상에 포함됐으며, 직원 데이터에는 연락처와 생년월일, 일부 급여 정보 등이 포함됐을 수 있음 회사에 따르면 은행 및 신용카드 정보와 납세자 번호, 여권, 운전면허증 같은 신원 확인 정보는 접근 대상 데이터에 포함되지 않음 회사는 금요일",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T05:36:35.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "making-rustc-faster-with-tpde",
+      "title": "Making rustc faster with TPDE",
+      "url": "https://technop.org/blog/tpde/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T23:03:28.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "performance"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "who-compiled-the-compiler-verifying-the-ocaml-bootstrap",
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T20:27:03.000Z",
+      "contentType": "article",
+      "tags": [
+        "ml",
+        "plt"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "inside-the-intel-8087-chip-logarithm-algorithms",
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T18:49:35.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware",
+        "reversing",
+        "historical"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "stepped-keen-edge-3d-printable-cookie-polymer-clay-cutter-stl-geometry",
+      "title": "Stepped Keen-Edge 3D Printable Cookie & Polymer Clay Cutter STL Geometry in Pure TypeScript",
+      "url": "https://dev.to/almighty3d/stepped-keen-edge-3d-printable-cookie-polymer-clay-cutter-stl-geometry-in-pure-typescript-53mg",
+      "summary": "Naive 3D printed cookie cutters and polymer clay cutters extruded from a single-thickness wall suffer from one of two flaws: either the wall is too thick (1.6 mm+) so dough drags and tears instead of cutting cleanly, or ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:10:44.000Z",
+      "contentType": "article",
+      "tags": [
+        "3dprinting",
+        "typescript",
+        "threejs"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "a-freelance-rate-calculator-in-javascript-floor-target-and-fixed-price",
+      "title": "A Freelance Rate Calculator in JavaScript (Floor, Target and Fixed-Price Check)",
+      "url": "https://dev.to/vobero_/a-freelance-rate-calculator-in-javascript-floor-target-and-fixed-price-check-270b",
+      "summary": "Most freelancers pick a rate by looking at what others charge. A better starting point is your own numbers: what the business has to bring in, and how many hours you can actually bill. Here's a small JavaScript calculato",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:09:05.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "beginners",
+        "freelance"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "zig-c-rust-and-go-which-one-for-which-job",
+      "title": "Zig, C, Rust and Go: Which One for Which Job",
+      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-08T18:09:06.000Z",
+      "contentType": "article",
+      "tags": [
+        "c",
+        "go",
+        "rust"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "how-to-make-your-design-system-documentation-ai-ready",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "contentType": "article",
+      "score": 37
+    },
+    {
+      "slug": "intllistformat-is-for-display-not-recovering-a-list-of-original-values",
+      "title": "Intl.ListFormat Is for Display, Not Recovering a List of Original Values",
+      "url": "https://dev.to/tom_8d160ea57bf5c0395981d/intllistformat-is-for-display-not-recovering-a-list-of-original-values-27o7",
+      "summary": "Intl.ListFormat makes a list readable in a selected language. The resulting sentence is a display value: its commas and conjunctions are not a reliable format for recovering the original items. An item can already contai",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:10:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "build-a-crypto-inventory-before-you-migrate-to-pqc-tls-ssh-vpn-and",
+      "title": "Build a crypto inventory before you migrate to PQC: TLS, SSH, VPN and certificates",
+      "url": "https://dev.to/aykutmayali/build-a-crypto-inventory-before-you-migrate-to-pqc-tls-ssh-vpn-and-certificates-409k",
+      "summary": "Build a crypto inventory before you migrate to PQC On 2 December 2026 the U.S. National Security Agency advised operators of national security systems to accelerate the transition to post-quantum cryptography (PQC). A da",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:10:34.000Z",
+      "contentType": "article",
+      "tags": [
+        "cybersecurity",
+        "cryptography",
+        "pqc"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "신에너지-자동차용-브레이징-소재-시장은-전기-자동차-생산-증가에-힘입어-2036년까지-연평균-115-성장하여-71억-3천만",
+      "title": "신에너지 자동차용 브레이징 소재 시장은 전기 자동차 생산 증가에 힘입어 2036년까지 연평균 11.5% 성장하여 71억 3천만 달러에 이를 것으로 전망된다.",
+      "url": "https://velog.io/@harshx1o/%EC%8B%A0%EC%97%90%EB%84%88%EC%A7%80-%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9A%A9-%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%A7%95-%EC%86%8C%EC%9E%AC-%EC%8B%9C%EC%9E%A5%EC%9D%80-%EC%A0%84%EA%B8%B0-%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%83%9D%EC%82%B0-%EC%A6%9D%EA%B0%80%EC%97%90-%ED%9E%98%EC%9E%85%EC%96%B4-2036%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-11.5-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-71%EC%96%B5-3%EC%B2%9C%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%9C%EB%8B%A4",
+      "summary": "전 세계 신에너지 자동차용 브레이징 재료 시장은 자동차 산업이 전기차 및 하이브리드차로의 전환을 지속함에 따라 강력한 성장세를 보이고 있습니다. 브레이징 재료는 배터리 팩, 전기 모터, 전력 전자 장치 및 차량 열 관리 시스템에 사용되는 다양한 금속 부품을 접합하는 데 중요한 역할을 합니다. 전기차 제조업체들이 에너지 효율, 열 방출 및 부품 신뢰성 향상에 집중함에 따라 특수 접합 재료에 대",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T06:18:32.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "ai-기반-음성-기술과-디지털-콘텐츠-제작-확대로-오디오-ai-도구-시장은-2034년까지-연평균-119-성장하여-22억-6천만",
+      "title": "AI 기반 음성 기술과 디지털 콘텐츠 제작 확대로 오디오 AI 도구 시장은 2034년까지 연평균 11.9% 성장하여 22억 6천만 달러에 이를 것으로 전망됩니다.",
+      "url": "https://velog.io/@nehalkaleimr24/AI-%EA%B8%B0%EB%B0%98-%EC%9D%8C%EC%84%B1-%EA%B8%B0%EC%88%A0%EA%B3%BC-%EB%94%94%EC%A7%80%ED%84%B8-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%A0%9C%EC%9E%91-%ED%99%95%EB%8C%80%EB%A1%9C-%EC%98%A4%EB%94%94%EC%98%A4-AI-%EB%8F%84%EA%B5%AC-%EC%8B%9C%EC%9E%A5%EC%9D%80-2034%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-11.9-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-22%EC%96%B5-6%EC%B2%9C%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%A9%EB%8B%88%EB%8B%A4",
+      "summary": "전 세계 오디오 AI 도구 시장은 인공지능이 오디오 제작, 음성 인식, 음성 합성 및 디지털 콘텐츠 제작을 혁신함에 따라 수요가 증가하고 있습니다. 기업, 미디어 회사, 의료 기관 및 개인 크리에이터들은 반복적인 작업을 자동화하고 생산 효율성을 향상시키며 고급 음성 지원 경험을 제공하기 위해 AI 기반 오디오 솔루션을 점점 더 많이 도입하고 있습니다. 한 보고서에 따르면인텔마켓리서치글로벌 오",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T06:18:31.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "전자제품-보호-요구사항-확대에-힘입어-전-세계-실리콘-포장재-시장은-2036년까지-연평균-59-성장하여-35억-달러에-이를",
+      "title": "전자제품 보호 요구사항 확대에 힘입어 전 세계 실리콘 포장재 시장은 2036년까지 연평균 5.9% 성장하여 35억 달러에 이를 것으로 전망된다.",
+      "url": "https://velog.io/@intel24/%EC%A0%84%EC%9E%90%EC%A0%9C%ED%92%88-%EB%B3%B4%ED%98%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%ED%99%95%EB%8C%80%EC%97%90-%ED%9E%98%EC%9E%85%EC%96%B4-%EC%A0%84-%EC%84%B8%EA%B3%84-%EC%8B%A4%EB%A6%AC%EC%BD%98-%ED%8F%AC%EC%9E%A5%EC%9E%AC-%EC%8B%9C%EC%9E%A5%EC%9D%80-2036%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%ED%8F%89%EA%B7%A0-5.9-%EC%84%B1%EC%9E%A5%ED%95%98%EC%97%AC-35%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC%97%90-%EC%9D%B4%EB%A5%BC-%EA%B2%83%EC%9C%BC%EB%A1%9C-%EC%A0%84%EB%A7%9D%EB%90%9C%EB%8B%A4",
+      "summary": "전자제품 제조업체들이 민감한 부품을 환경 노출, 전기적 스트레스 및 기계적 손상으로부터 보호할 수 있는 소재를 요구함에 따라, 전 세계 실리콘 포장재 시장의 중요성이 커지고 있습니다. 실리콘 기반 캡슐화제 및 포장재는 반도체, 가전제품, 자동차 시스템 및 기타 전자 조립품에 사용됩니다. 이러한 소재는 열 안정성, 전기 절연성 및 다양한 배합이 가능하여 부품 보호와 장기적인 신뢰성이 중요한 분",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T06:18:20.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "선택-문제-비교-횟수를-얼마나-줄일-수-있는가",
+      "title": "선택 문제: 비교 횟수를 얼마나 줄일 수 있는가",
+      "url": "https://velog.io/@tasker_dev/%EC%84%A0%ED%83%9D-%EB%AC%B8%EC%A0%9C-%EB%B9%84%EA%B5%90-%ED%9A%9F%EC%88%98%EB%A5%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EC%A4%84%EC%9D%BC-%EC%88%98-%EC%9E%88%EB%8A%94%EA%B0%80",
+      "summary": "1. 정렬하면 되는데 왜 따로 보는가 입력: n개의 값, 그리고 k (1 ≤ k ≤ n) 출력: k번째로 작은 값 목표: 비교 횟수를 최소화 정렬한 뒤 k번째를 꺼내면 끝납니다. 다만 그 비용이 O(n log n)입니다. 값 하나를 알자고 전체 순서를 다 만든 셈입니다. k = n이면 최댓값, k = 1이면 최솟값입니다. 최댓값 하나 찾자고 정렬할 사람은 없습니다. 그러면 최소 몇 번의 비교",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-09T06:17:13.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "why-eslint-isnt-being-rewritten-in-rust",
+      "title": "Why ESLint isn't being rewritten in Rust",
+      "url": "https://javascriptweekly.com/issues/814",
+      "summary": "#​814 — December 8, 2026 Read on the Web JavaScript Weekly Why Not Rewrite ESLint in Rust? — As far back as 2021, people have written about Rust being used to 'replace' JavaScript tools, and ESLint's creator keeps gettin",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "contentType": "article",
+      "score": 34
+    },
+    {
+      "slug": "whats-important-newsletter-23",
+      "title": "What’s !important Newsletter #23",
+      "url": "https://css-tricks.com/newsletter/whats-important-23/",
+      "summary": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t nec",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-08T14:45:43.000Z",
+      "contentType": "article",
+      "score": 34
+    },
+    {
+      "slug": "nvidias-secret-china-deal-blue-origin-hits-140b-state-of-agentic",
+      "title": "Nvidia's secret China deal 🤝, Blue Origin hits $140B 🚀, state of agentic engineering 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-08",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
