@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-10",
+  "collectedAt": "2026-12-10T10:05:17.834Z",
+  "items": [
+    {
+      "slug": "a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Hacker News 토론 225개 · 335 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T04:24:35.000Z",
+      "contentType": "discussion",
+      "engagement": 335,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "Hacker News 토론 291개 · 598 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T21:16:45.000Z",
+      "contentType": "discussion",
+      "engagement": 598,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "mksglucontext-mode-javascript",
+      "title": "mksglu/context-mode (JavaScript)",
+      "url": "https://github.com/mksglu/context-mode",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:05:15.713Z",
+      "contentType": "repo",
+      "engagement": 35597,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "the-internet-needs-new-locks-dont-let-nsa-pick-them",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "Hacker News 토론 422개 · 1079 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "contentType": "discussion",
+      "engagement": 1079,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "olo-a-whole-desktop-for-linux-in-the-spirit-of-beos",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "summary": "Hacker News 토론 214개 · 434 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T21:29:44.000Z",
+      "contentType": "discussion",
+      "engagement": 434,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "hindsightaihindsight-python",
+      "title": "hindsightai/hindsight (Python)",
+      "url": "https://github.com/hindsightai/hindsight",
+      "summary": "Hindsight: Agent Memory That Learns",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:05:15.712Z",
+      "contentType": "repo",
+      "engagement": 68936,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "langbot-applangbot-python",
+      "title": "langbot-app/LangBot (Python)",
+      "url": "https://github.com/langbot-app/LangBot",
+      "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with C",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:05:15.721Z",
+      "contentType": "repo",
+      "engagement": 21022,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "rancherrancher-go",
+      "title": "rancher/rancher (Go)",
+      "url": "https://github.com/rancher/rancher",
+      "summary": "Complete container management platform",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:05:15.722Z",
+      "contentType": "repo",
+      "engagement": 26425,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "ai-시대-디자이너의-역량을-평가하는-과제-만들기",
+      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+      "url": "https://toss.tech/article/challenge2026",
+      "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T04:53:00.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "결국-지능-폭발은-2027년에-일어날-것으로-보임",
+      "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+      "url": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI Futures 연구진은 상당한 의도적 개발 감속이 없다는 조건에서 초인적 AI 연구자(SAR)가 2027년에 등장할 가능성이 높다고 예측을 앞당김 가장 큰 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR의 추정이며, 가속분 중 약 80%가 AI 때문이라는 판단을 적용하면 AI 자체의 기여는 약 1.7배 가속에 해당함 전체 진전 속도 1.7배는 연구자",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T09:39:51.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "neovim-013-다중-커서-remote-ssh-vimasync",
+      "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+      "url": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Neovim 0.13은 실행 중인 인스턴스 연결, 구조화된 비동기 실행, 사용자 동작을 재현하는 다중 커서를 중심으로 편집기와 플러그인 기능을 확장함 :connect 가 Nvim 인스턴스와 Remote-SSH 호스트를 자동 탐색하며, :detach! 를 사용하면 UI가 예기치 않게 닫혀도 편집기를 계속 실행하고 다시 접속할 수 있음 vim.async 는 Lua 코루틴 기반의 구조화된 동시성을",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T09:03:11.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "android에서-ios-27을-앱으로-실행하기",
+      "title": "Android에서 iOS 27을 앱으로 실행하기",
+      "url": "https://news.hada.io/topic?id=38727&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "iDroid는 Android의 일반 앱 안에서 iOS 펌웨어의 사용자 공간을 실행해 홈 화면까지 구동함. 루팅 없이 launchd, 약 200개 데몬, backboardd와 SpringBoard를 실행하며, 아직 개발 중임 CPU 에뮬레이션이나 하이퍼바이저 없이 arm64 CPU에서 펌웨어 코드를 직접 실행함. 작은 프로그램인 ikernel이 XNU 커널을 대신해 시스템 호출과 Mach IP",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T08:31:50.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-흐름-사주-계산풀이-api-만세력-운-흐름-궁합-등",
+      "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
+      "url": "https://news.hada.io/topic?id=38726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "직접 운영하는 서비스 소개입니다. 흐름(HRUM)은 사주 계산과 풀이를 API로 제공하는 서비스입니다. 만세력, 운 흐름, 궁합, 자미두수, 점성술, 꿈해몽 계산과 AI 사주 리딩을 HTTP로 호출할 수 있습니다. 아래 플레이그라운드에서 가입이나 키 없이 바로 요청을 보내 볼 수 있습니다. 기술 메모 만세력은 월주를 절기로, 연주를 입춘 기준으로 계산하고 경계 시각을 엔진에서 명시적으로 처리",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T08:21:59.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "nodejs-2700-alpha030-alpha",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-09T23:46:58.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "kubernetes에서-hbase-wal-저장소-고르기",
+      "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "url": "https://d2.naver.com/helloworld/0483461",
+      "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. ",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T08:23:50.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "한-몸에서-이웃으로-cilium에서-분리해-ebpf로-다시-만든-n3r-egress-gateway",
+      "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF로 다시 만든 n3r Egress Gateway",
+      "url": "https://d2.naver.com/helloworld/1793962",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, e",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T01:43:24.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "this-month-in-redox-november-2026",
+      "title": "This Month in Redox - November 2026",
+      "url": "https://www.redox-os.org/news/this-month-261130/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T04:19:40.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "osdev"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "why-uuids-wont-protect-your-secrets",
+      "title": "Why UUIDs won't protect your secrets",
+      "url": "https://alexsci.com/blog/uuids-and-idor/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T22:17:42.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "what-type-of-uuid-should-i-use-2025",
+      "title": "What type of UUID should I use? (2025)",
+      "url": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-09T22:11:29.000Z",
+      "contentType": "article",
+      "tags": [
+        "databases",
+        "distributed"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "why-nobody-made-c-memory-safe-until-now",
+      "title": "Why Nobody Made C Memory Safe, Until Now",
+      "url": "https://www.youtube.com/watch?v=_SGloEchcog",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T06:22:26.000Z",
+      "contentType": "article",
+      "tags": [
+        "video",
+        "c",
+        "plt"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "퇴근길-온라인에서-이어지는-올리브영-테크-컨퍼런스-defineomni-2026",
+      "title": "퇴근길 온라인에서 이어지는 올리브영 테크 컨퍼런스 define:OMNI 2026",
+      "url": "https://oliveyoung.tech/2026-12-10/oliveyoung-tech-conference-define-omni-2026/",
+      "summary": "11월 성수에서 시작한 이야기를 12월 21일(월)부터 사흘 동안 매일 저녁 7시에 이어 갑니다.",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Culture",
+        "Conference",
+        "DevEx"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "7-css-features-i-use-for-writing-concise-code",
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "summary": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writi",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-09T15:05:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "css properties",
+        "syntax"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "meet-maturing-design-systems-a-brand-new-smashing-book",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "contentType": "article",
+      "score": 37
+    },
+    {
+      "slug": "nodejs-26150-lts",
+      "title": "Node.js 26.15.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-09T08:57:36.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "nodejs-24240-lts",
+      "title": "Node.js 24.24.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v24.24.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-09T08:57:26.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "nodejs-22240-lts",
+      "title": "Node.js 22.24.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v22.24.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-09T08:57:22.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "claudemd-for-codex-move-to-agentsmd-step-by-step",
+      "title": "CLAUDE.md for Codex: Move to AGENTS.md Step by Step",
+      "url": "https://dev.to/aisaaswithmustafa/claudemd-for-codex-move-to-agentsmd-step-by-step-21b4",
+      "summary": "Codex does not read CLAUDE.md. If your repository has rules in a CLAUDE.md and you open it with Codex, those rules are simply not there. The fix is small, but there are three ways to do it and two of them cause trouble l",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:00:49.000Z",
+      "contentType": "article",
+      "tags": [
+        "agents",
+        "claude",
+        "llm"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "apache-ofbiz-has-a-visible-internet-footprint",
+      "title": "Apache OFBiz Has a Visible Internet Footprint",
+      "url": "https://dev.to/stark_zhuang_df5076f35c68/apache-ofbiz-has-a-visible-internet-footprint-h02",
+      "summary": "Apache OFBiz Has a Visible Internet Footprint The public signal Apache OFBiz is used for ERP, order management and e-commerce sites, so a public footprint can include customer portals, payment callbacks and administratio",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:00:39.000Z",
+      "contentType": "article",
+      "tags": [
+        "zoemeye",
+        "apache",
+        "ofbiz"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "your-agent-ran-8-steps-and-crashed-on-step-9-now-what",
+      "title": "Your Agent Ran 8 Steps and Crashed on Step 9. Now What?",
+      "url": "https://dev.to/fenju_fu/your-agent-ran-8-steps-and-crashed-on-step-9-now-what-44ph",
+      "summary": "Today's GitHub Trending reveals a clear shift: agents are no longer single-turn chatbots. They run long, multi-step workflows. hindsightai/hindsight (1,573 stars today) gives agents memory that learns from past execution",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:00:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "aiagents",
+        "workflow",
+        "llmops"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "llm-api-actual-cost-vs-list-price-why-the-numbers-on-the-pricing-page",
+      "title": "LLM API Actual Cost vs List Price: Why the Numbers on the Pricing Page Are Almost Meaningless",
+      "url": "https://dev.to/metechtech/llm-api-actual-cost-vs-list-price-why-the-numbers-on-the-pricing-page-are-almost-meaningless-2jl2",
+      "summary": "Claude Sonnet 5 lists at $2/$10 per million tokens. GPT-5.6 Terra lists at $2/$12. Mathematically correct, practically useless. Your actual monthly bill depends on whether your prompts cache, whether you batch, and how m",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T10:00:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "llm",
+        "finops"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "goldenroute-실시간-응급실-수용력-기반-동적-배차-및-병상-선점-관제-시스템",
+      "title": "[GoldenRoute] 실시간 응급실 수용력 기반 동적 배차 및 병상 선점 관제 시스템",
+      "url": "https://velog.io/@sian08/GoldenRoute",
+      "summary": "1. 프로젝트 개요 및 배경 1.1 문제 정의 (Problem Statement) 현재 응급환자 이송 체계는 구급대원이 유선으로 병원 수용 여부를 확인하거나, 단순 최단 거리 기반으로 이송하는 과정에서 다음과 같은 시스템적 병목이 발생합니다. 병상 경합(Race Condition) 및 뺑뺑이 현상: A 구급차가 잔여 병상 1개를 확인하고 출발했으나, 이송 중 타 구급차나 내원 환자가 병상을 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T10:04:22.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "decentralized-water-treatment-market-growth-demand-and-industry-outlook",
+      "title": "Decentralized Water Treatment Market Growth, Demand and Industry Outlook",
+      "url": "https://velog.io/@priyasingh112/Decentralized-Water-Treatment-Market-Growth-Demand-and-Industry-Outlook",
+      "summary": "The global decentralized water treatment market is gaining momentum as communities, industries, and businesses seek reliable alternatives to centralized water infrastructure. Decentralized water treatment systems process",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T10:01:11.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "위클리-페이퍼-16",
+      "title": "위클리 페이퍼 #16",
+      "url": "https://velog.io/@jin_hong/%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8E%98%EC%9D%B4%ED%8D%BC-16",
+      "summary": "🇶 사내 규정이 매달 바뀌는 회사에서 규정 안내 챗봇을 만들려고 해요. 한 팀원은 규정 문서로 LLM을 파인튜닝하자고 하고, 다른 팀원은 RAG로 만들자고 해요. 어느 쪽을 고를 건가요? 이유를 설명해 주세요. 🇶 LLM에게 '오늘 서울 날씨 알려줘'라고 물으면 모른다고 답하는데, 날씨 API를 도구로 연결한 에이전트는 제대로 답해요. 질문이 들어와서 답이 나가기까지 어떤 순서로 처리되는",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T10:00:53.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "international-door-to-door-shipping-india",
+      "title": "International door to door shipping India",
+      "url": "https://velog.io/@rajnandini/International-door-to-door-shipping-India-z0c8jsyx",
+      "summary": "International shipping involves overseas cargo pickup, freight transportation, customs clearance, and final delivery. Managing these activities separately can be challenging for businesses. International door to door shi",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-10T10:00:12.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "33-css-and-ui-features-chrome-shipped-in-2026",
+      "title": "33 CSS and UI features Chrome shipped in 2026",
+      "url": "https://frontendfoc.us/issues/770",
+      "summary": "🚀 Frontend Focus #​770 — December 9, 2026 | Read on the web 🗓️ CSS Wrapped 2026 Chrome's annual look back at the year in CSS has landed, and it's a big one! Over 30 features have arrived and they're explained here acro",
+      "sourceId": "frontend-focus",
+      "sourceName": "Frontend Focus",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "ifkakao26-기술-발표를-숏츠-자동화로-만들며-배운-ai-편집과-검토의-경계",
+      "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+      "url": "https://tech.kakao.com/posts/852",
+      "summary": "if(kakao)26의 기술 세션을 숏츠로 옮기는 과정에서, 구간을 고르고 화면을 만드는 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 덧붙였습니다. 이 글에서는 그 과정에서 드러난 문제와 설계가 달라진 이유를 소개합니다. 기술 발표의 1분에는 앞뒤 조건이 따라옵니다 컨퍼런스 발표에는 짧게 요약해서 소개하고 싶은 순간이 많습니다. 모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영",
+      "sourceId": "kakao-tech",
+      "sourceName": "카카오 기술블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "blog"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "apples-robotic-arm-nano-banana-3-tokens-for-verification",
+      "title": "Apple's robotic arm 🤖, Nano Banana 3 🍌, tokens for verification 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-09",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "운영-db야-인사해-오늘부터-같이-일할-clickhouse야",
+      "title": "운영 DB야, 인사해. 오늘부터 같이 일할 ClickHouse야.",
+      "url": "https://oliveyoung.tech/2026-12-09/clickhouse-olap-offload/",
+      "summary": "운영 DB의 집계 부하를 분리하려고 ClickHouse를 검토하고 ClickPipes로 CDC 파이프라인을 구축해 운영에 적용한 과정을 소개합니다.",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "OLTP",
+        "OLAP"
+      ],
+      "score": 28
+    }
+  ]
+}
