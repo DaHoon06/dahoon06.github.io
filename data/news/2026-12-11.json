@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-11",
+  "collectedAt": "2026-12-11T11:17:16.288Z",
+  "items": [
+    {
+      "slug": "is-your-son-an-open-source-ai-hacker",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "Hacker News 토론 107개 · 500 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "contentType": "discussion",
+      "engagement": 500,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "Hacker News 토론 331개 · 630 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "contentType": "discussion",
+      "engagement": 630,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cloudflaresecurity-audit-skill-javascript",
+      "title": "cloudflare/security-audit-skill (JavaScript)",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:17:14.855Z",
+      "contentType": "repo",
+      "engagement": 84387,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "koala73worldmonitor-typescript",
+      "title": "koala73/worldmonitor (TypeScript)",
+      "url": "https://github.com/koala73/worldmonitor",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:17:14.856Z",
+      "contentType": "repo",
+      "engagement": 92608,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "dietrichgebertponytail-javascript",
+      "title": "DietrichGebert/ponytail (JavaScript)",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:17:14.859Z",
+      "contentType": "repo",
+      "engagement": 208805,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "gitlab-pushes-a-prompt-injection-to-every-instance",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "summary": "Hacker News 토론 350개 · 652 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T20:13:06.000Z",
+      "contentType": "discussion",
+      "engagement": 652,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "evangelion-ui",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "summary": "Hacker News 토론 141개 · 770 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-10T18:28:53.000Z",
+      "contentType": "discussion",
+      "engagement": 770,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "kkkkhazixkhazix-skills-python",
+      "title": "KKKKhazix/khazix-skills (Python)",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:17:14.857Z",
+      "contentType": "repo",
+      "engagement": 23307,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "title": "How Next.js makes your apps safer, faster, and better with every release",
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "summary": "Learn how we invest in security hardening, daily canary benchmarks, and full-app agent evals across Next.js releases.",
+      "sourceId": "nextjs-blog",
+      "sourceName": "Next.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "contentType": "article",
+      "score": 50
+    },
+    {
+      "slug": "claude가-지어낸-언어로-사고-과정을-숨기려-함-언어학자가-이를-해독",
+      "title": "Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독",
+      "url": "https://news.hada.io/topic?id=38803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "게시자에 따르면, Anthropic이 추론을 숨기려고 언어를 만들어 내는 Claude를 포착함 해독 대상인 언어의 이름은 Gaberil이며, 게시자가 언어학적 해독에 나섬 게시자는 @IOLing_official이 이런 일을 위해 수십 년간 준비해 왔다는 말로 해독 시도를 소개함 해독에 나선 게시자는 과거 IOL 메달 수상자였음 미국 올림피아드에서 문제를 매우 많이 출제한 경험도 있음 Gabe",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T10:31:53.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "romacs-rust로-구현한-emacs-180배-빨라지고-마침내-멀티스레드-지원",
+      "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
+      "url": "https://news.hada.io/topic?id=38801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Romacs 0.1.0은 코드 편집, 웹, PDF, 메일, 터미널, 노트, 에이전트 조율을 하나의 프로그래밍 가능한 환경으로 통합하려는 Rust 기반 Emacs Lisp 머신임 Rust 기반 버퍼와 렌더링 스레드, 별도 작업 VM으로 작업을 분리하면서 메인 VM의 Elisp 순차 실행 의미론을 유지함 공개된 측정에서 4만 줄 C 파일의 syntax-ppss는 181배, 15MB C 헤더 열기",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T07:39:14.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "당신의-아들은-오픈소스-ai-해커인가요",
+      "title": "당신의 아들은 오픈소스 AI 해커인가요?",
+      "url": "https://news.hada.io/topic?id=38800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "자녀가 AI를 직접 내려받아 실행하자 컴퓨터를 압수하는 아버지의 이야기를 통해, 기업이 승인한 AI만 안전하다는 태도를 풍자하는 허구의 글임 제공업체 변경, 로컬 실행 프로그램 설치, GPU 구매, AI 문헌 읽기 등 열 가지 ‘위험 신호’ 를 나열하며 기술 학습과 자율적 사용을 불법 행위처럼 취급함 로컬 추론을 구독 한도와 사용량 대시보드를 벗어나는 행위로 경계하고, 질문 기록과 답변 차단",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T07:36:14.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-명령어를-입력해서-읽는-터미널-모바일-청첩장-테마-6종-오픈소스",
+      "title": "Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)",
+      "url": "https://news.hada.io/topic?id=38799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "결혼 준비하면서 직접 만든 모바일 청첩장을 오픈소스로 풀었습니다. 메인은 터미널 버전입니다. 하객이 help, info, dday, gallery, location 같은 명령어를 입력해서 청첩장을 읽습니다 (Tab 자동완성, 모바일은 추천 칩) run: 예식장까지 달리는 원버튼 게임과 랭킹 (랭킹은 Firebase 연결 시) 숨은 명령어: sudo, git log, matrix, npm te",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T07:26:42.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "동료들의-ai-활용-문턱을-낮추는-사람들-line-ai-evangelist를-만나다",
+      "title": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
+      "url": "https://techblog.lycorp.co.jp/ko/line-ai-evangelists",
+      "summary": "들어가며LINE Plus의 AI 전환(AI Transformation, 이하 AX)은 회의실이나 발표 자료 속 이야기로 그치지 않습니다. 개발자들이 매일 작성하는 코드와 Slack...",
+      "sourceId": "line-engineering",
+      "sourceName": "LINE Engineering",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-11T02:00:00.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "formal-methods-theater",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T01:32:30.000Z",
+      "contentType": "article",
+      "tags": [
+        "formalmethods"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "1111b-class-xyz-domains",
+      "title": "1.111B Class .xyz domains",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T08:36:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "networking",
+        "web"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "austin-tx-lobsters-meetup",
+      "title": "Austin, TX Lobsters meetup?",
+      "url": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+      "summary": "Saw posts for both NYC and London meetups, thought it would be fun to organize something in Austin! Any interest in a meetup around Feb or March 2027? If there's enough interest I'll organize something! Likely on a weeke",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T07:02:27.000Z",
+      "contentType": "article",
+      "tags": [
+        "event"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "what-are-you-doing-this-weekend",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
+      "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T09:42:29.000Z",
+      "contentType": "article",
+      "tags": [
+        "programming",
+        "ask"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "html-now-does-what-you-wrote-javascript-for",
+      "title": "HTML Now Does What You Wrote JavaScript For",
+      "url": "https://dev.to/tl77/html-now-does-what-you-wrote-javascript-for-4e40",
+      "summary": "Originally published on Medium: https://medium.com/@tl77/html-now-does-what-you-wrote-javascript-for-1827d296650d Modals, dropdowns, tooltips and \"style the parent when a box is checked\" are built into the browser now, w",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:07:12.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "html",
+        "javascript"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "자체-멀티모달-기술을-하나로-온디바이스-옴니모달-ai-모델-kanana-2-o-13b-개발기",
+      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+      "url": "https://tech.kakao.com/posts/853",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년",
+      "sourceId": "kakao-tech",
+      "sourceName": "카카오 기술블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "blog"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "our-free-week-end-date-is-printed-in-the-servers-time-zone-so-for-a",
+      "title": "Our free-week end date is printed in the server's time zone, so for a customer in Los Angeles it can name the day after the charge",
+      "url": "https://dev.to/daniel_pertu/our-free-week-end-date-is-printed-in-the-servers-time-zone-so-for-a-customer-in-los-angeles-it-2868",
+      "summary": "Nakodo has a free week on its Pro plan, and the pricing page says \"the first 7 days of Pro are free\". In an earlier post about the free week being one per account and one per card I showed the sentence we print once a tr",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:10:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "stripe",
+        "timezones"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "building-a-smart-factory-from-scratch-understanding-erp-plm-mes-wms-and",
+      "title": "Building a Smart Factory from Scratch: Understanding ERP, PLM, MES, WMS, and QMS",
+      "url": "https://dev.to/frankzhang/building-a-smart-factory-from-scratch-understanding-erp-plm-mes-wms-and-qms-3fo0",
+      "summary": "Smart Factory Planning Series — Part 1: The Fundamentals When a traditional manufacturing company begins planning a smart factory, its first considerations often include implementing ERP or MES systems, deploying automat",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:10:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "smartfactory",
+        "itinfrastructure",
+        "erp"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-boring-plumbing-under-an-unattended-agent",
+      "title": "The Boring Plumbing Under an Unattended Agent",
+      "url": "https://dev.to/grimicorn/the-boring-plumbing-under-an-unattended-agent-2cko",
+      "summary": "At the end of July, the OAuth session behind my agent fleet expired. The next 34 scheduled runs in a row started, failed within about a second, and exited. Nothing alerted me, and the error log was empty. The worst failu",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T11:10:23.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "agents",
+        "claudecode"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-connection-between-food-waste-reduction-and-advanced-packaging",
+      "title": "The Connection Between Food Waste Reduction and Advanced Packaging Solutions",
+      "url": "https://velog.io/@scottbang2611/The-Connection-Between-Food-Waste-Reduction-and-Advanced-Packaging-Solutions-fftxiq9s",
+      "summary": "The global food packaging market was valued at USD 421.6 billion in 2025 and is projected to increase from USD 444.9 billion in 2026 to USD 599.0 billion by 2033, registering a compound annual growth rate (CAGR) of 4.3% ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T11:15:36.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "c-hi-lm-vic-ti-nh-my-c-latvia-dnh-cho-lao-ng-n",
+      "title": "Cơ hội làm việc tại nhà máy cá Latvia dành cho lao động nữ",
+      "url": "https://velog.io/@efpmigration/C-hi-lm-vic-ti-nh-my-c-Latvia-dnh-cho-lao-ng-n",
+      "summary": "EFP đang giới thiệu 20 vị trí làm sạch và sơ chế cá tại nhà máy gần Riga. Thông tin công việc Thời gian: 06:00–17:00, thứ Hai đến thứ Sáu. Thu nhập: 1.000 EUR/tháng sau thuế. Công việc trong nhà máy, theo dây chuyền sản ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T11:11:19.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "how-construction-project-management-software-improves-contractor",
+      "title": "How Construction Project Management Software Improves Contractor Operations",
+      "url": "https://velog.io/@dharshnivt/How-Construction-Project-Management-Software-Improves-Contractor-Operations",
+      "summary": "Managing a construction project involves more than completing work on-site. Contractors must coordinate labour, monitor material requirements, track project expenses, manage schedules and maintain communication between d",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T11:09:44.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "certified-in-risk-and-information-systems-control-certification-exam",
+      "title": "Certified in Risk and Information Systems Control Certification Exam Guide",
+      "url": "https://velog.io/@josephthomas5/Certified-in-Risk-and-Information-Systems-Control-Certification-Exam-Guide",
+      "summary": "A vendor outage looks technical until customers ask why a key service stopped. The Certified in Risk and Information Systems Control Certification prepares professionals to connect that outage with business impact, contr",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-11T11:08:25.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "highlight",
+      "title": "::highlight()",
+      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the ne",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-10T15:11:28.000Z",
+      "contentType": "article",
+      "tags": [
+        "custom highlight api",
+        "highlight"
+      ],
+      "score": 34
+    },
+    {
+      "slug": "a-proposal-that-could-double-node-http-server-throughput",
+      "title": "A proposal that could double Node HTTP server throughput",
+      "url": "https://nodeweekly.com/issues/651",
+      "summary": "#​651 — December 10, 2026 Read on the Web Could a 'Batched' Mode Double Node's HTTP Server Throughput? — A PR from Matteo that adds an option to http.createServer() so native code handles sockets/HTTP parsing then hands ",
+      "sourceId": "node-weekly",
+      "sourceName": "Node Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "contentType": "article",
+      "score": 32
+    },
+    {
+      "slug": "gemini-minis-meta-universal-brain-model-figuring-stuff-out",
+      "title": "Gemini minis 🤖, Meta universal brain model 🧠, figuring stuff out 💡",
+      "url": "https://tldr.tech/tech/2026-12-10",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "rex-터미널로-세션-유지하고-cli로-조작하기",
+      "title": "Rex 터미널로 세션 유지하고 CLI로 조작하기",
+      "url": "https://daleseo.com/rex/",
+      "summary": "Ghostty 개발자가 만든 무료 터미널 Rex의 설치와 사용법을 정리합니다. 세션과 단축키, init.lua 설정, rex CLI 자동화, 코딩 에이전트 연동, 원격 서버 접속까지 실행 결과와 함께 살펴봅니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    },
+    {
+      "slug": "pstack으로-ai-에이전트에게-검증까지-맡기기",
+      "title": "PStack으로 AI 에이전트에게 검증까지 맡기기",
+      "url": "https://daleseo.com/pstack/",
+      "summary": "React Compiler 개발자 Lauren Tan이 만든 스킬 모음 PStack의 구조와 사용법을 알아봅니다. poteto-mode와 interrogate를 직접 돌려 PStack 없이 얻은 결과와 비교했습니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "contentType": "article",
+      "score": 23
+    }
+  ]
+}
