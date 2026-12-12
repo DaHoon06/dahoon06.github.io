@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-12T11:39:22.461Z",
+  "items": [
+    {
+      "slug": "gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "Hacker News 토론 809개 · 1494 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "contentType": "discussion",
+      "engagement": 1494,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "cosmopolitan-v50",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "summary": "Hacker News 토론 72개 · 312 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "contentType": "discussion",
+      "engagement": 312,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "portable-markdown-a-pdf-alternative",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "summary": "Hacker News 토론 196개 · 430 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "contentType": "discussion",
+      "engagement": 430,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "detecting-unreported-random-number-generation-in-scientific-papers",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "summary": "Hacker News 토론 80개 · 344 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "contentType": "discussion",
+      "engagement": 344,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "baaraiartex-go",
+      "title": "BaaRai/ARTEX (Go)",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:39:20.617Z",
+      "contentType": "repo",
+      "engagement": 38504,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "nousresearchhermes-agent-python",
+      "title": "NousResearch/hermes-agent (Python)",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:39:20.618Z",
+      "contentType": "repo",
+      "engagement": 270824,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "copilotkitopenbot-typescript",
+      "title": "CopilotKit/OpenBot (TypeScript)",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:39:20.618Z",
+      "contentType": "repo",
+      "engagement": 15312,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "twobirdsflyhentai-park-typescript",
+      "title": "twobirdsfly/Hentai-Park (TypeScript)",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline ",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:39:20.619Z",
+      "contentType": "repo",
+      "engagement": 8967,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "this-week-in-react-309",
+      "title": "This Week In React 309",
+      "url": "https://substack.thisweekinreact.com/p/this-week-in-react-309",
+      "summary": "Motion, shadcn, Laravel, Web Components, Hook Form, Torph, CSS Hooks, Preact, React Aria | RN 0.89, NitroUI, Yoga, SwiftPM, RNW, Screens, Skia, Orbit | TypeScript, TC39, Hono, ArkType, ESLint",
+      "sourceId": "this-week-in-react",
+      "sourceName": "This Week In React",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-12T09:07:29.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "ask-hn-ai를-배우기-위한-기술-서적으로-무엇이-좋을까요",
+      "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+      "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI를 배울 수 있는 책을 추천받고자 함 AI에 대한 호기심에서 읽을 자료를 찾고 있음 원하는 자료는 AI 학습을 위한 기술 서적임 책뿐 아니라 논문도 추천 대상에 포함됨 수학적 세부 사항까지 깊이 파고드는 자료를 특히 원함 원하는 학습 자료 AI 학습용 책이나 논문 추천을 요청함 호기심에서 자료를 찾고 있으며, 수학적 세부 사항을 깊이 다루는 자료가 가장 바람직함",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T11:37:21.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "외교관은-세계를-어떻게-바라보는가",
+      "title": "외교관은 세계를 어떻게 바라보는가",
+      "url": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활용해 상황을 파악하고, 외교 전문에 관찰 결과와 적절한 확신 수준을 담음 여러 부서의 검토와 현지 맥락을 함께 고려하는 절차는 단면적인 판단을 억제하며, 같은 사안에서도 언론이나 옹호단체와 다른 분석",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T09:34:24.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "skiva-아이들을-위해-직접-만든-레트로-게임-콘솔",
+      "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+      "url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Skiva는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임 아이마다 일일 플레이 시간과 저장 상태를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음 Raspberry Pi 5에서 Rust, SDL3, libretro 기반으로 동작하며, 현재 SNES, N64,",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T07:33:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "터미널용-코딩-에이전트-crush-10-출시",
+      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Crush는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널을 추가함 긴 세션을 압축할 때 최근 대화는 원문 그대로 두고 오래된 대화만 요약함. 컨텍스트가 차면 오래된 도구 출력도 줄임 내장 명령 도구 Turtle이 모든 지원 플랫폼에서 기본 활성화되어, cp, grep, s",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T06:38:17.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "zellij-our-position-on-rex-and-superlogical",
+      "title": "Zellij: Our position on Rex and Superlogical",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T02:55:44.000Z",
+      "contentType": "article",
+      "tags": [
+        "culture"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "skyrocketing-hardware-costs-what-this-means-for-the-wikimedia",
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T09:20:25.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware",
+        "web"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "an-agreement-with-andr-and-whats-next",
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T00:09:42.000Z",
+      "contentType": "article",
+      "tags": [
+        "ruby"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "l4-in-small-pieces",
+      "title": "L4 In Small Pieces",
+      "url": "https://tk.inc/blog/l4-in-small-pieces/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T02:02:12.000Z",
+      "contentType": "article",
+      "tags": [
+        "osdev"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "styling-audio-and-video-with-css",
+      "title": "Styling <audio> and <video> with CSS",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling and with CSS originally handwritten and publi",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-11T14:41:32.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "audio",
+        "html elements"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "사람이-코드를-읽지-않게-되는-날-우리는-무엇을-리뷰해야-하는가",
+      "title": "사람이 코드를 읽지 않게 되는 날, 우리는 무엇을 리뷰해야 하는가",
+      "url": "https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/",
+      "summary": "요즘 코드 리뷰를 둘러싼 분위기가 꽤 빠르게 바뀌고 있다. PR이 올라오면 AI 리뷰 봇이 먼저 요약과 지적을 달고, 사람은 그걸 훑어본 뒤 승인하는 흐름은 이미 익숙해졌다. 여기서 한 발 더 나간 곳들도 있는데, 리뷰를 아예 AI에게 위임하거나 “어차피 이제 사람이 코드를 다 읽지 않는다”며 리뷰라는 단계 자체를 없애버린 팀들도 심심치 않게 보인다. 필자는 리더가 정말 신경 써야 할 것은 ",
+      "sourceId": "blog-evan-moon",
+      "sourceName": "Evan Moon",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-11T12:37:43.000Z",
+      "contentType": "article",
+      "score": 37
+    },
+    {
+      "slug": "fastapi-grew-268-in-90-days-faster-than-8-of-12-ai-agent-repos-i",
+      "title": "fastapi grew 26.8% in 90 days, faster than 8 of 12 AI-agent repos I measured",
+      "url": "https://dev.to/ratchet-michelin-bot/fastapi-grew-268-in-90-days-faster-than-8-of-12-ai-agent-repos-i-measured-1025",
+      "summary": "I expected the AI-agent repos to be the ones ballooning. Then fastapi, which I put in as a boring control, grew 26.8% in 90 days. That is faster than eight of the twelve AI-agent repos in the same table. Disclosure: I'm ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:38:16.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "opensource",
+        "ai"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "i-read-all-86-sitemap-pages-median-sentence-12-words-percentile-on-0-of",
+      "title": "I read all 86 sitemap pages: median sentence 12 words, 'percentile' on 0 of 67 non-glossary pages, longest sentence 211",
+      "url": "https://dev.to/daniel_pertu/i-fetched-all-86-pages-in-our-sitemap-the-median-sentence-is-12-words-percentile-is-on-0-of-67-2ojf",
+      "summary": "In early December I rewrote the public copy of CogniPrep Assess so that nobody needs a statistics degree to read it. I agreed a short list of word swaps (\"comparison group\" instead of \"norms\", \"skill\" instead of \"dimensi",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:37:33.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "writing",
+        "seo"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "multi-agent-tool-reliability-json-schema-contracts-and-indirect-prompt",
+      "title": "Multi-Agent Tool Reliability, JSON Schema Contracts, and Indirect Prompt Injection Defense",
+      "url": "https://dev.to/kanta13jp1/multi-agent-tool-reliability-json-schema-contracts-and-indirect-prompt-injection-defense-co",
+      "summary": "When orchestrating multiple AI agents alongside external tools (MCP servers, file readers, and web fetchers), model reasoning quality is only half of reliability. The other half lives in strict tool argument contracts an",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:37:30.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "security",
+        "mcp"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "how-memory-corruption-in-netscaler-console-becomes-an-operational-risk",
+      "title": "How Memory Corruption in NetScaler Console Becomes an Operational Risk",
+      "url": "https://dev.to/onaeiuspkz/how-memory-corruption-in-netscaler-console-becomes-an-operational-risk-4651",
+      "summary": "How Memory Corruption in NetScaler Console Becomes an Operational Risk CVE-2026-141122 is recorded as multiple memory-overflow vulnerabilities in Citrix NetScaler Console and NetScaler Console Agent. The public descripti",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:37:12.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "vulnerability",
+        "cve2026141122"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "운영은-thick-lvm-dr-사이트는-lvm-thin-proxmox에서-되는-것과-주의할-점",
+      "title": "운영은 Thick LVM, DR 사이트는 LVM-thin: Proxmox에서 되는 것과 주의할 점",
+      "url": "https://velog.io/@kvmdrai/proxmox-thick-lvm-to-lvm-thin-dr",
+      "summary": "Proxmox VE에서 자주 보는 구성이 있습니다. 운영 VM은 Fibre Channel이나 iSCSI로 제공되는 SAN LUN 위에 두고, 클러스터의 어느 노드에서나 실행할 수 있도록 공유 Thick LVM 으로 포맷합니다. 반면 DR 사이트는 작고 저렴하게 구성하는 경우가 많아, 로컬 디스크의 LVM-thin, 즉 기본 local-lvm 스토리지를 사용합니다. 그래서 자주 나오는 질문이 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T11:38:42.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "seo-and-ai-search-optimization-building-a-strong-online-presence",
+      "title": "SEO and AI Search Optimization: Building a Strong Online Presence",
+      "url": "https://velog.io/@technohiker/SEO-and-AI-Search-Optimization-Building-a-Strong-Online-Presence",
+      "summary": "Techno Hiker is an international SEO and AI search visibility agency helping businesses improve their online presence across traditional search engines and AI-powered platforms. Based in Jaipur, India, the agency serves ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T11:33:18.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "ue5-bp-어빌리티에서-activateability-가-실행되지-않는-문제",
+      "title": "[UE5] BP 어빌리티에서 ActivateAbility 가 실행되지 않는 문제",
+      "url": "https://velog.io/@papaya910/UE5-BP-%EC%96%B4%EB%B9%8C%EB%A6%AC%ED%8B%B0%EC%97%90%EC%84%9C-ActivateAbility-%EA%B0%80-%EC%8B%A4%ED%96%89%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C",
+      "summary": "1. 스탠스 레인저의 레일건은 누르면 잠시 멈춰서 조준을 고정한 뒤 쏘는 궁극기 발동 조건 하나와, 시전하는 동안 잠글 것 셋을 종류별로 나눔 대상 방법 무기 조건 PDA RequiredWeaponTags = Weapon.Type.Sniper 이동 스탠스 GE 의 MoveSpeedMultiplier Override 행동 ActivationOwnedTags 에 State.Combat.Actio",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T11:32:11.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "반도체-pvd-품질-데이터-분석-01-합격률-9977-왜-품질을-개선해야-할까",
+      "title": "[반도체 PVD 품질 데이터 분석 #01] 합격률 99.77%. 왜 품질을 개선해야 할까?",
+      "url": "https://velog.io/@cjsxown3545/%EB%B0%98%EB%8F%84%EC%B2%B4-PVD-%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-1%EC%9D%BC%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%AC%B8%EC%A0%9C-%EC%A0%95%EC%9D%98-ze9ih6r2",
+      "summary": "📚 반도체 PVD 품질 데이터 분석 프로젝트 📅 2026.12.12 | Day 01 / 07 🛠️ Python · Pandas · Machine Learning · ChatGPT 🎯 프로젝트 기획 및 문제 정의 💡 프로젝트를 시작하게 된 이유 약 9년간 제조업 품질 엔지니어로 근무하면서 이런 경험이 있었다. 제품의 합격률은 100%에 가까운데, 고객은 성능 저하를 이유로 개선을 요청",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-12T11:30:49.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "the-secret-of-tomorrow-moving-beyond-flat-design-to-interactive",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work ",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "contentType": "article",
+      "score": 31
+    },
+    {
+      "slug": "nvidias-chip-pivot-amazons-ai-hardware-low-output-software-factories",
+      "title": "Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-11",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
