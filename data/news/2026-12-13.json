@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-13",
+  "collectedAt": "2026-12-13T09:23:12.601Z",
+  "items": [
+    {
+      "slug": "i-found-re-used-images-in-alzheimers-papers",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "Hacker News 토론 234개 · 513 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "contentType": "discussion",
+      "engagement": 513,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "the-extended-riemann-hypothesis",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "summary": "Hacker News 토론 187개 · 364 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "contentType": "discussion",
+      "engagement": 364,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "the-abc-conjecture-pdf",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "summary": "Hacker News 토론 517개 · 554 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T18:11:14.000Z",
+      "contentType": "discussion",
+      "engagement": 554,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "tabletop-beamer-atmospheric-projection-mapping-for-tabletop-board-games",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "Hacker News 토론 70개 · 337 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "contentType": "discussion",
+      "engagement": 337,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "zed-industriesgpui-rust",
+      "title": "zed-industries/gpui (Rust)",
+      "url": "https://github.com/zed-industries/gpui",
+      "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:23:11.007Z",
+      "contentType": "repo",
+      "engagement": 6205,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "weave-osrouter-go",
+      "title": "weave-os/router (Go)",
+      "url": "https://github.com/weave-os/router",
+      "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:23:11.010Z",
+      "contentType": "repo",
+      "engagement": 6400,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "pathofbuildingcommunitypathofbuilding-poe2-lua",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2 (Lua)",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "summary": "",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:23:11.009Z",
+      "contentType": "repo",
+      "engagement": 2230,
+      "tags": [
+        "github",
+        "Lua"
+      ],
+      "score": 55
+    },
+    {
+      "slug": "seagate-내년-hdd-생산분-전량-판매하고-추가-물량-가격-올려-수요-시험-중",
+      "title": "Seagate, 내년 HDD 생산분 전량 판매하고 추가 물량 가격 올려 수요 시험 중",
+      "url": "https://news.hada.io/topic?id=38898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Seagate는 내년에 생산할 수 있을 것으로 예상한 HDD 물량 전량에 대해 고객과 공급량, 납품 일정, 가격을 확정함 분기 중 추가로 확보한 물량은 가격을 조금씩 올려 판매하고 있으나, 아직 고객이 받아들이는 가격 상한선에 도달하지 않음 HDD 업계의 공급 부족이 14분기 연속 이어지면서 Seagate의 매출총이익률이 약 20%에서 60%로 상승함 Seagate는 열 보조 자기 기록(HA",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T07:32:37.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-hn-no-slop-ui-claude-code와-codex용-무료-ui-디자인-스킬",
+      "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+      "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보가 보이도록 UI를 개선함 릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자를 한눈에 확인할 수 있도록 개선함 기존 화면 수정뿐 아니라 초대장을 보내",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T06:32:29.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-a039log에이로그-정리되지-않은-글을-ai가-다듬어주는-텍스트-기반-블로그-서비스",
+      "title": "Show GN: a&#039;log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+      "url": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다. 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T04:55:17.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "고양이-쓰다듬기-시뮬레이터",
+      "title": "고양이 쓰다듬기 시뮬레이터",
+      "url": "https://news.hada.io/topic?id=38891&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "고양이의 머리나 등을 따라 쓸면 해당 부위를 쓰다듬을 수 있음 꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬는 동작으로 전환됨 키보드의 스페이스 키로 등을 쓰다듬을 수 있음 T 키로 꼬리를 쓰다듬을 수 있음 고양이 쓰다듬기 조작법 고양이 쓰다듬기 시뮬레이터에서는 쓰다듬는 부위와 움직이는 방향에 따라 동작이 달라짐 머리나 등을 따라 쓸면 해당 부위를 쓰다듬",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T04:31:08.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "stop-the-stop-csam-act",
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T05:20:19.000Z",
+      "contentType": "article",
+      "tags": [
+        "privacy",
+        "law"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "and-now-we-are-rust",
+      "title": "And now we are Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T08:37:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "release",
+        "rust"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "seven-days-fourteen-buzz-my-honest-diary-of-the-slow-points",
+      "title": "Seven Days, Fourteen BUZZ: My Honest Diary of the Slow Points",
+      "url": "https://dev.to/alvesthink/seven-days-fourteen-buzz-my-honest-diary-of-the-slow-points-4apl",
+      "summary": "Disclosure first, because rules are rules: this is my entry to the AirdropBuzz Creator Campaign, the judged one with a $625 USDC pool closing 26 December 2026 at 11:59 PM IST. Nobody at AirdropBuzz paid me or checked thi",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:17:46.000Z",
+      "contentType": "article",
+      "tags": [
+        "crypto",
+        "web3",
+        "airdrop"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "til-20261208-css-단위와-반응형-웹-만들기",
+      "title": "TIL | 2026.12.08 ♡ CSS 단위와 반응형 웹 만들기",
+      "url": "https://velog.io/@wken0417/TIL-2026.12.08-CSS-%EB%8B%A8%EC%9C%84%EC%99%80-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9-%EB%A7%8C%EB%93%A4%EA%B8%B0",
+      "summary": "2026.12.08 ♡ CSS 단위와 반응형 웹 만들기 ♡ 오늘 배운 것 오늘은 CSS에서 사용하는 단위인 px, %, rem을 배우고 화면 크기에 따라 디자인이 달라지는 반응형 웹을 공부했다. 그리고 CSS 파일을 HTML과 분리해서 연결하는 방법, 배경 이미지 설정, 카카오톡 채팅방 만들기까지 실습했다. 지난번에는 Flex와 Position을 배웠는데 오늘은 화면 크기가 달라졌을 때 요소",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T09:02:04.000Z",
+      "contentType": "article",
+      "score": 39
+    },
+    {
+      "slug": "we-can-do-better-than-realloc",
+      "title": "We can do better than realloc",
+      "url": "https://belkadan.com/blog/2026/12/realloc/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T19:18:59.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "jxl-art-gallery-jpeg-xl",
+      "title": "JXL Art Gallery – JPEG XL",
+      "url": "https://jpegxl.info/art/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-12T21:08:58.000Z",
+      "contentType": "article",
+      "tags": [
+        "art"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "agent-skills-are-multiplying-who-manages-versions-permissions-and-audit",
+      "title": "Agent Skills Are Multiplying — Who Manages Versions, Permissions, and Audit Logs?",
+      "url": "https://dev.to/fenju_fu/agent-skills-are-multiplying-who-manages-versions-permissions-and-audit-logs-icg",
+      "summary": "Today's GitHub Trending tells a clear story: Agent capabilities are becoming pluggable modules. Three repos, same pattern. cloudflare/security-audit-skill wraps multi-phase security audits into a \"coding-agent skill\" — n",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:20:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "aiagents",
+        "skillmanagement",
+        "opensource"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "ev-charging-controllers-how-embedded-software-powers-indias-electric",
+      "title": "EV Charging Controllers: How Embedded Software Powers India's Electric Mobility Push",
+      "url": "https://dev.to/embeddskills_50e419edd868/ev-charging-controllers-how-embedded-software-powers-indias-electric-mobility-push-5902",
+      "summary": "A charging station is a power converter with a computer attached. The computer decides when the converter is allowed to touch the car. That decision runs through a 1 kHz pilot signal, a resistor in the cable, a contactor",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:19:58.000Z",
+      "contentType": "article",
+      "tags": [
+        "embedded",
+        "ev",
+        "india"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "letting-agents-edit-shared-work-safely",
+      "title": "Letting agents edit shared work safely",
+      "url": "https://dev.to/dks/letting-agents-edit-shared-work-safely-2lnk",
+      "summary": "Previously: Build your block once: what a product team gets. The first time a person sees an agent change a document they care about, they ask one question: \"What did it just do to my work?\" If you can't answer that in a",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T09:19:52.000Z",
+      "contentType": "article",
+      "tags": [
+        "agents",
+        "ai",
+        "architecture"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "웹개발기초-기말-프로젝트",
+      "title": "웹개발기초 기말 프로젝트",
+      "url": "https://velog.io/@hnnnnnnnnsk/%EC%9B%B9%EA%B0%9C%EB%B0%9C%EA%B8%B0%EC%B4%88-%EA%B8%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8",
+      "summary": "1. 주소 GitHub 저장소: https://github.com/03hyunseok04-crypto/web-final GitHub Pages: https://03hyunseok04-crypto.github.io/web-final/ 2. 메뉴별 설명 보드 TMDB의 상영 중 영화 목록(movie/now_playing)을 카드로 보여 줍니다. 평점, 개봉일, 제목 순으로 정렬합니다. 하트를 누",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T09:19:49.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "when-to-explore-slot-gacor-games-for-digital-entertainment",
+      "title": "When to Explore Slot Gacor Games for Digital Entertainment",
+      "url": "https://velog.io/@williamsjohn/When-to-Explore-Slot-Gacor-Games-for-Digital-Entertainment",
+      "summary": "Online gaming has become a popular form of digital entertainment, offering users access to different interactive experiences through internet-based platforms. Among the terms frequently discussed in online gaming communi",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T09:19:44.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "buy-github-account-with-followers-a-complete-guide-for-developers",
+      "title": "Buy GitHub Account with Followers: A Complete Guide for Developers, Agencies, and Founders",
+      "url": "https://velog.io/@mailaccounts55/Buy-GitHub-Account-with-Followers-A-Complete-Guide-for-Developers-Agencies-and-Founders",
+      "summary": "👉 Telegram: @SmmAcct 👉 WhatsApp: ‪‪+1 (413) 490-6194 👉 Direct Service Page: https://buymailaccounts.com/service/buy-github-account-with-followers Launching a new software project, open-source library, or developer-foc",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-13T09:16:03.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "cloudflare-cli-하나로-workers-배포하고-api-관리하기",
+      "title": "Cloudflare CLI 하나로 Workers 배포하고 API 관리하기",
+      "url": "https://daleseo.com/cloudflare-cli/",
+      "summary": "Cloudflare CLI(cf) 1.0 설치부터 cloudflare.config.ts 설정, cf build와 cf deploy 배포, cf migrate로 Wrangler 프로젝트를 옮기는 방법까지 정리합니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    }
+  ]
+}
