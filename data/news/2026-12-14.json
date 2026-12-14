@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-14",
+  "collectedAt": "2026-12-14T09:47:13.368Z",
+  "items": [
+    {
+      "slug": "im-leaving-canonical-and-planning-to-support-open-source-software-in",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "Hacker News 토론 94개 · 404 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T23:31:19.000Z",
+      "contentType": "discussion",
+      "engagement": 404,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "keygraphhqshannon-typescript",
+      "title": "KeygraphHQ/shannon (TypeScript)",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:47:11.960Z",
+      "contentType": "repo",
+      "engagement": 53727,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "linux-for-m4-macs-with-vulkan-14-m5-launch-imminent-gravity-linux",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "Hacker News 토론 238개 · 542 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T19:39:58.000Z",
+      "contentType": "discussion",
+      "engagement": 542,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "first-steps-on-a-new-server",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Hacker News 토론 244개 · 531 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T14:28:14.000Z",
+      "contentType": "discussion",
+      "engagement": 531,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "i-turned-my-hometown-into-a-144-km-open-world-by-talking-to-an-old-echo",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "Hacker News 토론 150개 · 363 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-13T14:14:38.000Z",
+      "contentType": "discussion",
+      "engagement": 363,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "alexsjonesllmfit-rust",
+      "title": "AlexsJones/llmfit (Rust)",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:47:11.961Z",
+      "contentType": "repo",
+      "engagement": 40473,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "shiyu-coderkronos-python",
+      "title": "shiyu-coder/Kronos (Python)",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:47:11.961Z",
+      "contentType": "repo",
+      "engagement": 49219,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "mervinpraisonpraisonai-python",
+      "title": "MervinPraison/PraisonAI (Python)",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:47:11.962Z",
+      "contentType": "repo",
+      "engagement": 10452,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "show-gn-에이전트-26개로-1인-회사를-굴리며-쓴-claude-code-한국어-가이드-7편-설치권한-모드hooks서브에이",
+      "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+      "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T07:02:44.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "show-gn-gridnib-sql-조회-결과에서-셀을-고치고-커밋-전에-변경을-검토하는-에디터",
+      "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+      "url": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다. 그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T07:43:06.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "변호사-없이-혼자-민사소송에-나서는-사람들을-위한-안내서",
+      "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+      "url": "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal을 미국 4개 주의 법원과 함께 개발하고 있음 미국 주 법원의 민사사건 중 적어도 한쪽 당사자에게 변호사가 없는 사건이 75%를 넘으며, 기한을 놓치거나 잘못된 양식을 쓰면 재판 결과가 달라질 수 있음 각 포털은 담당 법원의 이름을 내걸고 법원 소속 전문가가 직",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T06:33:08.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-personal-harness-kit-ai-코딩-에이전트가-내-규칙을-제때-기억하게-하는-개인-하네스-공개합니다",
+      "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+      "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "본문: 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다. 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려서, 뒤쪽 89%가 한 번도 AI에게 전달되지 않는 경우가 많았습니다. 그래서 규칙을 더 쓰는 대신 필요한 규칙만 필요한 순간에 넣는 쪽으로 바꿨습니다. 필요한 기억만 그때 넣기: ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T06:21:06.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "실사-느낌-광고-영상-제작을-위한-harness-mcp-기반-프롬프팅",
+      "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "url": "https://d2.naver.com/helloworld/3951194",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Re",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T04:33:37.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "improving-the-reliability-of-karrots-inbound-traffic-troubleshooting",
+      "title": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
+      "url": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T01:52:14.000Z",
+      "contentType": "article",
+      "tags": [
+        "aws",
+        "engineering",
+        "english"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "당근의-inbound-traffic-안정성-향상기-haproxy-nlb-istio-ingress-gateway-구간의-타임아웃",
+      "title": "당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅",
+      "url": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T01:50:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "aws",
+        "engineering",
+        "networking"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "a-language-for-nobody",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T06:21:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "goboscript-is-a-text-based-programming-language-that-compiles-to-scratch",
+      "title": "goboscript is a text-based programming language that compiles to Scratch",
+      "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T06:23:34.000Z",
+      "contentType": "article",
+      "tags": [
+        "compilers"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "analyzing-the-buildkite-incident-on-nov-11-2026",
+      "title": "Analyzing the Buildkite incident on Nov 11, 2026",
+      "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T08:23:27.000Z",
+      "contentType": "article",
+      "tags": [
+        "databases",
+        "practices"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "poor-mans-dynamic-derivations",
+      "title": "Poor man’s dynamic derivations",
+      "url": "https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T07:37:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "nix"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "your-frontend-team-is-guessing-your-apis-response-shape-stop-making-them",
+      "title": "Your frontend team is guessing your API's response shape. Stop making them.",
+      "url": "https://dev.to/noor_infortech/your-frontend-team-is-guessing-your-apis-response-shape-stop-making-them-3ep7",
+      "summary": "Every PHP API starts consistent and drifts. The first endpoint returns {\"success\": true, \"data\": {...}}. A month later, another developer adds an endpoint that returns the data bare, with no wrapper at all. Errors are wo",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:42:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "php",
+        "api",
+        "opensource"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "unlimited-revisions-is-a-pricing-decision-not-a-service-promise",
+      "title": "Unlimited revisions is a pricing decision, not a service promise",
+      "url": "https://dev.to/faasss/unlimited-revisions-is-a-pricing-decision-not-a-service-promise-l1f",
+      "summary": "Every extra revision round costs real hours: reading the feedback, making the changes, re-exporting, replying. At $75/hr and three hours a round, one round is $225 of time before any context-switch cost. Three \"small\" ex",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:43:59.000Z",
+      "contentType": "article",
+      "tags": [
+        "freelance",
+        "productivity"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "ai-integration-services-whats-actually-involved-in-adding-ai-to-your",
+      "title": "AI Integration Services: What's Actually Involved in Adding AI to Your Stack",
+      "url": "https://dev.to/thetechtranslator/ai-integration-services-whats-actually-involved-in-adding-ai-to-your-stack-ckk",
+      "summary": "In May 2024, Google confirmed that AI Overviews had surfaced advice to use glue to keep cheese on pizza. The advice came from a discussion forum. Google subsequently limited the use of user-generated content in answers w",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:43:42.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "machinelearning",
+        "programming"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "your-files-never-leave-your-device-how-we-made-that-claim-checkable",
+      "title": "\"Your files never leave your device\": how we made that claim checkable",
+      "url": "https://dev.to/pixlune/your-files-never-leave-your-device-how-we-made-that-claim-checkable-4l88",
+      "summary": "Every online image converter says something like \"we respect your privacy\". Most of them upload your file to a server, process it there and delete it \"after one hour\". You have to take their word for the deletion. We bui",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T09:43:41.000Z",
+      "contentType": "article",
+      "tags": [
+        "privacy",
+        "webdev",
+        "security"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "ai-영상이미지-구독-5개-대신-하나로-happywanmagi-2seedance-25nano-banana-3를-통합한-4k8k",
+      "title": "AI 영상·이미지 구독 5개 대신 하나로! HappyWan·MAGI-2·Seedance 2.5·Nano Banana 3를 통합한 4K/8K 스튜디오 DRIBO AI 분석",
+      "url": "https://velog.io/@cnych/AI-%EC%98%81%EC%83%81%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B5%AC%EB%8F%85-5%EA%B0%9C-%EB%8C%80%EC%8B%A0-%ED%95%98%EB%82%98%EB%A1%9C-HappyWanMAGI-2Seedance-2.5Nano-Banana-3%EB%A5%BC-%ED%86%B5%ED%95%A9%ED%95%9C-4K8K-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-DRIBO-AI-%EB%B6%84%EC%84%9D-ediji24y",
+      "summary": "광고 소재, 프로덕트 데모, 숏폼 AI 영상을 제작하다 보면 어느새 AI 툴 구독 피로가 찾아옵니다. 8K 정밀 이미지와 투명 배경(RGBA) 편집은 A 서비스, 30초 멀티샷 4K 영상은 B 서비스, 45초 장편 멀티모달 영상은 C 서비스로 쪼개어 쓰다 보면 매달 남는 크레딧이 아깝고 작업 흐름도 끊기기 마련입니다. DRIBO AI(올인원 AI 비디오·이미지 스튜디오)는 23개 최신 비디오",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T09:44:16.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "superpowers-빼라는-근거-42문제-중-8문제예요",
+      "title": "Superpowers 빼라는 근거, 42문제 중 8문제예요",
+      "url": "https://velog.io/@mini_knows/Superpowers-%EB%B9%BC%EB%9D%BC%EB%8A%94-%EA%B7%BC%EA%B1%B0-42%EB%AC%B8%EC%A0%9C-%EC%A4%91-8%EB%AC%B8%EC%A0%9C%EC%98%88%EC%9A%94",
+      "summary": "안녕하세요! 미니지식공간이에요. GPT-6.2 Sol 기준으로 42문제 중 33문제는 결과가 똑같았어요. 코딩 에이전트용 스킬 묶음 Superpowers를 빼면 GPT-6.2 Sol이 10.7%p 더 잘 푼다는 실험이 이번 주말 해커뉴스에 올랐어요. 그 차이는 나머지 9문제에서 나왔고요. 판정부터 말하면 이래요. Sol급 모델에서 Superpowers가 돈을 세 배 가까이, 시간을 1.5배 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T09:44:14.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "hyundai-alcazar-7-seater-price-in-india-features-and-specifications-by",
+      "title": "Hyundai Alcazar 7-Seater Price in India - Features and Specifications by Blue Hyundai",
+      "url": "https://velog.io/@bluehyundai/Hyundai-Alcazar-7-Seater-Price-in-India-Features-and-Specifications-by-Blue-Hyundai",
+      "summary": "Hyundai Alcazar 7-Seater Price in India: Features and Specifications Looking for a premium SUV that offers comfort, space and modern features for your family? The Hyundai Alcazar is a great option to consider. With its s",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T09:43:56.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "emerging-radiopharmaceutical-trends-shaping-nuclear-medicine",
+      "title": "Emerging Radiopharmaceutical Trends Shaping Nuclear Medicine",
+      "url": "https://velog.io/@786926/Emerging-Radiopharmaceutical-Trends-Shaping-Nuclear-Medicine",
+      "summary": "Introduction The radiopharmaceuticals industry is entering a period of considerable change as healthcare systems increasingly prioritize early disease detection, personalized treatment, and precision oncology. Developmen",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-14T09:43:48.000Z",
+      "contentType": "article",
+      "score": 35
+    }
+  ]
+}
