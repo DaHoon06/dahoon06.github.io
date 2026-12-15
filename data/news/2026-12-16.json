@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-16",
+  "collectedAt": "2026-12-15T15:53:19.528Z",
+  "items": [
+    {
+      "slug": "heygen-comhyperframes-typescript",
+      "title": "heygen-com/hyperframes (TypeScript)",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:53:17.331Z",
+      "contentType": "repo",
+      "engagement": 106125,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "Hacker News 토론 369개 · 788 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T00:41:50.000Z",
+      "contentType": "discussion",
+      "engagement": 788,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "skydive",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "summary": "Hacker News 토론 1352개 · 1574 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T19:02:44.000Z",
+      "contentType": "discussion",
+      "engagement": 1574,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "technical-review-at-oxide",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "summary": "Hacker News 토론 153개 · 462 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T19:25:33.000Z",
+      "contentType": "discussion",
+      "engagement": 462,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "macbooks-can-feel-what-you-type-read-keystrokes-from-the-built-in",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "summary": "Hacker News 토론 136개 · 420 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "contentType": "discussion",
+      "engagement": 420,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "openaiplugins-javascript",
+      "title": "openai/plugins (JavaScript)",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI Plugins",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:53:17.336Z",
+      "contentType": "repo",
+      "engagement": 8969,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "horizon-rusthorizon-rust",
+      "title": "horizon-rust/horizon (Rust)",
+      "url": "https://github.com/horizon-rust/horizon",
+      "summary": "Minecraft 26.3 rewritten in Rust.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:53:17.332Z",
+      "contentType": "repo",
+      "engagement": 13649,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "danieldaeschlerusty-teams-rust",
+      "title": "danieldaeschle/rusty-teams (Rust)",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "summary": "A fast, native Microsoft Teams chat client.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:53:17.335Z",
+      "contentType": "repo",
+      "engagement": 1596,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 55
+    },
+    {
+      "slug": "폭발하는-수요를-감당하는-토스증권-llm-게이트웨이-구축기",
+      "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "url": "https://toss.tech/article/securities-llm-gateway",
+      "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-15T08:29:00.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "alpgeanonymousclaude의-lean-증명-검증",
+      "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+      "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두의 증명을 승인함 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄의 Lean 코드로 구성됨 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개에만 의존함을 확인함 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T14:47:13.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "루프-엔지니어링의-원칙",
+      "title": "루프 엔지니어링의 원칙",
+      "url": "https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "루프 엔지니어링은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함 각 루프에 하나의 측정 가능한 목적을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함 배포 후 실제 사용량과 버그를 확인해 피드백 루프를 완성해야 하며, 피드백이 늦어질",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T14:44:14.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-qalt-24gb-노트북-gpu-한-대로-223gb-deepseek-v41-flash-1214를-돌리는-로컬",
+      "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+      "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT(MIT)를 공개합니다. GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공) 테스트 환경 (단일 노트북) ROG Zephyrus G16 (Windows x64) RTX 5090 La",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T13:30:34.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "llm-메모리-계산기",
+      "title": "LLM 메모리 계산기",
+      "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "모델의 가중치와 KV 캐시가 차지하는 메모리를 합산해 LLM 추론에 필요한 GPU 메모리를 추정함 GPU 메모리 용량과 예비 공간을 지정하면, 해당 조건에 맞는 모델 중 선택한 평가 지표에서 점수가 높은 모델을 최대 5개까지 찾을 수 있음 가중치는 한 번만 불러오지만 KV 캐시는 컨텍스트 길이와 배치 크기에 따라 커져, Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T12:32:24.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "같은-파일을-몇-ms-차이로-열고-닫았을-뿐인데-2년-묵은-nfs-타임아웃-추적기",
+      "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+      "url": "https://toss.tech/article/nfs-open-close-timeout",
+      "summary": "리눅스 커널과 NAS가 파일의 '열림'을 서로 다르게 기억하는 순간을 찾아내고, 락 하나로 타임아웃을 0건으로 만든 과정을 공유합니다.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-15T01:57:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "선제-대응-3년-차-네이버가-양자내성암호로-전환해-온-과정",
+      "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+      "url": "https://d2.naver.com/helloworld/8385956",
+      "summary": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것",
+      "sourceId": "naver-d2",
+      "sourceName": "NAVER D2",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-15T07:49:16.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "the-apparent-end-of-the-road-for-oracle-virtualbox",
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T04:13:52.000Z",
+      "contentType": "article",
+      "tags": [
+        "virtualization"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "mnt-research-ai-policy",
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T13:21:48.000Z",
+      "contentType": "article",
+      "tags": [
+        "practices",
+        "ai"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "i-already-had-openssh",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T09:23:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "devops"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "freebsd-152",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T13:41:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "freebsd",
+        "release"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "debugging-mobile-applications-on-real-devices",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "simulating-405-million-short-deck-poker-hands-in-nodejs",
+      "title": "Simulating 405 million Short Deck poker hands in Node.js",
+      "url": "https://dev.to/s258852s/simulating-405-million-short-deck-poker-hands-in-nodejs-1p8f",
+      "summary": "Short Deck (6+ Hold'em) is Texas Hold'em with the 2s through 5s removed. With only 36 cards, a flush becomes rarer than a full house, so the flush ranks higher, and A-6-7-8-9 becomes the lowest straight. Plenty of articl",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:40:39.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "node",
+        "opensource"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "how-i-built-a-tola-to-gram-gold-jewelry-price-calculator-in-javascript",
+      "title": "How I Built a Tola to Gram & Gold Jewelry Price Calculator in JavaScript",
+      "url": "https://dev.to/suraj_bhandari_aaa465d8f4/how-i-built-a-tola-to-gram-gold-jewelry-price-calculator-in-javascript-53mn",
+      "summary": "Watch anyone buy gold jewelry in Kathmandu for the first time and you will see them squinting at a digital scale in grams while the shopkeeper quotes a daily rate per Tola. Last Dashain, I stood beside a relative who was",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:40:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "javascript",
+        "nepal"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "frame-sizing",
+      "title": "frame-sizing",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsl",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "gemini-agent-openai-skydive-dealing-with-ai-anxiety",
+      "title": "Gemini Agent 🤖, OpenAI Skydive 💻, dealing with AI anxiety 😟",
+      "url": "https://tldr.tech/tech/2026-12-15",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue",
+      "title": "API Testing de punta a punta: Newman + k6 + GitHub Actions, con despliegue automático y gratuito en la nube",
+      "url": "https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6",
+      "summary": "TL;DR — Construí una API REST pequeña y la rodeé de un pipeline que la prueba funcionalmente con Postman/Newman, la somete a carga con k6, la despliega en Render solo si todo pasa, la vuelve a probar en producción y publ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:43:34.000Z",
+      "contentType": "article",
+      "tags": [
+        "testing",
+        "devops",
+        "githubactions"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "global-privacy-control-safari-what-developers-should-do-now",
+      "title": "Global Privacy Control Safari: What Developers Should Do Now",
+      "url": "https://dev.to/dsg319/global-privacy-control-safari-what-developers-should-do-now-35hi",
+      "summary": "Safari now supports Global Privacy Control. Apple added the setting in iOS 27.3, iPadOS 27.3, macOS 27.3 and visionOS 27.3 on December 14, 2026. If you build or run websites, global privacy control Safari traffic is some",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-15T15:42:21.000Z",
+      "contentType": "article",
+      "tags": [
+        "privacy",
+        "webdev",
+        "safari"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "buy-verified-paypal-accounts-a-practical-guide-for-online-sellers-and",
+      "title": "Buy Verified PayPal Accounts: A Practical Guide for Online Sellers and Teams",
+      "url": "https://velog.io/@mailaccounts55/Buy-Verified-PayPal-Accounts-A-Practical-Guide-for-Online-Sellers-and-Teams",
+      "summary": "buymailaccounts Support & Service Channels: ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 📞✨Direct Contact & Order Support: ✨📞 ✅📲🚀⇒ Order Now: https://buymailaccounts.com/ ✅📲🚀 Telegram ➜ @SmmAccts ✅💬📱 WhatsApp ➜ +1 (413) 490-6194 ✅📧💌 Email ➜ sm",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T15:51:52.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "2026-12-15-상법-상법의-법원상업사용인의-종류-기본서-p15-43",
+      "title": "2026-12-15 상법 상법의 법원~상업사용인의 종류 기본서 p.15-43",
+      "url": "https://velog.io/@hyungyugod/2026-12-15-%EC%83%81%EB%B2%95-%EC%83%81%EB%B2%95%EC%9D%98-%EB%B2%95%EC%9B%90%EC%83%81%EC%97%85%EC%82%AC%EC%9A%A9%EC%9D%B8%EC%9D%98-%EC%A2%85%EB%A5%98-%EA%B8%B0%EB%B3%B8%EC%84%9C-p.15-43-t6zhffii",
+      "summary": "📌 1. 상법의 법원~상업사용인의 종류 (기본서 p.15-43) 1-1. 상법의 법원 💡 상사에는 상법을 먼저 쓰고, 상법에 없으면 상관습법, 그것도 없으면 민법을 쓴다. 1) 상사에 관한 법규적용순서 ★ 상사에 관한 법규적용순서는 {상법} > {상관습법} > {민법} 순이다. -> 상사(商事) = 장사(商)에 관한 일(事). 법률적으로는 상인이 하는 일, 그리고 상행위에 관한 생활관계를",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T15:48:20.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "cozy-bytes-rust고양이-주인은-누구일까",
+      "title": "Cozy Bytes 🍺 | Rust::고양이 주인은 누구일까? 🐈🦀",
+      "url": "https://velog.io/@nyaoamru/Cozy-Bytes-Rust%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%A3%BC%EC%9D%B8%EC%9D%80-%EB%88%84%EA%B5%AC%EC%9D%BC%EA%B9%8C-v8gxc4s5",
+      "summary": "Hoi hoi! 😸 즐거운 금요일이에요! 오늘은 Rust를 아주 조금만 배워 봅시다! 😸🍻 복잡한 아키텍처도, 거대한 다이어그램도 없어요. 고양이 한 마리, 게 한 마리, 그리고 소유권(ownership) 이야기뿐입니다. 맥주 한 잔 들고 오세요! 🍺 🐈 Ownership::이 고양이는 내 거야! Rust의 소유권에는 세 가지 간단한 규칙이 있어요. 모든 값에는 소유자가 있습니다. ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T15:47:20.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "aiffel-learning-log-파이썬-day-3-한-줄의-정체는-대입문이었다",
+      "title": "[AIFFEL Learning-log] 파이썬 Day 3 - @ 한 줄의 정체는 대입문이었다",
+      "url": "https://velog.io/@soloprnr/aiffel-llm-python-day3",
+      "summary": "12월 15일 화요일, 파이썬 셋째 날. 레슨은 함수, 파일과 오류 두 개였다. 오전에는 전날 연습 문제를 다 같이 복습했고 두 레슨은 수업 시간 안에 끝냈다. 그래도 데코레이터, 그리고 파일과 오류 레슨의 실습퀴즈에서 시간이 꽤 들었다. 지난 글 끝에 함수는 C에서 제일 많이 쓰던 거라 쉬울 것 같다고 적었다. def와 return은 정말 C 함수와 거의 같다. 시간이 든 건 C에 없는 것",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-15T15:44:51.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "new-to-the-web-platform-in-november",
+      "title": "New to the web platform in November",
+      "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+      "sourceId": "web-dev",
+      "sourceName": "web.dev",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "contentType": "article",
+      "score": 34
+    },
+    {
+      "slug": "ai-native-조직으로-가는-길-오늘의-문서가-내일-ai의-지식이-되기까지",
+      "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+      "url": "https://tech.kakao.com/posts/855",
+      "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base",
+      "sourceId": "kakao-tech",
+      "sourceName": "카카오 기술블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "blog"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "ai-native-조직으로-가는-길-변화하기-위한-준비과정",
+      "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+      "url": "https://tech.kakao.com/posts/854",
+      "summary": "1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분",
+      "sourceId": "kakao-tech",
+      "sourceName": "카카오 기술블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "blog"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "apples-roadmap-gpt-63-languages-for-agents",
+      "title": "Apple's roadmap 📱, GPT-6.3 🤖, languages for agents 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-14",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "clarifying-random-cache",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cac",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "CSS functions",
+        "random"
+      ],
+      "score": 28
+    }
+  ]
+}
