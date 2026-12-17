@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-17",
+  "collectedAt": "2026-12-17T02:00:02.791Z",
+  "items": [
+    {
+      "slug": "the-end-of-annas-archive",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "summary": "Hacker News 토론 562개 · 2359 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T18:58:40.000Z",
+      "contentType": "discussion",
+      "engagement": 2359,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "own-your-phone-initiative",
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "summary": "Hacker News 토론 224개 · 691 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T19:58:25.000Z",
+      "contentType": "discussion",
+      "engagement": 691,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "tapping-dont-allow-did-not-stop-an-app-from-accessing-camera-in-ios",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "summary": "Hacker News 토론 94개 · 328 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T19:19:40.000Z",
+      "contentType": "discussion",
+      "engagement": 328,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "ai-undermines-decades-of-research-on-effective-problem-solving",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "Hacker News 토론 165개 · 375 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "contentType": "discussion",
+      "engagement": 375,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "shanraisshanclaude-code-best-practice-html",
+      "title": "shanraisshan/claude-code-best-practice (HTML)",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T02:00:00.281Z",
+      "contentType": "repo",
+      "engagement": 71371,
+      "tags": [
+        "github",
+        "HTML"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "aquasecuritytrivy-go",
+      "title": "aquasecurity/trivy (Go)",
+      "url": "https://github.com/aquasecurity/trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T02:00:00.283Z",
+      "contentType": "repo",
+      "engagement": 40505,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "gofiberfiber-go",
+      "title": "gofiber/fiber (Go)",
+      "url": "https://github.com/gofiber/fiber",
+      "summary": "⚡️ Express inspired web framework written in Go",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T02:00:00.283Z",
+      "contentType": "repo",
+      "engagement": 40706,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "jamwithaiproduction-agentic-rag-course-python",
+      "title": "jamwithai/production-agentic-rag-course (Python)",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "summary": "",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T02:00:00.283Z",
+      "contentType": "repo",
+      "engagement": 10925,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "show-gn-arachnecontrol-로그인된-내-브라우저로-수집하는-셀프호스트-수집기-클릭-레시피-mcp-에이전트",
+      "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+      "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "이미 로그인해 둔 내 브라우저가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다. 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다. 크롤러를 새로 짤 때마다 부딪히는 세 가지를 설계로 풉니다. 로그인 벽: 내 세션(쿠키) 그대로 접근합니다. 타겟 부하·차단: 서버가 타겟에 직접 요청하지 않고, 사람이 보는 페이지에서 읽",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:06:14.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "ai-시대-현장-배치-엔지니어fde의-채용-공고가-400-증가한-이유",
+      "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+      "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함 Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개 AI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:00:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "풀-리퀘스트를-없애고-장점만-남기기",
+      "title": "풀 리퀘스트를 없애고 장점만 남기기",
+      "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중 기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계만 남김 에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되며, 리뷰어는 에이전트에게 구현 이유와 검토했던 대안을 직접 질문",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T00:50:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "네가-claude로-뽑아낸-그-빌어먹을-결과물은-보고-싶지-않다",
+      "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+      "url": "https://news.hada.io/topic?id=39148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "사람들이 Claude로 써서 보내는 장문의 글이 감당할 수 없을 만큼 쏟아지고 있음 프롬프트 한두 문장을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님 Claude가 쓴 글을 스스로 이해하지 못한다면 애초에 그 대화에 참여해선 안 됨 “여기서 우리가 실행에 옮길 만한 게 있나요?”라는 질문은 결국 상대방에게 몇 페이지 분량의 글을 검증해 달라는 요구임 남이 쓰는 Claude가 내",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T00:41:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "internet-friends",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T19:57:12.000Z",
+      "contentType": "article",
+      "tags": [
+        "culture"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "title": "Some final thoughts for the students in my grad PL class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T16:05:15.000Z",
+      "contentType": "article",
+      "tags": [
+        "plt"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "feed-readers-have-design-issues",
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T21:10:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "design"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "decoupling-the-unix-dynamic-linker-from-the-c-library",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-16T15:13:49.000Z",
+      "contentType": "article",
+      "tags": [
+        "unix"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "one-emoji-two-utf-16-code-units-what-javascript-actually-counts",
+      "title": "One emoji, two UTF-16 code units: what JavaScript actually counts",
+      "url": "https://dev.to/shipstackai/one-emoji-two-utf-16-code-units-what-javascript-actually-counts-3nl5",
+      "summary": "The Short shows one emoji with .length === 2 and a spread length of 1. My run in Node v22.23.5 reproduced that result with 😀. Then I tested a skin-tone emoji and an accented letter written with a combining mark. Both sh",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T01:52:40.000Z",
+      "contentType": "article",
+      "tags": [
+        "javascript",
+        "node",
+        "webdev"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "one-invite-was-marked-single-use-two-administrators-came-out-of-it",
+      "title": "One invite was marked single use. Two administrators came out of it.",
+      "url": "https://dev.to/hackboxvicky/one-invite-was-marked-single-use-two-administrators-came-out-of-it-3hf8",
+      "summary": "In March the operations team at a mid-sized software company sent a workspace invite to a contractor. The invite carried the role workspace_admin on a workspace called northwind, and the onboarding tool flagged it single",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T01:50:15.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "ai",
+        "webdev"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "remixable-scrollytelling-with-animation-timelines",
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newslette",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "contentType": "article",
+      "tags": [
+        "Articles",
+        "Scroll Driven Animation",
+        "scroll-timeline"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "your-ci-security-gate-is-probably-optional-six-ways-a-pull-request-gets",
+      "title": "Your CI security gate is probably optional: six ways a pull request gets past it",
+      "url": "https://dev.to/manhminno/your-ci-security-gate-is-probably-optional-six-ways-a-pull-request-gets-past-it-37km",
+      "summary": "Most teams that add a security scan to CI never test whether it can actually stop a merge. The job is there, it goes green most days, and everyone assumes a red run would block the pull request. Often it would not. A gat",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T01:53:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "devops",
+        "githubactions"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "a-daily-task-in-your-bot-cron-time-zones-and-the-day-it-runs-at-the",
+      "title": "A daily task in your bot: cron, time zones, and the day it runs at the wrong hour",
+      "url": "https://dev.to/mamalubitlal/a-daily-task-in-your-bot-cron-time-zones-and-the-day-it-runs-at-the-wrong-hour-49j9",
+      "summary": "A bot usually needs one thing done on a clock: a morning digest, a cleanup of old rows, a backup of a JSON file, a reminder every Monday. The code is easy. The trouble starts when the task runs at the wrong hour, runs tw",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T01:52:17.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "telegram",
+        "beginners"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "철학적-프로그래밍-이전-생각을-지우지-않는-이유",
+      "title": "『철학적 프로그래밍』 이전 생각을 지우지 않는 이유",
+      "url": "https://velog.io/@vxdeveloper/philosopical-programming1",
+      "summary": "『철학적 프로그래밍』의 세 번째 버전을 기획하면서 이전 원고를 다시 보고 있다. 지금 목차만 보면 처음부터 이런 책을 쓰려고 했던 것 같지만, 막상 이전 버전을 펼쳐 보면 내가 중요하다고 생각했던 것이 달랐다. 처음에는 철학적인 이야기를 충분히 해야 한다고 생각했고, 그다음에는 개념의 본질을 설명하는 데 집중했다. 지금은 그 두 가지가 실제로 개발하는 사람에게 어떻게 쓰일 수 있는지를 더 오",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:58:23.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "five-eyes-프로젝트-2-만들고-시험해-보니-막힌-것-경보-없이-들어온-것-고친-것",
+      "title": "FIVE_EYES 프로젝트 2 | 만들고 시험해 보니: 막힌 것, 경보 없이 들어온 것, 고친 것",
+      "url": "https://velog.io/@mh_security/FIVEEYES-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2-%EB%A7%8C%EB%93%A4%EA%B3%A0-%EC%8B%9C%ED%97%98%ED%95%B4-%EB%B3%B4%EB%8B%88-%EB%A7%89%ED%9E%8C-%EA%B2%83-%EA%B2%BD%EB%B3%B4-%EC%97%86%EC%9D%B4-%EB%93%A4%EC%96%B4%EC%98%A8-%EA%B2%83-%EA%B3%A0%EC%B9%9C-%EA%B2%83",
+      "summary": "기간: 2026년 10월 ~ 12월 (최종 발표 12월 18일) SK쉴더스 루키즈 33기 보안관제 1조 최종 프로젝트, 5명 1편에서 이어지는 글 수치와 그림은 최종 발표 자료 기준이다 1편에는 무엇을 왜 하기로 했는지만 적었다. 이 글에는 실제로 만들고 시험한 과정과 결과를 적는다. 순서는 1편 끝에 적어 둔 그대로다. 환경 구축: 구역 나누기, 방화벽 두 단, 로그 수집 공격 시험과 로그",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:55:45.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "니트를-벗을-때-딱-소리-습도-11인-방에서-커지는-이유",
+      "title": "니트를 벗을 때 딱 소리, 습도 11%인 방에서 커지는 이유",
+      "url": "https://velog.io/@bogadfactory/%EB%8B%88%ED%8A%B8%EB%A5%BC-%EB%B2%97%EC%9D%84-%EB%95%8C-%EB%94%B1-%EC%86%8C%EB%A6%AC-%EC%8A%B5%EB%8F%84-11%EC%9D%B8-%EB%B0%A9%EC%97%90%EC%84%9C-%EC%BB%A4%EC%A7%80%EB%8A%94-%EC%9D%B4%EC%9C%A0-h8b5t8fn",
+      "summary": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 겨울에 니트를 벗을 때 나는 딱 소리, 문 손잡이를 잡을 때 손끝이 찌릿한 느낌, 목폴라를 벗은 뒤 머리카락이 얼굴로 달라붙는 일은 한 묶음으로 생각하기 쉽습니다. 옷이 문제라고요. 그런데 같은 니트를 여름에 입으면 아무 일도 일어나지 않습니다. 옷이 그대로인데 결과가 달라지는 이유는 옷이 아니라 그 옷을",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:55:12.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "레지스터의-원하는-비트-확인과-반전-임베디드-c-비트-마스킹-실전",
+      "title": "레지스터의 원하는 비트 확인과 반전 — 임베디드 C 비트 마스킹 실전",
+      "url": "https://velog.io/@mogaeso/%EB%A0%88%EC%A7%80%EC%8A%A4%ED%84%B0%EC%9D%98-%EC%9B%90%ED%95%98%EB%8A%94-%EB%B9%84%ED%8A%B8-%ED%99%95%EC%9D%B8%EA%B3%BC-%EB%B0%98%EC%A0%84-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-C-%EB%B9%84%ED%8A%B8-%EB%A7%88%EC%8A%A4%ED%82%B9-%EC%8B%A4%EC%A0%84",
+      "summary": "0. 들어가며 MCU 데이터시트를 펼치면 레지스터 하나에 기능이 비트 단위로 빽빽하게 들어차 있습니다. GPIO 방향 레지스터의 0번 비트는 PA0의 입출력 방향, UART 제어 레지스터의 3번 비트는 송신 활성화, ADC 설정 레지스터의 4~6번 비트는 채널 번호입니다. 32비트 워드 하나가 32개의 스위치를 가진 작은 배전판이라고 보면 이해가 빠릅니다. 문제는 이 스위치들이 서로 붙어 있",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T01:53:54.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "the-story-of-frontend-development-in-2026",
+      "title": "The story of frontend development in 2026",
+      "url": "https://frontendfoc.us/issues/771",
+      "summary": "🎄 With 2026 coming to a close, this week's issue looks back at how the year shook out. We'll be back on January 6 with a roundup of the top links of 2026. See you then! __ Chris Brandrick, your editor 🚀 Frontend Focus ",
+      "sourceId": "frontend-focus",
+      "sourceName": "Frontend Focus",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "anthropic-biology-boston-dynamics-humanoids-pull-request-artifacts",
+      "title": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-16",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "openenv로-ai-에이전트-강화-학습-환경-만들기",
+      "title": "OpenEnv로 AI 에이전트 강화 학습 환경 만들기",
+      "url": "https://daleseo.com/openenv/",
+      "summary": "Meta PyTorch와 Hugging Face가 만들어 AAIF에 기증한 OpenEnv로 숫자 맞히기 강화 학습 환경을 직접 만들어 봅니다. reset, step, state API와 컨테이너 구조, MCP 환경, 웹 UI까지 살펴봅니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    },
+    {
+      "slug": "에이전트가-일을-마칠-때까지-기다리는-시간을-어떻게-보내시나요",
+      "title": "에이전트가 일을 마칠 때까지 기다리는 시간을 어떻게 보내시나요?",
+      "url": "https://daleseo.com/waiting-for-agents/",
+      "summary": "코딩 에이전트를 기다리는 동안 터미널을 계속 늘려 가다 지쳐 버린 경험을 돌아봅니다. 뇌는 싱글 코어라는 사실을 깨닫고 에이전트 한두 개와 일하는 방식으로 돌아간 이야기입니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "contentType": "article",
+      "score": 23
+    }
+  ]
+}
