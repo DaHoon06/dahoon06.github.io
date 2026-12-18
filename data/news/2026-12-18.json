@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-18",
+  "collectedAt": "2026-12-18T01:06:44.968Z",
+  "items": [
+    {
+      "slug": "mistral-5-nano-and-flash",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "Hacker News 토론 250개 · 919 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "contentType": "discussion",
+      "engagement": 919,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "bill-c-22s-passage-is-a-generational-mistake",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "Hacker News 토론 348개 · 1239 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T14:24:52.000Z",
+      "contentType": "discussion",
+      "engagement": 1239,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "goodbye-electron-native-desktop-and-web-on-rune",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "Hacker News 토론 464개 · 798 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "contentType": "discussion",
+      "engagement": 798,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "1password-autofill-leaked-name-email-and-partial-card-numbers",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "Hacker News 토론 149개 · 307 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "contentType": "discussion",
+      "engagement": 307,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "commaaiopenpilot-python",
+      "title": "commaai/openpilot (Python)",
+      "url": "https://github.com/commaai/openpilot",
+      "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:06:43.523Z",
+      "contentType": "repo",
+      "engagement": 65334,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "google-geminigemini-skills-python",
+      "title": "google-gemini/gemini-skills (Python)",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:06:43.522Z",
+      "contentType": "repo",
+      "engagement": 5960,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "zanerispassenger-c",
+      "title": "Zaneris/passenger (C#)",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI c",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:06:43.524Z",
+      "contentType": "repo",
+      "engagement": 2156,
+      "tags": [
+        "github",
+        "C#"
+      ],
+      "score": 55
+    },
+    {
+      "slug": "deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "title": "Deprecating webpack support as Next.js moves to Turbopack",
+      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
+      "sourceId": "nextjs-blog",
+      "sourceName": "Next.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "contentType": "article",
+      "score": 52
+    },
+    {
+      "slug": "google-데스크톱-검색-이제-31번째-결과부터-로그인-필수",
+      "title": "Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수",
+      "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "로그아웃 상태로 검색 결과 4페이지에 접근하면 Google이 사람인지 확인하기 위해 로그인을 요구하며, 모바일 검색에는 영향이 없음 로그인 없이 검색 결과를 수집하는 SEO 순위 추적 도구는 상위 30개 결과까지만 확인할 수 있어 그 이후 순위 갱신에 차질이 생김 AccuRanker와 Keyword.com은 상위 30개 순위만 새로 수집하고, 31위부터는 마지막으로 확인한 순위를 유지함 Se",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T22:38:33.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "엡스타인-파일-속-파쇄-문서-복원하기",
+      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음 Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트에 복원 작업을 분담함 직원 명단에서 직함이 같은",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T22:35:33.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "mistral-5-nano와-flash-자체-인프라에서-실행할-수-있는-오픈-웨이트-ai-모델-프리뷰-공개",
+      "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위에 진입함 Nano는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T20:32:36.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "claude-conjectures-claude와-과학자들이-함께-발굴한-생물학-연구-아이디어-수백-건을-담은-공개-카",
+      "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+      "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함 수천 개의 에이전트가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬음 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 그동안 알려지지 않았던 유전",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-17T19:41:25.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "nodejs-2700-alpha040-alpha",
+      "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-17T17:29:37.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "nodejs-26151-lts",
+      "title": "Node.js 26.15.1 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.1",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-17T15:18:49.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "페이퍼-제로-1-인터넷-은행에-종이-서류가-들어오면",
+      "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+      "url": "https://toss.tech/article/paper-zero-1",
+      "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-17T10:54:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "former-virtualbox-developers-looking-at-creating-a-fork",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T17:19:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "linux",
+        "virtualization"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "devine-lu-linvega-computers-in-amber-redev-2026",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T16:31:14.000Z",
+      "contentType": "article",
+      "tags": [
+        "video",
+        "games",
+        "retrocomputing"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "offpunk-an-offline-first-command-line-browser",
+      "title": "Offpunk, an offline-first command-line browser",
+      "url": "https://offpunk.net/index.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T20:06:27.000Z",
+      "contentType": "article",
+      "tags": [
+        "browsers"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "technical-analysis-of-the-november-2026-security-incident",
+      "title": "Technical analysis of the November 2026 security incident",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-17T17:29:52.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-accessibility-debt-of-vibe-coding",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into ev",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "contentType": "article",
+      "score": 41
+    },
+    {
+      "slug": "nodejs-26151-fixes-a-critical-vulnerability-in-jsonparse",
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "telegram-bot-inline-mode-and-answerinlinequery",
+      "title": "Telegram bot: inline mode and answerInlineQuery",
+      "url": "https://dev.to/mamalubitlal/telegram-bot-inline-mode-and-answerinlinequery-2n61",
+      "summary": "In inline mode a bot answers right in the input field of any chat. The user types @botname query, sees a list of results and taps one. The message goes out from the user, and the bot does not have to be a member of that ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:02:45.000Z",
+      "contentType": "article",
+      "tags": [
+        "telegram",
+        "python"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-data-behind-my-ai-agent-building-longtail-scout-for-solanas-long",
+      "title": "The Data Behind My AI Agent: Building LongTail Scout for Solana's Long Tail",
+      "url": "https://dev.to/buivanhieputehystack/the-data-behind-my-ai-agent-building-longtail-scout-for-solanas-long-tail-1185",
+      "summary": "Most \"AI agents\" in crypto are chatbots with a price feed. For the CoinGecko Long Tail hackathon I built the opposite: an agent that does the unglamorous research work on a schedule — scanning, scoring, deciding, verifyi",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:02:10.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "blockchain",
+        "web3"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "building-a-small-instagram-following-tracker-with-python-and-hikerapi",
+      "title": "Building a small Instagram following tracker with Python and HikerAPI",
+      "url": "https://dev.to/oleksii_zhylan/building-a-small-instagram-following-tracker-with-python-and-hikerapi-19bc",
+      "summary": "I built a small Telegram bot in Python to track changes in an Instagram account’s following list. It uses HikerAPI to look up the profile and fetch the list, then compares account IDs between checks. I ran into an issue ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:01:56.000Z",
+      "contentType": "article",
+      "tags": [
+        "api",
+        "automation",
+        "discuss"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "my-link-checker-told-me-all-567-games-were-dead-three-sundays-in-a-row",
+      "title": "My link checker told me all 567 games were dead. Three Sundays in a row.",
+      "url": "https://dev.to/zhengchuangpeng/my-link-checker-told-me-all-567-games-were-dead-three-sundays-in-a-row-5b4l",
+      "summary": "I run GameHubStar, a browser-games site with 658 games as of this week. The games themselves are hosted by distributors and embedded in iframes, which means a game can die without me touching anything — the source URL ju",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-18T01:01:55.000Z",
+      "contentType": "article",
+      "tags": [
+        "webdev",
+        "python",
+        "automation"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "claude-opus-56-api-프리뷰-추적과-opus-55-prompt-caching-180프레임-실측-및-day-1-전환",
+      "title": "Claude Opus 5.6 API 프리뷰 추적과 Opus 5.5 Prompt Caching 180프레임 실측 및 Day-1 전환 코드",
+      "url": "https://velog.io/@kkkk72920/claude-opus-5-6-api-preview-opus-5-5-prompt-caching-benchmark-day1",
+      "summary": "요약: 출시일 추측 대신 재현 가능한 테스트 하네스부터 2026년 12월 16일 기준 Anthropic은 Claude Opus 5.6을 공식 발표하지 않았습니다. 공식 모델 ID·요금·출시일 모두 미정이며, 현재 실서비스에서 호출 가능한 최신 Opus API는 claude-opus-5-5(1M 컨텍스트 / 128K 출력)입니다. 최근 3주간(11/24~12/15) X와 r/ClaudeCode",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-18T01:06:04.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "임베딩과-코사인-유사도-벡터-검색은-문장의-의미를-어떻게-비교할까",
+      "title": "임베딩과 코사인 유사도, 벡터 검색은 문장의 의미를 어떻게 비교할까",
+      "url": "https://velog.io/@t1teemo/%EC%9E%84%EB%B2%A0%EB%94%A9%EA%B3%BC-%EC%BD%94%EC%82%AC%EC%9D%B8-%EC%9C%A0%EC%82%AC%EB%8F%84-%EB%B2%A1%ED%84%B0-%EA%B2%80%EC%83%89%EC%9D%80-%EB%AC%B8%EC%9E%A5%EC%9D%98-%EC%9D%98%EB%AF%B8%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B9%84%EA%B5%90%ED%95%A0%EA%B9%8C-uxy3f7o4",
+      "summary": "들어가며 RAG 시스템에서 질문과 관련 있는 문서를 찾을 때 자주 등장하는 말이 임베딩(embedding)과 코사인 유사도(cosine similarity)입니다. 키워드가 정확히 일치하지 않아도 의미가 비슷한 문서를 찾을 수 있는 이유는 이 두 개념에 있습니다. 임베딩은 텍스트를 숫자 벡터로 바꾸는 과정이고, 코사인 유사도는 두 벡터가 얼마나 같은 방향을 가리키는지를 재는 방법입니다. 임베",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-18T01:05:31.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "claude-code-codex-cursor를-한-팀처럼-mcp로-여러-ai-코딩-에이전트에게-일-나눠-주기",
+      "title": "Claude Code, Codex, Cursor를 한 팀처럼: MCP로 여러 AI 코딩 에이전트에게 일 나눠 주기",
+      "url": "https://velog.io/@offhandapp/Claude-Code-Codex-Cursor%EB%A5%BC-%ED%95%9C-%ED%8C%80%EC%B2%98%EB%9F%BC-MCP%EB%A1%9C-%EC%97%AC%EB%9F%AC-AI-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%97%90%EA%B2%8C-%EC%9D%BC-%EB%82%98%EB%88%A0-%EC%A3%BC%EA%B8%B0",
+      "summary": "요즘은 AI 코딩 에이전트를 하나만 쓰는 경우가 드뭅니다. Claude Code로 버그를 고치고, Codex로 테스트를 돌리고, Cursor에서 리뷰를 받고, 사용자에게 보낼 안내문은 ChatGPT에 맡기는 식으로 나눠 쓰는 개발자가 많습니다. 문제는 그사이의 연결입니다. 한 에이전트가 끝낸 일을 다음 에이전트에 넘기려면 보통 사람이 대화 내용을 복사해서 붙여 넣습니다. 그러면 이런 일이 생",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-18T01:05:21.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "thu-xe-du-lch-45-ch-c-ti-x-hu-xe-on-i-mi-n-tn-ni",
+      "title": "Thuê Xe Du Lịch 45 Chỗ Có Tài Xế Huế - Xe Đoàn Đời Mới, Đón Tận Nơi",
+      "url": "https://velog.io/@thuexelocal/Thu-Xe-Du-Lch-45-Ch-C-Ti-X-Hu-Xe-on-i-Mi-n-Tn-Ni",
+      "summary": "Đoàn 33–45 người đi du lịch MICE, hội nghị, tham quan Huế? Thuê Xe Local cho thuê xe 45 chỗ Hyundai Universe đời mới, ghế da ngả linh hoạt, giảm xóc bầu hơi êm ái, hầm hành lý siêu rộng, tài xế bản địa chuyên tuyến xe lớ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-18T01:04:52.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "what-happened-to-node-in-2026",
+      "title": "What happened to Node in 2026",
+      "url": "https://nodeweekly.com/issues/652",
+      "summary": "#​652 — December 17, 2026 Read on the Web 🎄 This is the final issue of 2026, so we're looking back at what happened in the Node world each month this year, as well as the links you clicked the most. We'll be back on Jan",
+      "sourceId": "node-weekly",
+      "sourceName": "Node Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "contentType": "article",
+      "score": 32
+    },
+    {
+      "slug": "지갑-속에-남는-행사-ai-에이전트와-만든-ifkakao26-디지털카드",
+      "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "url": "https://tech.kakao.com/posts/856",
+      "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 ",
+      "sourceId": "kakao-tech",
+      "sourceName": "카카오 기술블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "blog"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "anthropic-hardware-standard-uber-credit-card-llm-lossless-compression",
+      "title": "Anthropic hardware standard 🤖, Uber credit card 💳, LLM lossless compression 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-17",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
