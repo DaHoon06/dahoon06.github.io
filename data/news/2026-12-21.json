@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-21T00:51:49.763Z",
+  "items": [
+    {
+      "slug": "i-got-a-live-feed-of-everyones-gemini-chat-titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "Hacker News 토론 127개 · 402 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "contentType": "discussion",
+      "engagement": 402,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "typescripts-new-content-mapper-api-is-a-big-deal",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "Hacker News 토론 139개 · 540 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "contentType": "discussion",
+      "engagement": 540,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "ag-ui-protocolag-ui-typescript",
+      "title": "ag-ui-protocol/ag-ui (TypeScript)",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:51:47.937Z",
+      "contentType": "repo",
+      "engagement": 23345,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "3fs-high-performance-distributed-filesystem",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "summary": "Hacker News 토론 51개 · 245 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "contentType": "discussion",
+      "engagement": 245,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "block-anthropic-traffic-from-your-websites",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "summary": "Hacker News 토론 595개 · 1379 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "contentType": "discussion",
+      "engagement": 1379,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "1jehuangjcode-rust",
+      "title": "1jehuang/jcode (Rust)",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:51:47.938Z",
+      "contentType": "repo",
+      "engagement": 23057,
+      "tags": [
+        "github",
+        "Rust"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "google-researchharness2-python",
+      "title": "google-research/harness2 (Python)",
+      "url": "https://github.com/google-research/harness2",
+      "summary": "",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:51:47.939Z",
+      "contentType": "repo",
+      "engagement": 30913,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "snailsploitclaude-red-python",
+      "title": "SnailSploit/Claude-Red (Python)",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface ",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:51:47.939Z",
+      "contentType": "repo",
+      "engagement": 12961,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "google-코딩-에이전트의-토큰-사용량을-줄이는-오픈소스-도구-공개",
+      "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+      "url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프로 저장해 AI 코딩 에이전트의 반복적인 파일 탐색을 줄이는 SpannerCG를 공개함 대규모 오픈소스 저장소를 대상으로 한 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄어듦 에이전트가 그래프 쿼리로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:37:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "코딩-에이전트에-어디까지-맡길-수-있는지는-테스트가-결정한다",
+      "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+      "url": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "코딩 에이전트가 명령 한 줄로 자기 작업을 검증할 수 있으면, 사람이 버그를 찾아 설명하기 전에 오류 메시지를 읽고 스스로 코드를 고칠 수 있음 핵심 기능이 그대로 작동하는지 테스트로 확인할 수 있다면 큰 변경도 한 번에 맡길 수 있음. 검증이 어렵다면 작업을 작게 나눠 변경 내역을 검토하거나 테스트부터 작성하게 하는 편이 좋음 ‘100달러 초과’를 ‘100달러 이상’으로 오해한 에이전트는 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:31:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "search-arc의-작업-공간과-chrome-확장-프로그램을-지원하는-경량-macos-브라우저",
+      "title": "Search - Arc의 작업 공간과 Chrome 확장 프로그램을 지원하는 경량 macOS 브라우저",
+      "url": "https://news.hada.io/topic?id=39383&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Safari와 같은 macOS 내장 WebKit을 사용해 별도 브라우저 엔진을 설치할 필요가 없는 무료 오픈소스 브라우저 유휴 상태 메모리 사용량은 Search 42MB < Chrome 356MB < Zen 590MB 30분간 사용하지 않은 탭은 방문 기록과 스크롤 위치를 유지하면서 메모리를 반환 탭 20개 중 19개를 절전 상태로 전환한 실험에서 메모리 사용량이 3.4GB에서 0.4GB로 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:30:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-homebutler-어제랑-오늘-홈서버에서-뭐가-바뀌었는지만-알려주는-cli",
+      "title": "Show GN: homebutler - 어제랑 오늘 홈서버에서 뭐가 바뀌었는지만 알려주는 CLI",
+      "url": "https://news.hada.io/topic?id=39382&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "홈서버 돌리다 보면 이런 일이 있더라고요. docker compose up -d 한 번 하고 잤는데 다음 날 뭔가 이상하고, 대시보드엔 컨테이너 6개가 다 초록불이에요. 개수는 그대로인데 알고 보니 그중 하나가 같은 이름으로 새로 만들어진 다른 컨테이너였던 거죠. 그래서 homebutler report를 만들었어요. 서버 상태를 스냅샷으로 남겨 두고, 다음에 돌리면 지난번이랑 비교해서 바뀐 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:21:58.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "autocatalysis-in-javascript-the-kmno4-oxalic-acid-reaction-that-speeds",
+      "title": "Autocatalysis in JavaScript: The KMnO4-Oxalic Acid Reaction That Speeds Itself Up",
+      "url": "https://dev.to/surendrasinghkamboj/autocatalysis-in-javascript-the-kmno4-oxalic-acid-reaction-that-speeds-itself-up-12cb",
+      "summary": "Add oxalic acid to acidified potassium permanganate and the purple colour barely fades for the first minute — then suddenly clears fast. That's autocatalysis: the reaction makes its own catalyst as it runs. 2MnO4- + 5H2C",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:39:46.000Z",
+      "contentType": "article",
+      "tags": [
+        "chemistry",
+        "javascript",
+        "webdev"
+      ],
+      "score": 43
+    },
+    {
+      "slug": "we-have-protobuf-at-home",
+      "title": "We have protobuf at home",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T21:15:44.000Z",
+      "contentType": "article",
+      "tags": [
+        "c",
+        "programming"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-idea-was-so-cool-i-just-had-to-try-it",
+      "title": "The idea was so cool, I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T14:13:15.000Z",
+      "contentType": "article",
+      "tags": [
+        "design",
+        "historical"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19",
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T15:41:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "how-i-made-a-custom-game-engine-and-released-my-first-indie-game",
+      "title": "How I made a custom game engine and released my first indie game",
+      "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+      "summary": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-20T23:53:22.000Z",
+      "contentType": "article",
+      "tags": [
+        "video",
+        "games",
+        "graphics"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "google-ads-scraper-find-a-competitors-longest-running-search-ads-python",
+      "title": "Google Ads scraper: find a competitor's longest-running search ads (Python or Node)",
+      "url": "https://dev.to/hmm_bigman/google-ads-scraper-find-a-competitors-longest-running-search-ads-python-or-node-3h0a",
+      "summary": "An ad that has run for years is usually one that works: few advertisers keep paying for clicks that don't convert. Google publishes every advertiser's ads in its Ads Transparency Center, with the first and last day each ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:42:29.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "javascript",
+        "marketing"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "dissolution-heat-in-javascript-why-10g-of-nh4no3-cools-water-but-cacl2",
+      "title": "Dissolution Heat in JavaScript: Why 10g of NH4NO3 Cools Water but CaCl2 Heats It",
+      "url": "https://dev.to/surendrasinghkamboj/dissolution-heat-in-javascript-why-10g-of-nh4no3-cools-water-but-cacl2-heats-it-4o3d",
+      "summary": "Drop ammonium nitrate into water and the beaker gets noticeably cold; drop calcium chloride in and it gets warm. Same action, opposite thermal result, and the reason is the sign of the enthalpy of solution. NH4NO3(s) -> ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:42:15.000Z",
+      "contentType": "article",
+      "tags": [
+        "chemistry",
+        "javascript",
+        "webdev"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "vsepr-theory-in-javascript-why-nh3-is-107-degrees-not-1095",
+      "title": "VSEPR Theory in JavaScript: Why NH3 Is 107 Degrees, Not 109.5",
+      "url": "https://dev.to/surendrasinghkamboj/vsepr-theory-in-javascript-why-nh3-is-107-degrees-not-1095-48gg",
+      "summary": "Methane and ammonia both have four electron domains at the central atom, yet CH4 is 109.5 degrees and NH3 is only 107. VSEPR theory explains the gap with one rule: lone pairs repel more than bonding pairs. const shapes =",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:41:26.000Z",
+      "contentType": "article",
+      "tags": [
+        "chemistry",
+        "javascript",
+        "webdev"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "마작-슬라이드-패를-밀어-짝을-맞추는-마작-슬라이드가-태어나다-1일차-20261221",
+      "title": "[마작 슬라이드] 패를 밀어 짝을 맞추는 마작 슬라이드가 태어나다 1일차 2026.12.21",
+      "url": "https://velog.io/@ryana/%EB%A7%88%EC%9E%91-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%ED%8C%A8%EB%A5%BC-%EB%B0%80%EC%96%B4-%EC%A7%9D%EC%9D%84-%EB%A7%9E%EC%B6%94%EB%8A%94-%EB%A7%88%EC%9E%91-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C%EA%B0%80-%ED%83%9C%EC%96%B4%EB%82%98%EB%8B%A4-1%EC%9D%BC%EC%B0%A8-2026.12.21",
+      "summary": "[마작 슬라이드] 패를 밀어 짝을 맞추는 마작 슬라이드가 태어나다 1일차 2026.12.21 📊 진척률 플레이 85%, 화면 100%, 앱 57%, 출시 준비 0% 게임은 끝까지 돌아간다. 남은 건 폰 테스트와 스토어 준비다. 52.8%(53점 중 28점) 🖼️ 화면 변화 남색 판 → 나무 판: 어두운 남색이 눈이 아파서 따뜻한 나무 배경 + 초록 판으로 바꿨다. 작은 패 → 큰 패: 패",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:51:06.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "spring-boot-테스트-전략-2편-junit-5-assertj-mockito-각-라이브러리는-무슨-일을-할까",
+      "title": "🧪 Spring Boot 테스트 전략 2편: JUnit 5 · AssertJ · Mockito, 각 라이브러리는 무슨 일을 할까?",
+      "url": "https://velog.io/@oxstone7/Spring-Boot-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-2%ED%8E%B8-JUnit-5-AssertJ-Mockito-%EA%B0%81-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EB%8A%94-%EB%AC%B4%EC%8A%A8-%EC%9D%BC%EC%9D%84-%ED%95%A0%EA%B9%8C",
+      "summary": "spring-boot-starter-test에는 여러 도구가 함께 들어 있어 처음엔 무엇이 JUnit이고 무엇이 Mockito인지 헷갈리기 쉽다. JUnit 5는 실행 엔진, AssertJ는 결과 검증, Mockito는 가짜 대역이라는 각자의 역할만 분리해서 보면 테스트 코드가 훨씬 단순해진다. 이 글에서는 세 라이브러리의 역할과 맞물리는 순서를 정리한다. 🧭 목차 1️⃣ JUnit 5: ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:49:43.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "코딩테스트-프로그래머스-124-나라의-숫자-3진법과-나머지를-활용한-진법-변환",
+      "title": "[코딩테스트] 프로그래머스 124 나라의 숫자 - 3진법과 나머지를 활용한 진법 변환",
+      "url": "https://velog.io/@sang5517/%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-124-%EB%82%98%EB%9D%BC%EC%9D%98-%EC%88%AB%EC%9E%90-3%EC%A7%84%EB%B2%95%EA%B3%BC-%EB%82%98%EB%A8%B8%EC%A7%80%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98",
+      "summary": "1. 문제 소개 오늘 풀어본 문제는 프로그래머스의 124 나라의 숫자 문제다. 문제에서 가장 중요한 조건은 다음과 같다. 124 나라에서는 일반적인 10진법을 사용하지 않고, 오직 세 가지 숫자만 사용한다. 1 2 4 예를 들어 일반적인 10진수를 124 나라의 숫자로 변환하면 다음과 같다. 10진법 124 나라 1 1 2 2 3 4 4 11 5 12 6 14 7 21 8 22 9 24 10",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:47:27.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "claude-code-스킬로-옮긴-개발-프로세스-티켓-하나로-기획-검토부터-코드리뷰까지",
+      "title": "Claude Code 스킬로 옮긴 개발 프로세스: 티켓 하나로 기획 검토부터 코드리뷰까지",
+      "url": "https://velog.io/@parkjisu6239/Claude-Code-%EC%8A%A4%ED%82%AC%EB%A1%9C-%EC%98%AE%EA%B8%B4-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%8B%B0%EC%BC%93-%ED%95%98%EB%82%98%EB%A1%9C-%EA%B8%B0%ED%9A%8D-%EA%B2%80%ED%86%A0%EB%B6%80%ED%84%B0-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EA%B9%8C%EC%A7%80",
+      "summary": "반년쯤 프런트엔드 개발 과정을 Claude Code 스킬 네 개로 옮겨 써 왔습니다. 티켓 링크 하나를 주면 기획 검토, 구현, 교차 리뷰, 화면 확인, 마무리 보고가 정해진 순서로 진행됩니다. 스킬에 규칙을 써 넣은 방식과, 같은 지적을 두 번 하지 않으려고 규칙을 늘려 간 과정을 정리합니다. 항목 내용 기간 약 6개월, 지금도 쓰는 중 내 역할 흐름 설계, 스킬 작성·수정, 실제 업무에 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-21T00:46:56.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "코드를-짜기-전에-설계의-버그를-잡아-주는-언어-tla",
+      "title": "코드를 짜기 전에 설계의 버그를 잡아 주는 언어 TLA+",
+      "url": "https://daleseo.com/tla-plus/",
+      "summary": "시스템의 설계를 수학으로 적고 가능한 실행 순서를 전부 뒤져 버그를 찾아 주는 TLA+를 소개합니다. AI 시대에 다시 주목받는 이유를 짚고, 선착순 쿠폰 예제로 경쟁 조건을 찾아 고치는 과정을 따라 해 봅니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    }
+  ]
+}
