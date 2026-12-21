@@ -13,7 +13,8 @@ import { GetStaticProps, NextPage } from "next";
 import { CONFIG } from "@root/site.config";
 import { BaseLayout } from "@widgets/layouts";
 import { BlogSideNav, ProfileCard } from "@widgets/nav";
-import { ArchivingShowcase } from "@features/blog/post-list";
+// TODO: 아카이빙 재노출 시 복구
+// import { ArchivingShowcase } from "@features/blog/post-list";
 import { readLatestNewsArchive } from "@entities/news/lib/news-archive";
 import type { NewsItem } from "@entities/news";
 import {
@@ -61,7 +62,8 @@ const HomePage: NextPage<HomePageProps> = ({ dehydratedState, news }) => {
                 {news && (
                     <NewsPreviewSection date={news.date} items={news.items} />
                 )}
-                <ArchivingShowcase />
+                {/* TODO: 아카이빙 재노출 시 복구 */}
+                {/* <ArchivingShowcase /> */}
             </BaseLayout>
         </HydrationBoundary>
     );

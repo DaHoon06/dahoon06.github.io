@@ -1,5 +1,5 @@
 import {
-    Archive,
+    // Archive, // TODO: 아카이빙 재노출 시 복구
     Home,
     Newspaper,
     User,
@@ -26,12 +26,13 @@ export type NavItemType = {
  */
 export const NAV_ITEMS: NavItemType[] = [
     { key: "home", label: "홈", href: ROUTES.HOME, icon: Home, exact: true },
-    {
-        key: "archiving",
-        label: "아카이빙",
-        href: ROUTES.ARCHIVING,
-        icon: Archive,
-    },
+    // TODO: 아카이빙 재노출 시 복구
+    // {
+    //     key: "archiving",
+    //     label: "아카이빙",
+    //     href: ROUTES.ARCHIVING,
+    //     icon: Archive,
+    // },
     {
         key: "news",
         label: "뉴스",
