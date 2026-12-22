@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-22",
+  "collectedAt": "2026-12-22T02:57:55.425Z",
+  "items": [
+    {
+      "slug": "opus-56-cant-write-a-tokenizer",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "Hacker News 토론 311개 · 954 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "contentType": "discussion",
+      "engagement": 954,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "opus-56-and-sonnet-56",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "Hacker News 토론 1179개 · 1017 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "contentType": "discussion",
+      "engagement": 1017,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "dont-cancel-your-subscriptions-open-source-your-traces",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "summary": "Hacker News 토론 147개 · 690 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T20:45:25.000Z",
+      "contentType": "discussion",
+      "engagement": 690,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "Hacker News 토론 53개 · 490 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "contentType": "discussion",
+      "engagement": 490,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "affaan-mecc-javascript",
+      "title": "affaan-m/ECC (JavaScript)",
+      "url": "https://github.com/affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:57:53.420Z",
+      "contentType": "repo",
+      "engagement": 326365,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "debpalashvoicestudio-python",
+      "title": "debpalash/VoiceStudio (Python)",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:57:53.419Z",
+      "contentType": "repo",
+      "engagement": 133292,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "hkudsvibe-trading-python",
+      "title": "HKUDS/Vibe-Trading (Python)",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:57:53.419Z",
+      "contentType": "repo",
+      "engagement": 41787,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "googlegnm-python",
+      "title": "google/GNM (Python)",
+      "url": "https://github.com/google/GNM",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:57:53.418Z",
+      "contentType": "repo",
+      "engagement": 6885,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "clef-2-qwen4-기반으로-추론-성능을-강화한-cloudflare의-오픈소스-의사결정-모델",
+      "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+      "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Cloudflare가 기존 Clef의 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체하고 모델 가중치와 추론 코드를 공개 텍스트, JSON, 이미지, 동영상을 입력받아 별도의 Transformer가 모든 질문과 선택지를 한꺼번에 평가하는 구조 자유 형식의 텍스트 생성이나 응답 파싱 없이 선택지별 확률, 신뢰도, 등급별 예상 점수 등을 반환 에이전트의 도구 호출 판단, A",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-22T00:40:02.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "a16z의-2027년-빅-아이디어-46가지",
+      "title": "a16z의 2027년 빅 아이디어 46가지",
+      "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어로 정리 AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을 만들고 실측 결과를 다음 설계에 반영하는 제조 현장의 속도가 중요해짐 기업용 AI는 실패한 작업을 회귀 테스트로 남기고 성공한 방법을 재사용하며 일할수록 개선되는 제품으로 진화 연구개발에서는 실험 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-22T01:50:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "2027년-데이터-엔지니어링-전망-ai-에이전트가-데이터를-읽고-직접-행동하는-시대",
+      "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+      "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "AI 에이전트가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조로 바뀔 것 고객의 구매 의도를 파악하려면 주문과 상담이 각각 몇 건이었는지에 더해 어떤 순서로 일어났는지까지 보존해야 함 매출 하락의 원인을 찾는 에이전트 하나가 몇 분 만에 SQL 수백 건을 실행할 수 있어, 데이터 웨어하우스에도 에",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-22T01:40:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "스콧-갤러웨이의-2027년-전망-ai-쇼핑-에이전트는-과대평가됐고-이미-지은-데이터센터가-가장-귀하다",
+      "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+      "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용 AI 쇼핑 에이전트는 식료품과 여행처럼 가격 비교가 중요한 분야부터 자리 잡겠지만, 당장 소비 습관 전반을 바꾸기엔 이르다고 봄 우버는 여러 업체의",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-22T01:30:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T00:26:47.000Z",
+      "contentType": "article",
+      "tags": [
+        "css"
+      ],
+      "score": 45
+    },
+    {
+      "slug": "페이퍼-제로-3-팩스로-온-서류도-종이-없이-받는-순간부터-화면에서-처리까지",
+      "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+      "url": "https://toss.tech/article/paper-zero-3",
+      "summary": "사람이 팩스함을 열어 서류를 찾던 일을, 팩스가 도착하는 순간 업무 시스템에 등록되도록 바꾸기",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-21T08:48:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "사람-손을-덜-타는-데이터-파이프라인",
+      "title": "사람 손을 덜 타는 데이터 파이프라인",
+      "url": "https://toss.tech/article/dw-pipeline-automation",
+      "summary": "원천이 바뀌고 클러스터가 늘어도 Source yml, Sensor, Airflow 설정을 사람 손 없이 맞춰 두기까지",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-21T08:08:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "building-a-data-monitoring-system-where-anyone-can-create-monitors",
+      "title": "Building a Data Monitoring System Where Anyone Can Create Monitors",
+      "url": "https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-22T01:52:09.000Z",
+      "contentType": "article",
+      "tags": [
+        "english",
+        "data"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "lockfree-programming-a-mental-model-2023",
+      "title": "Lockfree Programming: A Mental Model (2023)",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T21:50:17.000Z",
+      "contentType": "article",
+      "tags": [
+        "compsci",
+        "performance"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "the-death-of-flash",
+      "title": "The Death of Flash",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T23:11:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "web"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "openwrt-25127-service-release",
+      "title": "OpenWrt 25.12.7 - Service Release",
+      "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-21T18:36:17.000Z",
+      "contentType": "article",
+      "tags": [
+        "linux",
+        "networking",
+        "release"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "i-audited-18-b2b-saas-websites-across-chatgpt-perplexity-gemini-270",
+      "title": "I Audited 18 B2B SaaS Websites Across ChatGPT, Perplexity & Gemini (270 Live Answers) — Here's Why Even Great Products Score 41/100",
+      "url": "https://dev.to/citemint_hq/i-audited-18-b2b-saas-websites-across-chatgpt-perplexity-gemini-270-live-answers-heres-why-1oca",
+      "summary": "Traditional SEO dashboards still track blue links on Google, but B2B SaaS buyers increasingly start with unbranded AI queries like \"best open-source Calendly alternative\" or \"best lightweight CRM for solo founders\". To m",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:55:13.000Z",
+      "contentType": "article",
+      "tags": [
+        "saas",
+        "seo",
+        "ai"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "filesystem-vs-database-for-agent-memory",
+      "title": "Filesystem vs Database for Agent Memory",
+      "url": "https://dev.to/lobuteam/filesystem-vs-database-for-agent-memory-1le2",
+      "summary": "People often ask the wrong question: Should agent memory live in the filesystem or in a database? My background is in data systems, so I think about this the same way I think about analytics infrastructure. A company doe",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:54:48.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "memory",
+        "agents"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "system-design-for-physical-ai-a-passing-ship-alarm-in-ten-seconds-at-a",
+      "title": "System design for physical AI: a passing ship alarm in ten seconds at a river port",
+      "url": "https://dev.to/umar_bilal_fd6e1f54398cec/system-design-for-physical-ai-a-passing-ship-alarm-in-ten-seconds-at-a-river-port-1c5",
+      "summary": "This is a build log from CodeNinja Atoms, an open series of physical AI system designs. The full paper, object model and figures are at codeatoms.ai/passing-vessel-safety-us. A public river port in the United States runs",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:54:26.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware",
+        "iot",
+        "robotics"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive",
+      "title": "My 126 KiB NumPy crop kept a 3,048,192-byte array alive",
+      "url": "https://dev.to/sequence_team_35ae4eeb733/my-126-kib-numpy-crop-kept-a-3048192-byte-array-alive-2gm",
+      "summary": "I wanted to cache a thin strip from the top of a game background. The strip passed two tests. Its pixels matched the source, and its rows were contiguous. It still kept the entire background in memory. The input is a 1,3",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T02:54:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "numpy",
+        "testing"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "announcing-typescript-71",
+      "title": "Announcing TypeScript 7.1",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "summary": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler and type-checker (t",
+      "sourceId": "typescript-blog",
+      "sourceName": "TypeScript Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-17T21:19:39.000Z",
+      "contentType": "article",
+      "tags": [
+        "TypeScript"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "누구나-만들-수-있는-데이터-모니터링-시스템-구축기",
+      "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
+      "url": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-21T02:34:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "data"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "claude-blocks-research-openai-experimental-models-building-hardware-in",
+      "title": "Claude blocks research 🛑, OpenAI experimental models 🤖, building hardware in Shenzhen 🛠️",
+      "url": "https://tldr.tech/tech/2026-12-21",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
