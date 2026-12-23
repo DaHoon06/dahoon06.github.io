@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-23",
+  "collectedAt": "2026-12-23T01:54:13.216Z",
+  "items": [
+    {
+      "slug": "starship-caught",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summary": "Hacker News 토론 568개 · 1014 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "contentType": "discussion",
+      "engagement": 1014,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Hacker News 토론 261개 · 1300 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "contentType": "discussion",
+      "engagement": 1300,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "openrouter-introduces-verified-zdr",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "summary": "Hacker News 토론 155개 · 339 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "contentType": "discussion",
+      "engagement": 339,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "the-blood-programming-language",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "summary": "Hacker News 토론 163개 · 322 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "contentType": "discussion",
+      "engagement": 322,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "googleskills-python",
+      "title": "google/skills (Python)",
+      "url": "https://github.com/google/skills",
+      "summary": "Agent Skills for Google products and technologies",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:54:11.187Z",
+      "contentType": "repo",
+      "engagement": 26757,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "alibabaopen-code-review-go",
+      "title": "alibaba/open-code-review (Go)",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:54:11.189Z",
+      "contentType": "repo",
+      "engagement": 60021,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "openhackaiopenhack-typescript",
+      "title": "openhackai/OpenHack (TypeScript)",
+      "url": "https://github.com/openhackai/OpenHack",
+      "summary": "The #1 Open Source Pentest Harness",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:54:11.190Z",
+      "contentType": "repo",
+      "engagement": 5045,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "nvidianoca-python",
+      "title": "NVIDIA/NOCA (Python)",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:54:11.184Z",
+      "contentType": "repo",
+      "engagement": 8905,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "vercel-tui-typescript-터미널-앱을-nodejs-없이-실행할-수-있는-단일-파일로-빌드",
+      "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+      "url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Vercel Labs가 만든 터미널 UI 라이브러리로, 개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일할 수 있음 공식 벤치마크에서 첫 프레임까지 걸린 시간은 네이티브 1.7ms, Node.js 24는 94ms였음 이때 최대 상주 메모리는 네이티브 빌드 3.6MB, Node.js 24는 101MB view 함수가 현재 상태로 전체 화면을 그리면 이전",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-23T00:30:02.000Z",
+      "contentType": "article",
+      "score": 55
+    },
+    {
+      "slug": "웹-콘텐츠에-liquid-glass-효과를-적용하는-apple의-비공개-css-속성",
+      "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
+      "url": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "WebKit에서 iOS 26의 Liquid Glass 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 -apple-visual-effect가 발견됨 일반 웹에서는 작동하지 않으며, 앱 내 WKWebView에서도 WKPreferences의 비공개 설정인 useSystemAppearance를 켜야 함 이 설정을 켜자 웹뷰의 툴바에 Liquid Glass 효과가 나타났지만, 비공",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-23T00:10:36.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "뉴욕-주지사-웹-크롤러-운영자의-신원-공개를-의무화하는-법안에-거부권-행사",
+      "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+      "url": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 Stealth Crawler Protection Act에 거부권을 행사함 전자프런티어재단(EFF)과 시민권 단체 17곳은 이 법안이 보호하려는 독립 언론의 취재를 오히려 위축시킬 수 있다며 거부권 행사를 요청했음 AI 기업뿐 아니라 기자, 연구자, 사이버 보안 전문가, EFF 같",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-23T01:31:26.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "성과는-그대로인데-보람이-사라졌다면-번아웃이-아니라-러스트아웃일-수도",
+      "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+      "url": "https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 러스트아웃(rustout)임 번아웃은 과도한 압박 속에서 회복할 시간이 부족할 때, 러스트아웃은 지적 자극과 도전이 오랫동안 부족할 때 나타날 수 있음 연구에 참여한 교육자 중에는 행정 업무가 늘면서 정작 자신이 좋아하고 잘하는 일을 할 기회가 줄었다는 이들이 있었음 믿고 맡길 수 있는 직원일수록 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-23T01:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "커뮤니케이션-추상화와-구체적으로-말하기",
+      "title": "커뮤니케이션 추상화와 구체적으로 말하기",
+      "url": "https://jbee.io/articles/leadership/커뮤니케이션 추상화와 구체적으로 말하기",
+      "summary": "\"구체적으로 추상화하라는 거야? 뭔 소리야?\"라고 생각했다면 이 글을 꼭 읽어보길 바란다. 언뜻 보면 이 두 가지는 양립할 수 없는 것처럼 보인다. 추상화는 덜어내는 일이고, 구체적으로 말하는 것은 채우는 일 같기 때문이다. 하지만 둘은 서로 다른 질문에 대한 답이다.",
+      "sourceId": "blog-jbee",
+      "sourceName": "JBEE",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-23T18:00:00.000Z",
+      "contentType": "article",
+      "score": 44
+    },
+    {
+      "slug": "페이퍼-제로-4-스캐너에-올리면-끝-버튼-한-번으로-ocr까지",
+      "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+      "url": "https://toss.tech/article/paper-zero-4",
+      "summary": "스캔한 서류를 사람이 찾아 업무 시스템에 올리던 일을, 시작 버튼 한 번이면 OCR 접수까지 이어지게 바꿨어요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-22T06:52:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "the-rising-cost-of-securing-hyper",
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T18:05:54.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "rust"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "spritely-goblins-v0190-end-to-end-encrypted-relays",
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T21:30:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "networking"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "farewell-etaoin-shrdlu-the-last-day-of-hot-metal-typesetting-at-the-nyt",
+      "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+      "url": "https://vimeo.com/127605643",
+      "summary": "This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T17:46:14.000Z",
+      "contentType": "article",
+      "tags": [
+        "historical"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "dirigo-a-fast-and-small-clojure-http-request-router-engine",
+      "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+      "url": "https://www.alexvear.com/blog/dirigo/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-22T14:33:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "clojure"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "strong-opinions-weakly-held",
+      "title": "Strong opinions, weakly held",
+      "url": "https://jbee.io/articles/leadership/Strong opinions, weakly held",
+      "summary": "의견이 강하다는 것은 근거에 기반한 결론을 내린 것을 말한다. 토론에서 \"둘 다 장단점이 있죠\"라는 말은 틀리지 않지만 아무것도 결정하지 못한다. 누군가 먼저 \"나는 A가 낫다고 본다\"고 말해야 반박할 대상이 생기고, 반박을 거쳐야 결론이 나아진다.",
+      "sourceId": "blog-jbee",
+      "sourceName": "JBEE",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "contentType": "article",
+      "score": 40
+    },
+    {
+      "slug": "bun-15-compiles-javascript-to-machine-code",
+      "title": "Bun 1.5 compiles JavaScript to machine code",
+      "url": "https://javascriptweekly.com/issues/816",
+      "summary": "#​816 — December 22, 2026 Read on the Web 🎄 Welcome to the final JSW of 2026. There are a few big news items, but then we're diving into a look back at how the year shaped up for JavaScript and the links you clicked mos",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "whats-important-newsletter-24",
+      "title": "What’s !important Newsletter #24",
+      "url": "https://css-tricks.com/newsletter/whats-important-24/",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s",
+      "sourceId": "css-tricks",
+      "sourceName": "CSS-Tricks",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-22T15:29:10.000Z",
+      "contentType": "article",
+      "score": 38
+    },
+    {
+      "slug": "designing-ai-recommendations-users-can-own",
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioner",
+      "sourceId": "smashing-magazine",
+      "sourceName": "Smashing Magazine",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "contentType": "article",
+      "score": 37
+    },
+    {
+      "slug": "rattlehub-apt-install-an-unofficial-package-registry-for-the-rattle",
+      "title": "RattleHub apt install — an unofficial package registry for the Rattle language",
+      "url": "https://dev.to/its2pawan/rattlehub-apt-install-an-unofficial-package-registry-for-the-rattle-language-1591",
+      "summary": "I'm Pawan Kumar (Its2Pawan), a backend and plugin engineer from Delhi, India. I build Discord music bots (Noor), Minecraft Paper and Lavalink plugins — and, when a tool I want does not exist yet, I tend to build that too",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:53:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "opensource",
+        "programming",
+        "devtools"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "copying-stack-traces-compiler-errors-and-terminal-output-from-remote",
+      "title": "Copying Stack Traces, Compiler Errors, and Terminal Output From Remote Sessions and Screen Shares",
+      "url": "https://dev.to/copyscreentext/copying-stack-traces-compiler-errors-and-terminal-output-from-remote-sessions-and-screen-shares-1410",
+      "summary": "If you can see it, you can copy it. Every developer has a folder of screenshots they never wanted to take. A stack trace from a customer's VNC session. A compiler error shown during a Zoom pairing call. A terminal in a r",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:52:49.000Z",
+      "contentType": "article",
+      "tags": [
+        "devtools",
+        "macos",
+        "windows"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "what-does-a-resource-finder-cost-a-small-ems-agency",
+      "title": "What does a resource finder cost a small EMS agency?",
+      "url": "https://dev.to/rj_archerion/what-does-a-resource-finder-cost-a-small-ems-agency-379m",
+      "summary": "SlingSource, the resource finder I built for fire and EMS departments, costs $0 on the Free plan, $39 a month on the Rural plan for 1 to 5 units, and $79.99 a month on the Department plan for 6 to 15 units. Each block of",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:52:34.000Z",
+      "contentType": "article",
+      "tags": [
+        "saas",
+        "startup",
+        "tools"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "i-published-retryforge-and-env-schema-kit-on-pypi-smart-retry-and-typed",
+      "title": "I published retryforge and env-schema-kit on PyPI — smart retry and typed .env validation",
+      "url": "https://dev.to/its2pawan/i-published-retryforge-and-env-schema-kit-on-pypi-smart-retry-and-typed-env-validation-4l55",
+      "summary": "Hi, I'm Pawan Kumar (Its2Pawan), a backend and plugin engineer from Delhi, India. I spend a lot of time building Discord bots, Minecraft plugins, and small tools that I wish had existed when I started a project. This wee",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T01:52:12.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "opensource",
+        "programming"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "opus-56-spacex-double-catch-the-software-singularity",
+      "title": "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈",
+      "url": "https://tldr.tech/tech/2026-12-22",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
