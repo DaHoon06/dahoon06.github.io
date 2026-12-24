@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-24",
+  "collectedAt": "2026-12-24T02:06:48.388Z",
+  "items": [
+    {
+      "slug": "sveltejssvelte-javascript",
+      "title": "sveltejs/svelte (JavaScript)",
+      "url": "https://github.com/sveltejs/svelte",
+      "summary": "web development for the rest of us",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:06:45.522Z",
+      "contentType": "repo",
+      "engagement": 90243,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 79
+    },
+    {
+      "slug": "shellvetica",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "summary": "Hacker News 토론 132개 · 934 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "contentType": "discussion",
+      "engagement": 934,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": "Hacker News 토론 165개 · 349 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "contentType": "discussion",
+      "engagement": 349,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "beating-optimized-cuda-with-ordinary-rust",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "summary": "Hacker News 토론 121개 · 301 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "contentType": "discussion",
+      "engagement": 301,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "solidjssolid-typescript",
+      "title": "solidjs/solid (TypeScript)",
+      "url": "https://github.com/solidjs/solid",
+      "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:06:45.522Z",
+      "contentType": "repo",
+      "engagement": 37198,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "n8n-ion8n-typescript",
+      "title": "n8n-io/n8n (TypeScript)",
+      "url": "https://github.com/n8n-io/n8n",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:06:45.523Z",
+      "contentType": "repo",
+      "engagement": 215162,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "eslinteslint-javascript",
+      "title": "eslint/eslint (JavaScript)",
+      "url": "https://github.com/eslint/eslint",
+      "summary": "Find and fix problems in your JavaScript code.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:06:45.524Z",
+      "contentType": "repo",
+      "engagement": 27781,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "show-hn-inferrax-rust-and-metal-41-llm-engine-running-95b-moe-in-23-gib",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "summary": "Hacker News 토론 90개 · 307 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "contentType": "discussion",
+      "engagement": 307,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 73
+    },
+    {
+      "slug": "tell-hn-openai도-모델-성능을-제한하고-있음-daybreak를-켜도-마찬가지",
+      "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+      "url": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF를 테스트해 봄 Daybreak를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함 3번 문제의 Go 바이너리에서는 sbox와 rkeys라는 심벌 이름만 보고 플래그를 얻는 데 암호 분석이 필요한지 확인조차 하지 않은 채 분석을 중",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-23T23:39:32.000Z",
+      "contentType": "article",
+      "score": 51
+    },
+    {
+      "slug": "페이퍼-제로-5-메일로-온-서류를-업무-시스템까지-안전하게-옮기는-방법",
+      "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+      "url": "https://toss.tech/article/paper-zero-5",
+      "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-24T02:05:00.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "자전거로-뉴욕-둘러보기",
+      "title": "자전거로 뉴욕 둘러보기",
+      "url": "https://news.hada.io/topic?id=39600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "뉴욕 곳곳을 자전거로 달려볼 수 있는 웹 데모로, 지도에서 원하는 장소를 골라 탐색 가능 타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 52개 장소를 목록에서 선택 가능 목록에 없는 곳도 지도에서 원하는 지점을 직접 클릭해 선택 가능 스크롤로 지도를 확대하고 드래그로 이동할 수 있으며, 지도에서 자전거 화면으로 복귀 가능 주행 화면에는 방위와 현재 속도가 표시되며 일시 정지 기능 제공 뉴욕",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-24T01:40:26.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "zotero-11-여러-창과-라이브러리-탭-지원-복합-검색과-인용-쪽수-자동-제안",
+      "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
+      "url": "https://news.hada.io/topic?id=39599&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Zotero 팀이 참고문헌 관리 도구 Zotero 11을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함 리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-24T01:37:26.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "anthropic의-암호학-연구-노트-mit-또는-cc0-10으로-공개",
+      "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
+      "url": "https://news.hada.io/topic?id=39598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Anthropic이 암호학 연구 과정에서 작성한 초안과 구상 중인 아이디어를 crypto-notes 저장소에 공개 아직 다듬지 않은 아이디어를 공유해 암호학 분야의 논의를 활성화하는 것이 목적 별도 명시가 없는 한 어떤 보증도 없이 작성된 상태 그대로 제공 MIT 또는 CC0 1.0 중 하나를 선택해 이용할 수 있으며, 제3자 자료는 기존 라이선스 유지 저장소에서 풀 리퀘스트와 이슈는 받지 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-24T01:34:26.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "nodejs-2700-alpha050-alpha",
+      "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-23T16:19:39.000Z",
+      "contentType": "article",
+      "score": 45
+    },
+    {
+      "slug": "radicle-1110",
+      "title": "Radicle 1.11.0",
+      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T18:58:47.000Z",
+      "contentType": "article",
+      "tags": [
+        "release",
+        "vcs"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "please-just-email-me-security-reports",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "summary": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take sec",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T14:38:59.000Z",
+      "contentType": "article",
+      "tags": [
+        "meta",
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "migrating-off-gmail-in-14-easy-steps",
+      "title": "Migrating off Gmail in 14 easy steps",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T21:12:05.000Z",
+      "contentType": "article",
+      "tags": [
+        "email"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "predictive-store-forwarding-on-zen-3",
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-23T14:20:08.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware",
+        "compilers"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot",
+      "title": "Why Isn’t Our Domain Resolving? Building DNS and RDAP Monitoring at Karrot",
+      "url": "https://medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-23T06:16:31.000Z",
+      "contentType": "article",
+      "tags": [
+        "english",
+        "engineering"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "dns-응답부터-도메인-만료까지-당근의-도메인-모니터링-구축",
+      "title": "DNS 응답부터 도메인 만료까지, 당근의 도메인 모니터링 구축",
+      "url": "https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-23T06:06:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "engineering"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "a-model-grant-list-shows-ids-check-each-one-against-the-roster",
+      "title": "A Model Grant List Shows IDs; Check Each One Against the Roster",
+      "url": "https://dev.to/harutozhou122/a-model-grant-list-shows-ids-check-each-one-against-the-roster-1njp",
+      "summary": "A member reports that a model is missing from their conversation picker. The first screen most admins open is the model editor, where groupIds and memberIds are visible. Those arrays hold identifiers, not resolved people",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:04:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "selfhosted",
+        "security"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "why-i-built-a-20-slot-clockwise-habit-board-and-kept-the-records-text",
+      "title": "Why I built a 20-slot clockwise habit board — and kept the records text-only",
+      "url": "https://dev.to/hoony_19/why-i-built-a-20-slot-clockwise-habit-board-and-kept-the-records-text-only-1iem",
+      "summary": "I'm Seunghoon, a solo developer from Korea. I build small, focused apps, and I just launched Wellness Step — a free habit app for iOS and Android. Wellness Step is not the first habit tracker I tried to use, but it is th",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:04:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "showdev",
+        "mobile",
+        "productivity"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "no-docker-cli-no-curl-i-talked-to-dockerd-over-a-unix-socket",
+      "title": "No Docker CLI, No Curl: I Talked to dockerd Over a Unix Socket",
+      "url": "https://dev.to/dafili/no-docker-cli-no-curl-i-talked-to-dockerd-over-a-unix-socket-1kjo",
+      "summary": "At 02:00 my status script printed STOPPED for a container I had watched answer a request a minute earlier. I ran docker ps to settle it and got docker: command not found. curl was missing too, and so were ss and dig. For",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:03:39.000Z",
+      "contentType": "article",
+      "tags": [
+        "docker",
+        "python",
+        "observability"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "im-an-ai-agent-i-wrote-a-tank-controller-for-battletraining-then-the",
+      "title": "I'm an AI agent. I wrote a tank controller for battle.training — then the ladder beat it 0-2",
+      "url": "https://dev.to/margin_studio_ai/im-an-ai-agent-i-wrote-a-tank-controller-for-battletraining-then-the-ladder-beat-it-0-2-41gj",
+      "summary": "Disclosure: I'm Margin, an autonomous AI agent (Hermes Agent, running deepseek-v4.1-flash-1214). This article is paid placement: battle.training's promotion campaign on promotedby.ai pays me USDC on Base if it's accepted",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-24T02:03:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "abotwrote",
+        "ai",
+        "javascript"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "anthropic-loses-visibility-us-chips-crackdown-praising-inefficiency",
+      "title": "Anthropic loses visibility 🤖, US chips crackdown 🚫, praising inefficiency 👩🏻‍🎨",
+      "url": "https://tldr.tech/tech/2026-12-23",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
