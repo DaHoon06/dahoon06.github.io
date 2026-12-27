@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-27",
+  "collectedAt": "2026-12-27T01:07:56.511Z",
+  "items": [
+    {
+      "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Hacker News 토론 322개 · 758 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "contentType": "discussion",
+      "engagement": 758,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "simpler-faster-alternative-to-nix",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "summary": "Hacker News 토론 163개 · 319 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T13:08:10.000Z",
+      "contentType": "discussion",
+      "engagement": 319,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "if-using-opus-56-check-your-projects-and-skills-with-a-different",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "Hacker News 토론 260개 · 516 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T15:33:02.000Z",
+      "contentType": "discussion",
+      "engagement": 516,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "metaastryx-typescript",
+      "title": "meta/astryx (TypeScript)",
+      "url": "https://github.com/meta/astryx",
+      "summary": "An open source design system that's fully customizable and agent ready",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:07:53.645Z",
+      "contentType": "repo",
+      "engagement": 37839,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "the-bitter-lesson-of-biology-compute-doesnt-always-win",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "summary": "Hacker News 토론 298개 · 254 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T14:51:39.000Z",
+      "contentType": "discussion",
+      "engagement": 254,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 69
+    },
+    {
+      "slug": "anthropicsclaude-code-action-typescript",
+      "title": "anthropics/claude-code-action (TypeScript)",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "summary": "",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:07:53.644Z",
+      "contentType": "repo",
+      "engagement": 11022,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 67
+    },
+    {
+      "slug": "thysraelhorizon-python",
+      "title": "Thysrael/Horizon (Python)",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:07:53.641Z",
+      "contentType": "repo",
+      "engagement": 19622,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "0x0funkyagent-sprite-forge-python",
+      "title": "0x0funky/agent-sprite-forge (Python)",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:07:53.641Z",
+      "contentType": "repo",
+      "engagement": 8048,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "nvidia-noca-터미널-하나에서-여러-가상-머신을-동시에-조작하는-ai-에이전트",
+      "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+      "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석할 수 있는 오픈소스 연구용 도구 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행하는 데모 공개 작업 계획(Planner), 실행(Executor), 결과 평가(A",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T00:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "molmo3-8b-사진에서-물체까지의-거리와-잡을-위치를-짚어-주는-비전-언어-모델",
+      "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+      "url": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능 자연어로 설명한 물체를 점, 픽셀 영역 또는 3차원 경계 상자로 표시 개발팀의 3D ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T00:10:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "hdlab-lightning-rtx-3060에서-30b-모델을-초당-90토큰으로-돌리는-추론-엔진",
+      "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+      "url": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB에 불과하며, 일반적인 PyTorch/vLLM 설치 환경(6~8GB) 대비 약 99% 작음 3",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T00:00:04.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "ask-hn-ai-시대에-어떻게-사업을-일궈-나갈-생각이신가요",
+      "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+      "url": "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "오늘 아침 HN 첫 화면에는 한 시대가 저물고 AI가 뭐든 만들지만 아무도 쓰지 않는 시대가 열렸다는 이야기가 많았음 이런 상황에서 1인 개발자에게는 어떤 돌파구가 있을지 궁금함",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-26T23:32:42.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "publishing-git-repos-with-a-static-site-generator",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T13:41:39.000Z",
+      "contentType": "article",
+      "tags": [
+        "vcs"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "glibc-cbrt-is-not-monotonic",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T15:02:29.000Z",
+      "contentType": "article",
+      "tags": [
+        "linux",
+        "math"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns",
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T19:56:57.000Z",
+      "contentType": "article",
+      "tags": [
+        "art"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "how-bart-works",
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-26T14:38:31.000Z",
+      "contentType": "article",
+      "tags": [
+        "go",
+        "performance"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "job-feed-data-quality-41-rows-zero-job-keys-16-url-candidates",
+      "title": "Job Feed Data Quality: 41 Rows, Zero Job Keys, 16 URL Candidates",
+      "url": "https://dev.to/0012303/job-feed-data-quality-41-rows-zero-job-keys-16-url-candidates-42c0",
+      "summary": "On March 19, 2026, our saved Indeed scraper export contained 41 rows and zero populated jobKey fields. URL parsing yielded 16 candidate IDs across 32 rows and none for nine. If you buy job-market data or build hiring ale",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:01:29.000Z",
+      "contentType": "article",
+      "tags": [
+        "webscraping",
+        "dataengineering",
+        "python"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "tencent-hy41-flash-price-cheap-per-token-but-figure-the-real-cost-of",
+      "title": "Tencent Hy4.1 Flash price: cheap per token, but figure the real cost of one task",
+      "url": "https://dev.to/programmer_arnab_96fb057e/tencent-hy41-flash-price-cheap-per-token-but-figure-the-real-cost-of-one-task-3jmd",
+      "summary": "Say you have a slide deck with a few hundred slides, a messy spreadsheet and about five dollars. On December 24, 2026, Tencent released an open-weight model that can read all of it in one request (OpenRouter model page).",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:00:46.000Z",
+      "contentType": "article",
+      "tags": [
+        "aipricing",
+        "llmcosts",
+        "openrouter"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "why-per-step-automation-billing-breaks-multi-agent-ai-budgets-47-tool",
+      "title": "Why Per-Step Automation Billing Breaks Multi-Agent AI Budgets (47-Tool Pricing & Token Benchmark)",
+      "url": "https://dev.to/oreldamari/why-per-step-automation-billing-breaks-multi-agent-ai-budgets-47-tool-pricing-token-benchmark-39mn",
+      "summary": "Disclosure: Some AI (AI-assisted) was used to help format tables and edit prose; all 47 tool pricing tiers, deterministic scoring code, and API token formulas were independently verified against official 2026 vendor sche",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:00:40.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "llm",
+        "automation"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "keep-a-changelog-for-the-instructions-you-give-your-ai-assistant",
+      "title": "Keep a Changelog for the Instructions You Give Your AI Assistant",
+      "url": "https://dev.to/nourva/keep-a-changelog-for-the-instructions-you-give-your-ai-assistant-91d",
+      "summary": "If you rely on an AI assistant for recurring work, the instructions you give it are a kind of configuration. Yet most of us edit them casually, lose the version that worked, and then wonder why last month's results were ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-27T01:00:25.000Z",
+      "contentType": "article",
+      "tags": [
+        "productivity",
+        "ai",
+        "workflow"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "웹-비디오에서-대사-앞의-침묵을-프레임-단위로-비교하기",
+      "title": "웹 비디오에서 대사 앞의 침묵을 프레임 단위로 비교하기",
+      "url": "https://velog.io/@musevideoaicom/video-dialogue-gap-frames",
+      "summary": "“왔어?”라는 대사 직전에 현관문이 닫힌다. 문이 닫히자마자 묻는 버전과 반 박자 기다렸다가 묻는 버전을 비교하려면 재생 바를 어디에 놓아야 할까? 초 대신 프레임 번호로 메모하기 24fps 고정 프레임 영상에서 문이 닫힌 순간을 48번 프레임(0부터 시작)이라고 하자. 대사가 54번에서 시작하면 간격은 6프레임, 즉 250ms다. 60번까지 늦추면 500ms다. const video = d",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T01:05:01.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "추천-알고리즘을-가리는-사람들",
+      "title": "추천 알고리즘을 가리는 사람들",
+      "url": "https://velog.io/@parkkh/%EC%B6%94%EC%B2%9C-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%84-%EA%B0%80%EB%A6%AC%EB%8A%94-%EC%82%AC%EB%9E%8C%EB%93%A4",
+      "summary": "원문: https://plainfeed.app/blog/hiding-recommendations 10월에 이 블로그 첫 에세이를 쓰면서, 영상 하나 보러 유튜브를 열었다가 알고리즘에 이끌려 이것저것 보느라 시간을 많이 썼다고 적었습니다. 그때는 제 습관 이야기라고 생각했어요. 그런데 그 뒤로 비슷한 이야기가 기사로 자꾸 눈에 띄었습니다. 이번 글은 그 기사들을 모은 기록이에요. 연구로 무엇을",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T01:02:15.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "트러블슈팅-n8n-notion-조회-3건-확인-mcp-running은-대기-상태였다",
+      "title": "[트러블슈팅] n8n Notion 조회 3건 확인, MCP Running은 대기 상태였다",
+      "url": "https://velog.io/@itexplorenote/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-n8n-Notion-%EC%A1%B0%ED%9A%8C-3%EA%B1%B4-%ED%99%95%EC%9D%B8-MCP-Running%EC%9D%80-%EB%8C%80%EA%B8%B0-%EC%83%81%ED%83%9C%EC%98%80%EB%8B%A4",
+      "summary": "TL;DR Notion API 조회는 성공했다. Database Page Get Many로 페이지 3건이 돌아왔다. MCP Server Trigger의 Running 1m 53s는 수신 대기 상태에 가깝다. 오류도, Claude 호출 성공도 아니다. Claude Desktop에서 실제로 Tool을 호출해 확인하는 단계는 그날 끝나지 않았다. Notion은 됐는데, Claude까지 이어지는지가",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T00:57:57.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "php-스터디-웹-서버와-get-요청-정리",
+      "title": "PHP 스터디 - 웹 서버와 GET 요청 정리",
+      "url": "https://velog.io/@mindgeometer/php-study-web-server-get",
+      "summary": "PHP 웹 스터디에서 실습한 내용을 정리한 글이다. 웹 서버가 무엇을 하는지, 브라우저가 보낸 GET 요청이 서버 안에서 어떻게 처리되는지를 작은 예제 코드로 따라가 본다. 웹 개발을 처음 접하는 사람도 읽을 수 있도록 도구 설명부터 시작한다. 스터디에 쓰는 도구 Docker: 가상환경 Docker는 프로그램을 컨테이너라는 격리된 상자 안에서 실행하게 해 주는 도구다. 컨테이너에는 프로그램과",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-27T00:57:49.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "rust-코드를-lean으로-옮겨-증명하는-검증-도구-aeneas",
+      "title": "Rust 코드를 Lean으로 옮겨 증명하는 검증 도구 Aeneas",
+      "url": "https://daleseo.com/aeneas/",
+      "summary": "Rust 컴파일러는 메모리 안전성까지만 지켜 줍니다. Rust 코드를 Lean으로 자동 변환해 오버플로와 패닉이 없다는 것까지 증명하게 해 주는 Aeneas를 송금 함수 예제로 직접 따라 해 봅니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    }
+  ]
+}
