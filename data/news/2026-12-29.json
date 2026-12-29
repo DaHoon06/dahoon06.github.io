@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-29",
+  "collectedAt": "2026-12-29T04:05:31.506Z",
+  "items": [
+    {
+      "slug": "claymation-with-threejs",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "summary": "Hacker News 토론 118개 · 699 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "contentType": "discussion",
+      "engagement": 699,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "what-will-enter-the-public-domain-in-2027",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "summary": "Hacker News 토론 111개 · 345 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T19:39:32.000Z",
+      "contentType": "discussion",
+      "engagement": 345,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "major-breach-of-ansibles-official-registry",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "summary": "Hacker News 토론 118개 · 485 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "contentType": "discussion",
+      "engagement": 485,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "time-to-declaude",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "summary": "Hacker News 토론 306개 · 1392 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "contentType": "discussion",
+      "engagement": 1392,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "nvidiawarp-python",
+      "title": "NVIDIA/warp (Python)",
+      "url": "https://github.com/NVIDIA/warp",
+      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:05:28.024Z",
+      "contentType": "repo",
+      "engagement": 8773,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "googleor-tools-c",
+      "title": "google/or-tools (C++)",
+      "url": "https://github.com/google/or-tools",
+      "summary": "Google's Operations Research tools:",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:05:28.025Z",
+      "contentType": "repo",
+      "engagement": 16630,
+      "tags": [
+        "github",
+        "C++"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "sergebulaevlinkedin-skills-python",
+      "title": "sergebulaev/linkedin-skills (Python)",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:05:28.026Z",
+      "contentType": "repo",
+      "engagement": 9047,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "lusor-ailusor-typescript",
+      "title": "lusor-ai/lusor (TypeScript)",
+      "url": "https://github.com/lusor-ai/lusor",
+      "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:05:28.025Z",
+      "contentType": "repo",
+      "engagement": 2731,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 59
+    },
+    {
+      "slug": "카카오클라우드-관리자-계정-탈취로-개인정보-유출-액세스-키-등-인증정보도-유출-정황",
+      "title": "카카오클라우드, 관리자 계정 탈취로 개인정보 유출 - 액세스 키 등 인증정보도 유출 정황",
+      "url": "https://news.hada.io/topic?id=39913&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 외부 공격에 의한 내부 시스템 무단 접근과 개인정보 유출이 발생 12월 24일 오후 8시 16분경 비정상적인 외부 접근을 통해 관리자 계정이 탈취된 정황을 확인 유출된 개인정보는 이메일 주소(ID), 사용자명, 비밀번호로, 일방향 암호화해 저장한 비밀번호 중 일부가 해독된 정황도 확인됨 클라우드 자원에 접근하는 데 사용하는 액세스 키(Access",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T02:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-logopure-ai로-생성한-로고-png를-svg-및-인쇄웹용-파일-묶음으로-변환하는-도구",
+      "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+      "url": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이나 이메일 입력 없이 바로 로고 이미지를 올려 변환 결과를 미리보고, 원본과 확대 비교해 볼 수 있습니다. 제주에서 혼자 앱과 웹 툴을 만들고 있는 제작자입니다. 로고를 맡기자니 비용이 꽤 들어 C",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T01:56:13.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "자금-부족으로-linux-man-pages의-유지보수가-중단됐다",
+      "title": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
+      "url": "https://news.hada.io/topic?id=39909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단하기로 함 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳에서 3곳으로 줄어 후원금 총액도 크게 감소 매년 계약 갱신에 수개월이 걸리는 데다 갱신 여부도 불확실한 상황 Google이 보안 개선 지원 프로그램에서 shadow를 제외하면서 관련 지원금도 끊긴 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T00:55:31.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "fframes-rust-코드로-애니메이션과-동영상을-만드는-오픈소스-프레임워크",
+      "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+      "url": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산해 자연스럽게 움직이는 영상으로 만들어 줌 SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음 실시간 미리보기에서 타임라인을 앞뒤로 이동하며 결",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T00:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "페이퍼-제로-6-서류를-읽고-옮겨-적는-ocr",
+      "title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+      "url": "https://toss.tech/article/paper-zero-6",
+      "summary": "담당자가 서류를 한 장씩 읽고 입력하던 값을 OCR이 미리 채워 주도록, 모델부터 운영 구조까지 직접 만든 과정을 소개해요.",
+      "sourceId": "toss-tech",
+      "sourceName": "토스 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-28T05:32:00.000Z",
+      "contentType": "article",
+      "score": 43
+    },
+    {
+      "slug": "why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T17:51:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "hardware",
+        "osdev"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "reflex-verifying-real-world-distributed-systems-in-rust-through",
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T00:19:08.000Z",
+      "contentType": "article",
+      "tags": [
+        "rust",
+        "distributed",
+        "formalmethods"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "using-merkle-trees-as-a-final-line-of-defense-and-a-challenge",
+      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T02:09:25.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "merkle-trees"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "글로벌-us-쿠폰-첫-오픈-준비기-부하-테스트로-정합성-문제를-찾기까지",
+      "title": "글로벌 US 쿠폰 첫 오픈 준비기, 부하 테스트로 정합성 문제를 찾기까지",
+      "url": "https://oliveyoung.tech/2026-12-29/global-coupon-load-test-consistency-1/",
+      "summary": "첫 미국 진출을 앞둔 글로벌 쿠폰 시스템에서 부하 테스트로 처리량의 한계를 찾고 성공 응답 뒤에 숨은 문제를 발견한 이야기",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "Back-end",
+        "Datadog"
+      ],
+      "score": 38
+    },
+    {
+      "slug": "insecure-rsa-keys-in-chinas-passport-issuing-certificates",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-28T11:08:43.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "graceful-degradation-when-reasoning-models-time-out-mid-workflow",
+      "title": "Graceful Degradation When Reasoning Models Time Out Mid-Workflow",
+      "url": "https://dev.to/zubair933/graceful-degradation-when-reasoning-models-time-out-mid-workflow-ehi",
+      "summary": "When Your Flagship Reasoning Model Hangs at Step 6 Frontier reasoning models deliver impressive planning and debugging quality—until an upstream provider spike causes a 45-second hang or 504 Gateway Timeout on step 6 of ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:00:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "agents",
+        "architecture",
+        "typescript"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "echonet-lite-eojepc-lookup-without-the-appendix-pdf",
+      "title": "ECHONET Lite EOJ/EPC lookup without the Appendix PDF",
+      "url": "https://dev.to/hiroshi_sugimura/echonet-lite-eojepc-lookup-without-the-appendix-pdf-3fhd",
+      "summary": "If you develop for ECHONET Lite — the smart-home protocol used by Japanese home appliances (air conditioners, water heaters, HEMS controllers) — you know the ritual: open the official Appendix PDF, scroll through hundred",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:00:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "iot",
+        "smarthome",
+        "webdev"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "cloudflare-error-1101-worker-threw-exception-how-to-fix",
+      "title": "Cloudflare Error 1101 (Worker Threw Exception): How to Fix",
+      "url": "https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964",
+      "summary": "I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published on the Relia blog. Cloudflare error 1101 means your Worker threw a JavaScript exception that nothing caught. The error",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "cloudflare",
+        "serverless",
+        "javascript"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "the-shrimp-farm-loses-a-season-in-a-week-ai-sees-the-disease-on-day-one",
+      "title": "The Shrimp Farm Loses a Season in a Week. AI Sees the Disease on Day One",
+      "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-shrimp-farm-loses-a-season-in-a-week-ai-sees-the-disease-on-day-one-1b99",
+      "summary": "A shrimp farmer in Satkhira does not lose money slowly. He loses it in about a week, standing at the edge of a pond that looked fine seven days ago. That is the brutal arithmetic of shrimp farming in coastal Bangladesh. ",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-29T04:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "bangladesh",
+        "data"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "ch18-왜-수동-변환좌표계-변환이-능동-변환의-역변환인가",
+      "title": "[Ch18] 왜 수동 변환(좌표계 변환)이 능동 변환의 역변환인가?",
+      "url": "https://velog.io/@silverbjin/Ch18-%EC%99%9C-%EC%88%98%EB%8F%99-%EB%B3%80%ED%99%98%EC%A2%8C%ED%91%9C%EA%B3%84-%EB%B3%80%ED%99%98%EC%9D%B4-%EB%8A%A5%EB%8F%99-%EB%B3%80%ED%99%98%EC%9D%98-%EC%97%AD%EB%B3%80%ED%99%98%EC%9D%B8%EA%B0%80",
+      "summary": "핵심은 기저벡터가 변한 만큼 선형결합 계수가 반대 방향으로 변해야 동일한 벡터를 유지할 수 있기 때문입니다. 능동 변환은 기존 계수를 유지하면서 새로운 벡터를 생성하는 문제이고, 수동 변환은 기존 벡터를 유지하면서 새로운 계수를 찾는 문제입니다. 1. 기저벡터와 선형결합에서 출발 기존 기저벡터와 입력 벡터를 다음과 같이 정의하겠습니다. 여기에 90° 반시계 방향 회전행렬을 적용합니다. 기저벡",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T04:03:54.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "jsp-기초-포워드와-리다이렉트",
+      "title": "[JSP] 기초 - 포워드와 리다이렉트",
+      "url": "https://velog.io/@mercy0704/JSP-%EA%B8%B0%EC%B4%88-%ED%8F%AC%EC%9B%8C%EB%93%9C%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8",
+      "summary": "궁금했던 것 지난 글의 예제는 서블릿이 요청 속성 products에 상품 목록을 담아 JSP로 넘겼다고 하고 시작했다. 이번 글에서는 그 넘기는 방법인 포워드와, 클라이언트를 다른 URL로 보내는 리다이렉트를 본다. 3편부터 이름만 나온 네 스코프도 같이 정리한다. 서블릿이 만든 값을 JSP로 어떻게 넘기나? 포워드와 리다이렉트는 무엇이 다른가? 경로 앞의 /는 각각 어디를 기준으로 하나? ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T03:57:54.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "카톡-대화-내보내기-파일-파싱하기-pc안드로이드아이폰맥-형식이-전부-다르다",
+      "title": "카톡 \"대화 내보내기\" 파일 파싱하기 — PC·안드로이드·아이폰·맥 형식이 전부 다르다",
+      "url": "https://velog.io/@codehanjan/%EC%B9%B4%ED%86%A1-%EB%8C%80%ED%99%94-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0-%ED%8C%8C%EC%9D%BC-%ED%8C%8C%EC%8B%B1%ED%95%98%EA%B8%B0-PC%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%95%84%EC%9D%B4%ED%8F%B0%EB%A7%A5-%ED%98%95%EC%8B%9D%EC%9D%B4-%EC%A0%84%EB%B6%80-%EB%8B%A4%EB%A5%B4%EB%8B%A4",
+      "summary": "왜 만들었나 단톡방에서 기상·운동·독서 챌린지를 하면 방장은 매일 밤 대화를 거슬러 올라가며 \"오늘 누가 인증 안 했지\"를 셉니다. 10명이 30일이면 300칸이고, 벌금이 걸려 있으면 한 칸만 틀려도 분쟁이 납니다. 카카오톡에는 출석 기능이 없지만 대화 내보내기 파일에는 보낸 사람, 시각, 내용이 모두 남아 있습니다. 그래서 이 파일을 읽어 사람 × 날짜 출석표를 만드는 정적 웹페이지를 만",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T03:57:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "내일배움캠프-1일차-ot-및-pm개론",
+      "title": "내일배움캠프 1일차 - OT 및 PM개론",
+      "url": "https://velog.io/@from_victory/%EB%82%B4%EC%9D%BC%EB%B0%B0%EC%9B%80%EC%BA%A0%ED%94%84-1%EC%9D%BC%EC%B0%A8-OT-%EB%B0%8F-PM%EA%B0%9C%EB%A1%A0",
+      "summary": "1일차••• 이런 온라인 수업이 처음이기도 하고 첫 날이라 공지사항이라던지 무언가 정신없는 하루를 보냈다. 하지만! 좋은 팀원들과 좋은 튜터님들을 만나게 해주심에 감사하다 ㅎㅎ. 앞으로도 화이팅. -오늘의 배움 MD와 PM,PO,서비스기획자의 직무는 완벽하게 나눠져있지 않다 -> 유연한 업무 PO는 0에서 1을 만드는 직무, PM은 만들어진 1을 100으로 확장시키는 직무 MD는 단순히 전체",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-29T03:53:00.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "nvidia-frontier-models-amazon-agent-deals-end-of-software-era",
+      "title": "Nvidia frontier models 🧠, Amazon agent deals 🤝, end of software era 👋",
+      "url": "https://tldr.tech/tech/2026-12-28",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    }
+  ]
+}
