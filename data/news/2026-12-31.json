@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-31",
+  "collectedAt": "2026-12-31T02:03:52.987Z",
+  "items": [
+    {
+      "slug": "ladybird-is-now-available-for-windows",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "summary": "Hacker News 토론 460개 · 930 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "contentType": "discussion",
+      "engagement": 930,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "how-llms-work-an-intuitive-and-visual-guide",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "summary": "Hacker News 토론 164개 · 749 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "contentType": "discussion",
+      "engagement": 749,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "down-the-usb-c-rabbit-hole",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "summary": "Hacker News 토론 192개 · 319 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "contentType": "discussion",
+      "engagement": 319,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "shroomsmd-recreational-drugs-for-your-agent",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "summary": "Hacker News 토론 130개 · 402 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "contentType": "discussion",
+      "engagement": 402,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "cursorplugins-typescript",
+      "title": "cursor/plugins (TypeScript)",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:51.086Z",
+      "contentType": "repo",
+      "engagement": 32788,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "coreyhaines31marketingskills-javascript",
+      "title": "coreyhaines31/marketingskills (JavaScript)",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:51.088Z",
+      "contentType": "repo",
+      "engagement": 69974,
+      "tags": [
+        "github",
+        "JavaScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "firecrawlfirecrawl-typescript",
+      "title": "firecrawl/firecrawl (TypeScript)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:51.089Z",
+      "contentType": "repo",
+      "engagement": 226454,
+      "tags": [
+        "github",
+        "TypeScript"
+      ],
+      "score": 75
+    },
+    {
+      "slug": "openbmbvoxcpm-python",
+      "title": "OpenBMB/VoxCPM (Python)",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:51.088Z",
+      "contentType": "repo",
+      "engagement": 46760,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "nist-384비트-미만-타원곡선-암호-사용-중단-권고",
+      "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+      "url": "https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "미국 국립표준기술연구소(NIST)가 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호를 사용 비권장(deprecated)으로 분류하고 지금부터 교체할 것을 권고함 2028년부터 해당 곡선의 사용을 금지하며, 이미 보호된 정보의 서명 검증과 키 재계산만 예외로 허용함 RSA와 P-384 이상 타원곡선 암호는 2029년부터 사용 비권장으로 분류됨 2033년부터는 양자 공격에 취약",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:32:28.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "github-ssh-키를-ed25519에서-rsa-4096으로-교체하기",
+      "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+      "url": "https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "양자내성 SSH 키를 아직 만들 수 없다면 P-384를 우선 고려하고, 사용 중인 도구가 P-384를 지원하지 않으면 RSA-4096을 대안으로 쓸 수 있음 GitHub의 SSH 키 생성 가이드도 2026년 12월 9일 기준 같은 순서로 권장함 ssh-add -L로 SSH 에이전트에 등록된 키 유형을 확인하고 ssh -Q key로 ML-DSA 지원 여부를 점검할 수 있음 GitHub는 P-3",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:01:49.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "show-gn-foxl-내-컴퓨터에서-도는-개인용-ai-에이전트",
+      "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+      "url": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "제가 쓰려고 만들다가 일이 좀 커졌습니다. 챗봇은 답만 해주고 일은 결국 제가 하길래, 남는 ChatGPT 구독으로 그냥 제 컴퓨터에서 직접 일하게 만들었습니다. 로그인해 둔 제 크롬으로 웹 작업을 하고, 파일이랑 터미널, 다른 앱도 씁니다. 스케줄 걸어두면 알아서 돌고, 폰에서도 시킬 수 있습니다. 회의 녹음하면 받아쓰고 요약합니다. 받아쓰기는 로컬로도 됩니다. (인텔 맥 제외) 맥이랑 아",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T00:49:17.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "comfy-tatami-표면-사진-한-장을-조명에-따라-달라지는-3d-재질로-바꾸는-comfyui-모델",
+      "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+      "url": "https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "벽돌이나 나무 바닥을 찍은 사진에서 표면의 색, 요철, 빛을 반사하는 정도를 추정해 게임이나 3D 장면에 입힐 재질을 만들 수 있음 원본에 찍힌 조명과 그림자를 덜어낸 기본색, 표면 방향, 높이, 거칠기, 틈새에 빛이 덜 닿는 정도를 각각 이미지로 생성 이 다섯 장을 3D 렌더러에 연결하면 조명이 움직일 때마다 돌출된 부분의 음영이나 표면의 반사광이 달라짐 ComfyUI의 타일링 기능을 함께",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T00:10:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "drawing-2d-sdfs-as-if-they-were-vector-shapes",
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T22:52:05.000Z",
+      "contentType": "article",
+      "tags": [
+        "math",
+        "graphics"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "i-just-stole-960-from-the-lemmy1095me-spambots",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T00:07:36.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "break-or-die",
+      "title": "Break or die",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:01:03.000Z",
+      "contentType": "article",
+      "tags": [
+        "practices",
+        "plt"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "fonts-can-do-what",
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-30T17:38:27.000Z",
+      "contentType": "article",
+      "tags": [
+        "security"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "why-a-movie-still-shows-up-after-i-delete-it-from-a-javascript-set",
+      "title": "Why a movie still shows up after I delete it from a JavaScript Set",
+      "url": "https://dev.to/ygy/why-a-movie-still-shows-up-after-i-delete-it-from-a-javascript-set-4ghe",
+      "summary": "Say a movie app lets me undo a saved pick. The Undo button has the right movie ID, so I build an object with that ID and pass it to delete(). The movie stays put. Very reassuring button. Here's a small example you can ru",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:02:24.000Z",
+      "contentType": "article",
+      "tags": [
+        "debugging",
+        "javascript",
+        "programming"
+      ],
+      "score": 39
+    },
+    {
+      "slug": "배포에서만-난-reactchildrenonly-에러-원인",
+      "title": "배포에서만 난 React.Children.only 에러 원인",
+      "url": "https://velog.io/@dev-bestow/react-children-only-deploy-only",
+      "summary": "제 블로그에 올린 글의 앞부분이에요. 코드와 자세한 내용은 블로그에서 이어 읽을 수 있어요. 2026-12-20, BestOW UI 소개 사이트의 PR 을 머지했더니 GitHub Pages 배포가 React.Children.only 에러로 실패했습니다. 그 PR 은 첫 화면의 구조화 데이터에 작성자를 더한 것이었고, 로컬 빌드와 CI 는 모두 통과한 상태였습니다. 이 글에서 다루는 것 에러가",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:36:48.000Z",
+      "contentType": "article",
+      "score": 39
+    },
+    {
+      "slug": "but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot",
+      "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+      "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-30T09:25:01.000Z",
+      "contentType": "article",
+      "tags": [
+        "data",
+        "english",
+        "mysql"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "잘-돌고-있다면서요-당근의-mysql-cdc-재구축기",
+      "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+      "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752?source=rss----4505f82a2dbd---4",
+      "summary": "",
+      "sourceId": "daangn-tech",
+      "sourceName": "당근 기술 블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-30T09:24:20.000Z",
+      "contentType": "article",
+      "tags": [
+        "change-data-capture",
+        "apache-flink",
+        "mysql"
+      ],
+      "score": 37
+    },
+    {
+      "slug": "gemini-in-docs-has-no-close-button-only-detours",
+      "title": "Gemini in Docs has no close button, only detours",
+      "url": "https://dev.to/frankchu/gemini-in-docs-has-no-close-button-only-detours-33k0",
+      "summary": "Three clicks hide the Gemini box in Google Docs. Six steps in Gmail turn off the Workspace smart features behind it — and take your automatic flight-to-Calendar events with them. That gap is the whole story in TechCrunch",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:24.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "gemini",
+        "productivity"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "monkeyai-billing-filters-selected-rows-not-a-cost-allocation",
+      "title": "MonkeyAI Billing Filters: Selected Rows, Not a Cost Allocation",
+      "url": "https://dev.to/jamesclarke943/monkeyai-billing-filters-selected-rows-not-a-cost-allocation-42g",
+      "summary": "Suppose someone exports a billing view filtered to category model and entry type charge, then pastes the total into a cost review. The filter may have selected the right rows, but the total still depends on a calculation",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:03:14.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "billing",
+        "observability"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "your-migration-balanced-to-the-penny-you-still-owe-somebody-25",
+      "title": "Your migration balanced to the penny. You still owe somebody $25.",
+      "url": "https://dev.to/gatewaysoftwarellc/your-migration-balanced-to-the-penny-you-still-owe-somebody-25-1f7i",
+      "summary": "I've always been a little uncomfortable with using record counts and aggregate totals as the primary means of validating a data migration. They're useful, obviously. They're also surprisingly easy to satisfy with complet",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T02:02:45.000Z",
+      "contentType": "article",
+      "tags": [
+        "python",
+        "testing",
+        "database"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "spring-boot-회원가입-메일-발송과-이메일-인증-jwt-필터시큐리티-설정-정리-12월-29일30일-수업-정리",
+      "title": "[Spring Boot] 회원가입 메일 발송과 이메일 인증, JWT 필터·시큐리티 설정 정리 | 12월 29일·30일 수업 정리",
+      "url": "https://velog.io/@boris5129/Spring-Boot-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EB%A9%94%EC%9D%BC-%EB%B0%9C%EC%86%A1%EA%B3%BC-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-JWT-%ED%95%84%ED%84%B0%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0-%EC%84%A4%EC%A0%95-%EC%A0%95%EB%A6%AC-12%EC%9B%94-29%EC%9D%BC30%EC%9D%BC-%EC%88%98%EC%97%85-%EC%A0%95%EB%A6%AC",
+      "summary": "1. 메일 발송 방식: 텍스트 메일과 HTML 메일 회원가입 후 인증 메일을 보내려면 먼저 메일을 어떤 형태로 보낼지 정해야 한다. 텍스트만 보내는 방식과 HTML을 보내는 방식이 있다. SimpleMailMessage: 글자만 보낼 수 있다. MimeMessageHelper: HTML, 이미지, 첨부파일을 보낼 수 있다. 메일을 MIME 형식으로 만들어 준다. MimeMessageHelpe",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:55:22.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "한국어-데이터로-salesforce-search-index-만들기-저장하면-못-바꾸는-모델부터-고르세요",
+      "title": "한국어 데이터로 Salesforce Search Index 만들기: 저장하면 못 바꾸는 모델부터 고르세요",
+      "url": "https://velog.io/@forcenote/agentforce-studio-12-build-search-index",
+      "summary": "분명히 여러 언어용 모델을 골랐어요. 그런데 저장 직전 요약에는 다른 모델이 적혀 있었어요. 모델은 만든 뒤에 못 바꿔요. 그냥 저장했으면 지우고 처음부터 다시 만들어야 했을 거예요. 이 글에서는 이런 곳을 피해 가면서, 내 영업일지로 색인을 만들고 직접 물어봐요. 준비할 것 켜 둔 Data Cloud: 세일즈포스 무료 연습 org 만들기 영업일지를 담는 Sales Log: 세일즈포스 객체 ",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:46:03.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "프로그래머스-sql-고득점-kit-고양이와-개는-몇-마리-있을까",
+      "title": "프로그래머스 SQL 고득점 Kit <고양이와 개는 몇 마리 있을까>",
+      "url": "https://velog.io/@jangsh7/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4-SQL-%EA%B3%A0%EB%93%9D%EC%A0%90-Kit-%EA%B3%A0%EC%96%91%EC%9D%B4%EC%99%80-%EA%B0%9C%EB%8A%94-%EB%AA%87-%EB%A7%88%EB%A6%AC-%EC%9E%88%EC%9D%84%EA%B9%8C",
+      "summary": "문제 설명 ANIMAL_INS 테이블은 동물 보호소에 들어온 동물의 정보를 담은 테이블입니다. ANIMAL_INS 테이블 구조는 다음과 같으며, ANIMAL_ID, ANIMAL_TYPE, DATETIME, INTAKE_CONDITION, NAME, SEX_UPON_INTAKE는 각각 동물의 아이디, 생물 종, 보호 시작일, 보호 시작 시 상태, 이름, 성별 및 중성화 여부를 나타냅니다. NA",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2026-12-31T01:42:47.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "hackers-steal-gemini-spacex-lunar-internet-removing-software-layers",
+      "title": "Hackers steal Gemini 🤖, SpaceX lunar internet 🛰️, removing software layers 🧑‍💻",
+      "url": "https://tldr.tech/tech/2026-12-30",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "증정-행사-검색을-percolate-쿼리에서-일반-문서-검색으로-바꾸기까지",
+      "title": "증정 행사 검색을 percolate 쿼리에서 일반 문서 검색으로 바꾸기까지",
+      "url": "https://oliveyoung.tech/2026-12-30/gift-promotion-search-percolate-to-document/",
+      "summary": "대량 트래픽에서 드러난 지연을 부하 테스트로 확인하고 OpenSearch 검색 방식을 다시 선택한 과정",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "percolate",
+        "OpenSearch"
+      ],
+      "score": 28
+    },
+    {
+      "slug": "올리브영-미국-첫-매장의-정산-시스템을-6개월-동안-구축하며-내린-결정들",
+      "title": "올리브영 미국 첫 매장의 정산 시스템을 6개월 동안 구축하며 내린 결정들",
+      "url": "https://oliveyoung.tech/2026-12-30/oliveyoung-global-settlement-system-us-store-launch/",
+      "summary": "도메인 특성에 맞춰 조합한 MSK·Airflow·Athena 정산 파이프라인",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "정산",
+        "Settlement"
+      ],
+      "score": 28
+    },
+    {
+      "slug": "promptfoo로-ai-챗봇-평가하고-모델-비교하기",
+      "title": "Promptfoo로 AI 챗봇 평가하고 모델 비교하기",
+      "url": "https://daleseo.com/promptfoo/",
+      "summary": "OpenAI와 Anthropic이 웹 콘솔의 평가 기능을 나란히 종료했습니다. 이제 평가를 파일로 관리하는 Promptfoo로 상담 챗봇을 10번씩 돌려 모델을 비교하고, 채점기가 속는 순간까지 확인해 봅니다.",
+      "sourceId": "blog-daleseo",
+      "sourceName": "DaleSeo",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "contentType": "article",
+      "score": 28
+    }
+  ]
+}
