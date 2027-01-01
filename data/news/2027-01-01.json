@@ -1,0 +1,436 @@
+{
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T02:20:46.291Z",
+  "items": [
+    {
+      "slug": "river-1-base-266t-parameter-open-weight-model",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "Hacker News 토론 146개 · 597 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "contentType": "discussion",
+      "engagement": 597,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "Hacker News 토론 537개 · 674 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "contentType": "discussion",
+      "engagement": 674,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "grok-5",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "Hacker News 토론 513개 · 714 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T20:43:39.000Z",
+      "contentType": "discussion",
+      "engagement": 714,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "Hacker News 토론 470개 · 1320 points",
+      "sourceId": "hackernews-top",
+      "sourceName": "Hacker News",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "contentType": "discussion",
+      "engagement": 1320,
+      "tags": [
+        "hackernews"
+      ],
+      "score": 77
+    },
+    {
+      "slug": "soxojmaigret-python",
+      "title": "soxoj/maigret (Python)",
+      "url": "https://github.com/soxoj/maigret",
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:20:38.978Z",
+      "contentType": "repo",
+      "engagement": 42989,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "bytedancedeer-flow-python",
+      "title": "bytedance/deer-flow (Python)",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take ",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:20:38.980Z",
+      "contentType": "repo",
+      "engagement": 88317,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "openbmbminicpm-o-python",
+      "title": "OpenBMB/MiniCPM-o (Python)",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": "See, listen, and speak while thinking and acting.",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:20:38.980Z",
+      "contentType": "repo",
+      "engagement": 28066,
+      "tags": [
+        "github",
+        "Python"
+      ],
+      "score": 71
+    },
+    {
+      "slug": "hatchet-devhatchet-go",
+      "title": "hatchet-dev/hatchet (Go)",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:20:38.979Z",
+      "contentType": "repo",
+      "engagement": 8785,
+      "tags": [
+        "github",
+        "Go"
+      ],
+      "score": 63
+    },
+    {
+      "slug": "게리-마커스의-2027년-ai-전망-9가지-agi는-아직-수학은-생물학보다-앞서갈-것",
+      "title": "게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것",
+      "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "뉴욕대 명예교수 게리 마커스, 2027년에도 범용인공지능(AGI)은 등장하지 않을 것. 코딩에서 전문가를 앞서는 AI도 처음 보는 영화의 반전을 이해하거나 웃을 대목을 알아채는 데는 여전히 어려움을 겪음 AI를 활용한 연구는 생물학보다 수학에서 훨씬 빠르게 진전될 것. 답이 맞는지 형식적으로 검증할 수 있는 분야에서 AI의 강점이 가장 뚜렷하기 때문임 2027년에 더 걱정되는 건 인류 멸망보",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T02:00:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "tattle-hn-opus-55가-갑자기-라이선스를-깐깐하게-따지기-시작함",
+      "title": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
+      "url": "https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "Kiro에서 opus-5.6이 아닌 opus-5.5를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함 예를 들어 MiniMax H3는 라이선스상 미국 내 사용이 금지돼 있다는 이유로 관련 작업 자체를 거부함 원인일 만한 에이전트 지침을 모두 지워도 마찬가지이며, 요청하지 않았는데도 다른 에이전트까지 라이선스를 준수하도록 코드와 지침 파일(AGENTS.m",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T01:31:27.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "ai가-일을-자동화한-뒤-사람은-무슨-일을-할까-every가-모은-102인의-전망",
+      "title": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
+      "url": "https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "기술 미디어 Every가 창업자와 개발자, 연구자, 작가 등 102명에게 2027년을 앞두고 물었음. AI가 일을 자동화하고 나면 사람은 무슨 일을 하게 될까? 한 번 쓰고 버리는 코드가 대부분이 될 거라는 Anurag Goel과 소프트웨어 엔지니어가 더 중요해질 거라는 Katelyn Lesse의 답은 맞닿아 있음. 그 코드를 안전하게 실행할 환경은 누군가 만들어야 함 Nursa에서는 1년 ",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T01:30:03.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "샘-올트먼의-2027년-전망-한-팀이-몇-년-걸릴-일을-주말에-해내는-시대",
+      "title": "샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대",
+      "url": "https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "summary": "OpenAI CEO 샘 올트먼, 2027년이면 한 팀이 몇 년씩 매달려야 했던 아이디어를 혼자 AI와 함께 구현할 수 있을 것. 복잡한 설계나 새로운 과학적 발견이 필요해도 마찬가지임 불과 몇 년 전만 해도 수년은 걸렸겠다 싶은 일을 주말이나 오후 한나절에 끝내는 스타트업을 벌써 보고 있음 서로 다른 분야의 지식을 한데 모아 직접 만들고 발견하는 모습을 보면서 새로운 르네상스가 시작된 것 같",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T01:20:02.000Z",
+      "contentType": "article",
+      "score": 47
+    },
+    {
+      "slug": "the-mac-i-want-is-linux",
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T22:35:04.000Z",
+      "contentType": "article",
+      "tags": [
+        "linux",
+        "mac"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "sysadmins-just-use-rsa-4096-and-stop-caring",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T16:04:45.000Z",
+      "contentType": "article",
+      "tags": [
+        "security",
+        "cryptography"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "netbsd-with-hardware-3d-acceleration-is-working-on-the-wii-u",
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "summary": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T16:48:41.000Z",
+      "contentType": "article",
+      "tags": [
+        "graphics",
+        "netbsd"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "building-a-tiny-proof-checker",
+      "title": "Building a tiny proof checker",
+      "url": "https://bernsteinbear.com/blog/tiny-proof/",
+      "summary": "Comments",
+      "sourceId": "lobsters",
+      "sourceName": "Lobste.rs",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2026-12-31T17:51:55.000Z",
+      "contentType": "article",
+      "tags": [
+        "formalmethods"
+      ],
+      "score": 41
+    },
+    {
+      "slug": "nodejs-2700-alpha060-alpha",
+      "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+      "summary": "",
+      "sourceId": "nodejs-blog",
+      "sourceName": "Node.js Blog",
+      "group": "framework",
+      "language": "en",
+      "publishedAt": "2026-12-30T14:00:15.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "simplex-session-or-signal-if-you-dont-want-to-hand-over-a-phone-number",
+      "title": "SimpleX, Session, or Signal if you don't want to hand over a phone number",
+      "url": "https://dev.to/dakang/simplex-session-or-signal-if-you-dont-want-to-hand-over-a-phone-number-np2",
+      "summary": "Every time someone asks for a private messenger without a phone number, the thread turns into people talking past each other because SimpleX Chat, Session, and Signal solve slightly different problems. I checked the curr",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:10:15.000Z",
+      "contentType": "article",
+      "tags": [
+        "privacy",
+        "opensource",
+        "android"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "my-ai-agent-said-35-million-rows-would-take-ten-minutes-it-was-off-by",
+      "title": "My AI agent said 35 million rows would take ten minutes. It was off by an order of magnitude.",
+      "url": "https://dev.to/openclaw_toronto/my-ai-agent-said-35-million-rows-would-take-ten-minutes-it-was-off-by-an-order-of-magnitude-1cnb",
+      "summary": "In August 2026, my AI coding agent (Claude Code) told me it could pull 35 million rows of public data in \"about ten minutes\". It was off by an order of magnitude. This is what it got wrong, how we measured the real numbe",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:09:11.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "dataengineering",
+        "postgres"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "vector-database-pricing-2027-pinecone-vs-qdrant-vs-weaviate-vs-pgvector",
+      "title": "Vector Database Pricing 2027: Pinecone vs Qdrant vs Weaviate vs pgvector",
+      "url": "https://dev.to/haejunkang/vector-database-pricing-2027-pinecone-vs-qdrant-vs-weaviate-vs-pgvector-2kbk",
+      "summary": "Vector databases do not all charge for the same thing. Pinecone bills read units by the gigabyte of the namespace you search, Weaviate bills per vector dimension, Qdrant rents a cluster by the hour, and pgvector is a fre",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:09:02.000Z",
+      "contentType": "article",
+      "tags": [
+        "ai",
+        "database",
+        "rag"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "first-day-in-search-17-visits-from-bing-0-from-google",
+      "title": "First day in search: 17 visits from Bing, 0 from Google",
+      "url": "https://dev.to/ojarbas/first-day-in-search-17-visits-from-bing-0-from-google-5b66",
+      "summary": "I run a handful of small sites: free tools on jarbaslabs.dev (calibration calculators, a collection tracker, file Cloudflare Web Analytics, page loads with bots filtered out, the 24 hours up to 2027-01-01 02:07 UTC. \"Fro",
+      "sourceId": "dev-to",
+      "sourceName": "DEV Community",
+      "group": "community",
+      "language": "en",
+      "publishedAt": "2027-01-01T02:08:47.000Z",
+      "contentType": "article",
+      "tags": [
+        "seo",
+        "indexnow",
+        "webdev"
+      ],
+      "score": 35
+    },
+    {
+      "slug": "키를-세-개-넣었는데-하나만-남았다-파이썬에서-1-true-10은-같은-키다",
+      "title": "키를 세 개 넣었는데 하나만 남았다. 파이썬에서 1, True, 1.0은 같은 키다",
+      "url": "https://velog.io/@undiai/python-dict-true-one",
+      "summary": "서로 다른 값 세 개를 키로 넣었다고 생각했다. d = {} d[1] = \"정수\" d[True] = \"불리언\" d[1.0] = \"실수\" print(d) # {1: '실수'} UndiAI 팀이 AI 글쓰기 도구의 도움을 받아 작성했습니다. 코드는 직접 실행해 확인했습니다. 같다고 비교되면 같은 키다 딕셔너리는 해시값이 같고 ==가 참이면 같은 키로 본다. print(1 == True == 1.",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T02:18:38.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "반도체-pvd-공정-데이터-분석-day-07-모든-설비를-개선해야-할까-데이터-기반-품질-개선-전략-수립",
+      "title": "[반도체 PVD 공정 데이터 분석] Day 07. 모든 설비를 개선해야 할까? 데이터 기반 품질 개선 전략 수립",
+      "url": "https://velog.io/@cjsxown3545/%EB%B0%98%EB%8F%84%EC%B2%B4-PVD-%EA%B3%B5%EC%A0%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-Day-07.-%EB%AA%A8%EB%93%A0-%EC%84%A4%EB%B9%84%EB%A5%BC-%EA%B0%9C%EC%84%A0%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B8%B0%EB%B0%98-%ED%92%88%EC%A7%88-%EA%B0%9C%EC%84%A0-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD",
+      "summary": "🎯 오늘의 목표 설비별 품질 영향인자 및 특성 분석 품질 개선 대상 선정 데이터 기반 개선 방안 도출 개선 효과 및 분석의 한계 검토 지난 분석에서는 머신러닝 모델의 변수 중요도를 기반으로 Flow 관련 변수를 집중 분석했다. 하지만 설비마다 영향의 방향이 다르게 나타났고, 공통적으로 적용할 수 있는 개선 조건을 발견하기 어려웠다. 이번에는 분석 방향을 조금 변경해 보기로 했다. 1️⃣ 예",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T02:12:39.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "에스컬레이터-안전스위치-작동-원리-한-장-정리-콤스커트비상정지",
+      "title": "에스컬레이터 안전스위치 작동 원리 한 장 정리 (콤·스커트·비상정지)",
+      "url": "https://velog.io/@alldaynote/%EC%97%90%EC%8A%A4%EC%BB%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%95%88%EC%A0%84%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC-%ED%95%9C-%EC%9E%A5-%EC%A0%95%EB%A6%AC",
+      "summary": "에스컬레이터는 발이 끼이거나 사람이 넘어지기 직전의 상황을 기계 스스로 감지해 멈추도록, 여러 안전스위치가 한 줄의 안전회로에 직렬로 연결되어 있습니다. 이 글은 각 스위치가 어떤 상황에서 작동을 멈추는지 한 장으로 정리합니다. 기본 구조와 용어는 앞선 글에서 다뤘습니다. 한눈에 보는 안전스위치 7종 안전스위치 감지 대상 작동(정지) 조건 주로 있는 곳 콤 플레이트 스위치 콤 플레이트의 밀림",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T01:54:23.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "시급-10700원이-11899원이-되는-이유-2027-최저임금-동네-가게-사장님-인건비-신고서",
+      "title": "시급 10,700원이 11,899원이 되는 이유 — 2027 최저임금, 동네 가게 사장님 인건비 신고서",
+      "url": "https://velog.io/@gakdotoday/%EC%8B%9C%EA%B8%89-10700%EC%9B%90%EC%9D%B4-11899%EC%9B%90%EC%9D%B4-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-2027-%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88-%EB%8F%99%EB%84%A4-%EA%B0%80%EA%B2%8C-%EC%82%AC%EC%9E%A5%EB%8B%98-%EC%9D%B8%EA%B1%B4%EB%B9%84-%EC%8B%A0%EA%B3%A0%EC%84%9C",
+      "summary": "새해 첫날, 동네 가게 사장님들의 장부에 가장 먼저 찍히는 숫자는 최저임금입니다. 2027년 최저임금은 시급 10,700원. 그런데 이 돈은 직원 통장으로만 가는 게 아닙니다. 사장님 통장에서는 급여에 4대보험을 더한 금액이 빠져나갑니다. 풀타임 직원 한 명이면 2027년 기준 월 2,486,871원(급여 2,236,300원+사업주 4대보험 250,571원)입니다. 2026년 2,390,41",
+      "sourceId": "velog-trending",
+      "sourceName": "Velog 트렌딩",
+      "group": "community",
+      "language": "ko",
+      "publishedAt": "2027-01-01T01:47:54.000Z",
+      "contentType": "article",
+      "score": 35
+    },
+    {
+      "slug": "openai-chip-verticalization-nsa-encryption-warning-against-backwards",
+      "title": "OpenAI chip verticalization 💻, NSA encryption warning 🔒, against backwards compatibility 🧑‍💻",
+      "url": "https://tldr.tech/tech/2026-12-31",
+      "summary": "",
+      "sourceId": "tldr",
+      "sourceName": "TLDR",
+      "group": "newsletter",
+      "language": "en",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech"
+      ],
+      "score": 31
+    },
+    {
+      "slug": "트랜잭션-없는-opensearch-동시-갱신을-어떻게-막을까",
+      "title": "트랜잭션 없는 OpenSearch, 동시 갱신을 어떻게 막을까",
+      "url": "https://oliveyoung.tech/2026-12-31/opensearch-concurrent-update-kafka-key/",
+      "summary": "Kafka 파티션 키를 상품번호로 통일해 락 없이 가격 정합성과 처리량을 확보한 방법",
+      "sourceId": "oliveyoung-tech",
+      "sourceName": "올리브영 테크블로그",
+      "group": "korean",
+      "language": "ko",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "contentType": "article",
+      "tags": [
+        "Tech",
+        "Back-end",
+        "Kafka"
+      ],
+      "score": 28
+    }
+  ]
+}
